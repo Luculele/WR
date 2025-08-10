@@ -1,0 +1,109 @@
+{
+  "pageTitle": "Gestione Avvisi",
+  "pageSubtitle": "Configura e gestisci gli avvisi delle tue stazioni meteorologiche per restare informato sui cambiamenti importanti.",
+  "needHelp": "Serve Aiuto?",
+  "premiumFeature": "Funzionalità Premium",
+  
+  "upgrade": {
+    "title": "Aggiorna per Attivare gli Avvisi",
+    "description": "La gestione degli avvisi è una funzionalità premium che ti permette di ricevere notifiche quando specifiche condizioni meteorologiche vengono soddisfatte. Aggiorna il tuo account per configurare avvisi personalizzati per le tue stazioni meteorologiche.",
+    "button": "Aggiorna Ora"
+  },
+  
+  "emailRecipients": {
+    "title": "Destinatari Email",
+    "placeholder": "Inserisci indirizzo email",
+    "emptyState": "Aggiungi indirizzi email per ricevere avvisi quando passi a un piano premium."
+  },
+  
+  "alerts": {
+    "title": "Avvisi",
+    "createTitle": "Crea Nuovo Avviso",
+    "showForm": "Mostra Modulo",
+    "hideForm": "Nascondi Modulo",
+    "availableWithPremium": "Disponibile con premium",
+    "noAlertsTitle": "Nessun Avviso Configurato",
+    "noAlertsDescription": "Configura avvisi per ricevere notifiche quando specifiche condizioni vengono soddisfatte nelle tue stazioni meteorologiche. Puoi monitorare valori, intervalli o impostare avvisi basati sul tempo.",
+    "premiumDescription": "Con un account premium, puoi configurare avvisi per ricevere notifiche quando specifiche condizioni vengono soddisfatte nelle tue stazioni meteorologiche.",
+    "upgradeButton": "Aggiorna per Accedere agli Avvisi"
+  },
+  
+  "alertForm": {
+    "alertType": "Tipo di Avviso",
+    "valueType": "Basato su Valore",
+    "rangeType": "Basato su Intervallo",
+    "timeType": "Basato su Tempo",
+    "selectStation": "Seleziona Stazione",
+    "selectAStation": "Seleziona una stazione",
+    "selectSensor": "Seleziona Sensore",
+    "selectASensor": "Seleziona un sensore",
+    "recipients": "Destinatari",
+    "currentValue": "Valore attuale",
+    "value": "Valore",
+    "comparison": "Confronto",
+    "greaterThan": "Maggiore Di",
+    "lessThan": "Minore Di",
+    "minimumValue": "Valore Minimo",
+    "maximumValue": "Valore Massimo",
+    "targetTime": "Orario Obiettivo",
+    "errorTitle": "Correggi i seguenti errori:",
+    "cancelButton": "Annulla",
+    "addButton": "Aggiungi Avviso",
+    "errors": {
+      "alertTypeRequired": "Il tipo di avviso è obbligatorio",
+      "stationRequired": "La selezione della stazione è obbligatoria",
+      "sensorRequired": "La selezione del sensore è obbligatoria",
+      "emailRequired": "È richiesto almeno un destinatario email",
+      "valueRequired": "Il valore è obbligatorio per gli avvisi basati su valore",
+      "comparisonRequired": "L'operatore di confronto è obbligatorio per gli avvisi basati su valore",
+      "minValueRequired": "Il valore minimo è obbligatorio per gli avvisi basati su intervallo",
+      "maxValueRequired": "Il valore massimo è obbligatorio per gli avvisi basati su intervallo",
+      "targetTimeRequired": "L'orario obiettivo è obbligatorio per gli avvisi basati su tempo",
+      "missingRequiredInfo": "Informazioni obbligatorie mancanti",
+      "invalidSelection": "Selezione stazione o sensore non valida"
+    }
+  },
+  
+  "alertItem": {
+    "valueAlert": "Avviso Valore",
+    "rangeAlert": "Avviso Intervallo",
+    "timeAlert": "Avviso Tempo",
+    "station": "Stazione",
+    "sensor": "Sensore",
+    "recipients": "Destinatari",
+    "triggerWhen": "Si attiva quando",
+    "triggerRange": "Si attiva quando il valore è fuori dall'intervallo",
+    "triggerAt": "Si attiva a",
+    "currentValue": "Valore Attuale",
+    "monitoring": "Monitoraggio",
+    "alertTriggered": "Avviso Attivato"
+  },
+  
+  "helpModal": {
+    "title": "Guida al Sistema di Avvisi",
+    "backButton": "Torna agli Avvisi",
+    "introduction": "Il sistema di avvisi ti permette di monitorare le tue stazioni meteorologiche e ricevere notifiche quando specifiche condizioni vengono soddisfatte.",
+    "emailRecipientsTitle": "Destinatari Email",
+    "emailRecipientsDescription": "Prima, aggiungi gli indirizzi email dove desideri ricevere le notifiche. Puoi aggiungere più destinatari, che saranno disponibili per tutti i tuoi avvisi.",
+    "alertTypesTitle": "Tipi di Avviso",
+    "valueBased": {
+      "title": "Avvisi Basati su Valore",
+      "description": "Si attivano quando il valore di un sensore supera o scende sotto una soglia specifica. Ad esempio, avvisano quando la temperatura supera i 30°C."
+    },
+    "rangeBased": {
+      "title": "Avvisi Basati su Intervallo",
+      "description": "Si attivano quando il valore di un sensore esce da un intervallo definito. Ad esempio, avvisano quando l'umidità non è tra il 40% e il 60%."
+    },
+    "timeBased": {
+      "title": "Avvisi Basati su Tempo",
+      "description": "Imposta avvisi per orari futuri specifici. Il sistema utilizzerà il nostro modello di previsione per stimare il valore in quel momento e avvisarti 24 ore prima."
+    },
+    "bestPracticesTitle": "Migliori Pratiche",
+    "bestPracticesList": [
+      "Inizia con pochi avvisi chiave e regolali in base alle tue esigenze",
+      "Utilizza soglie significative basate sui modelli meteorologici locali",
+      "Considera l'utilizzo di più tipi di avviso per misurazioni critiche",
+      "Rivedi e aggiorna regolarmente i tuoi avvisi per assicurarti che rimangano rilevanti"
+    ]
+  }
+} 

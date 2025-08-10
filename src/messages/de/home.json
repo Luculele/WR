@@ -1,0 +1,96 @@
+{
+  "hero": {
+    "title": "Hyperlokales Wetter für alle",
+    "subtitle": "Echtzeit-Wetterdaten und -Prognosen von intelligenten Stationen an Ihren Lieblingssportorten.",
+    "buttons": {
+      "login": "Anmelden",
+      "dashboard": "Dashboard",
+      "register": "Registrieren"
+    }
+  },
+  "forAthletes": {
+    "title": "Für Outdoor-Sportbegeisterte",
+    "subtitle": "Zugriff auf hyperlokale Wetterdaten, die einen echten Unterschied für Ihre sportlichen Aktivitäten machen",
+    "features": {
+      "realtime": {
+        "title": "Echtzeit-Bedingungen",
+        "description": "Erhalten Sie live Windgeschwindigkeit, Böen, Richtung, Temperatur und mehr von Stationen an Ihren Lieblingsorten."
+      },
+      "stationMap": {
+        "title": "Stationskarte",
+        "description": "Finden Sie Wetterstationen in der Nähe Ihrer Aktivitäten mit unserer interaktiven Karte, die Echtzeitdaten anzeigt."
+      },
+      "alerts": {
+        "title": "Sport-Benachrichtigungen",
+        "description": "Erhalten Sie Benachrichtigungen, wenn die Bedingungen für Ihren Sport an Ihren ausgewählten Orten perfekt sind."
+      }
+    }
+  },
+  "forClubs": {
+    "title": "Für Sportvereine & Einrichtungen",
+    "subtitle": "Stellen Sie Ihren Mitgliedern und der Gemeinschaft wertvolle Wetterdaten zur Verfügung",
+    "features": {
+      "installation": {
+        "title": "Einfache Installation",
+        "description": "Wir kümmern uns um alles, von Genehmigungen bis hin zu Einrichtung und Wartung."
+      },
+      "benefits": {
+        "title": "Vorteile für Mitglieder",
+        "description": "Geben Sie Ihrer Gemeinschaft Zugang zu Premium-Wetterdaten für ihre Aktivitäten."
+      },
+      "safety": {
+        "title": "Verbesserte Sicherheit",
+        "description": "Treffen Sie fundierte Entscheidungen über Betrieb und Veranstaltungen mit Echtzeitdaten."
+      }
+    },
+    "buttons": {
+      "register": "Jetzt registrieren",
+      "contact": "Kontaktieren Sie uns"
+    }
+  },
+  "testimonials": {
+    "title": "Vertraut von Athleten & Vereinen",
+    "items": [
+      {
+        "name": "Lokaler Segelclub",
+        "location": "Lugano, Schweiz",
+        "text": "Unsere Mitglieder verlassen sich auf die Stationsdaten für sichere Segelentscheidungen. Die Installation war nahtlos und die Daten waren von unschätzbarem Wert."
+      },
+      {
+        "name": "Alex Henderson",
+        "role": "Mountainbiker",
+        "text": "Ich überprüfe die Streckenbedingungen von der Bergbasisstation vor jeder Fahrt. Es ist so viel genauer als allgemeine Prognosen."
+      },
+      {
+        "name": "Matteo Butti",
+        "role": "Kitesurfschule",
+        "text": "Unsere eigene Wetterstation zu haben, hat unsere Fähigkeit, Unterricht zu planen und perfekte Bedingungen für unsere Schüler zu gewährleisten, verändert."
+      }
+    ]
+  },
+  "sponsors": {
+    "title": "Unsere Sponsoren und Partner"
+  },
+  "cta": {
+    "title": "Treten Sie der Wetterrevolution bei",
+    "subtitle": "Erhalten Sie Zugang zu hyperlokalen Wetterdaten von Stationen an Ihren Lieblingssportorten oder werden Sie Stationshost."
+  },
+  "faq": {
+    "title": "Häufig gestellte Fragen",
+    "items": [
+      {
+        "question": "Wie genau sind die Wetterdaten?",
+        "answer": "Unsere Stationen verwenden professionelle Sensoren, um hochgenaue Echtzeitdaten zu liefern, die jede Minute aktualisiert werden, mit einer Präzision, die weit über die von Standard-Wetterdiensten hinausgeht."
+      },
+      {
+        "question": "Wie viel kostet eine Stationsinstallation?",
+        "answer": "Die Installationskosten variieren je nach Standort und Anforderungen. Wir bieten flexible Pläne für Vereine und Einrichtungen. Kontaktieren Sie uns für ein individuelles Angebot."
+      },
+      {
+        "question": "Kann ich ohne Abonnement auf Daten zugreifen?",
+        "answer": "Grundlegende Wetterdaten von öffentlichen Stationen sind kostenlos verfügbar. Premium-Funktionen und detaillierte Analysen erfordern ein Abonnement."
+      }
+    ],
+    "viewAll": "Alle FAQs anzeigen"
+  }
+} 

@@ -1,0 +1,109 @@
+{
+  "pageTitle": "Benachrichtigungsverwaltung",
+  "pageSubtitle": "Konfigurieren und verwalten Sie Ihre Wetterstationsbenachrichtigungen, um über wichtige Änderungen informiert zu bleiben.",
+  "needHelp": "Hilfe benötigt?",
+  "premiumFeature": "Premium-Funktion",
+  
+  "upgrade": {
+    "title": "Upgraden Sie, um Benachrichtigungen zu aktivieren",
+    "description": "Die Benachrichtigungsverwaltung ist eine Premium-Funktion, mit der Sie Benachrichtigungen erhalten, wenn bestimmte Wetterbedingungen erfüllt sind. Upgraden Sie Ihr Konto, um personalisierte Benachrichtigungen für Ihre Wetterstationen einzurichten.",
+    "button": "Jetzt upgraden"
+  },
+  
+  "emailRecipients": {
+    "title": "E-Mail-Empfänger",
+    "placeholder": "E-Mail-Adresse eingeben",
+    "emptyState": "Fügen Sie E-Mail-Adressen hinzu, um Benachrichtigungen zu erhalten, wenn Sie auf einen Premium-Plan upgraden."
+  },
+  
+  "alerts": {
+    "title": "Benachrichtigungen",
+    "createTitle": "Neue Benachrichtigung erstellen",
+    "showForm": "Formular anzeigen",
+    "hideForm": "Formular ausblenden",
+    "availableWithPremium": "Verfügbar mit Premium",
+    "noAlertsTitle": "Keine Benachrichtigungen konfiguriert",
+    "noAlertsDescription": "Richten Sie Benachrichtigungen ein, um Mitteilungen zu erhalten, wenn bestimmte Bedingungen an Ihren Wetterstationen erfüllt sind. Sie können Werte, Bereiche überwachen oder zeitbasierte Benachrichtigungen einrichten.",
+    "premiumDescription": "Mit einem Premium-Konto können Sie Benachrichtigungen einrichten, um Mitteilungen zu erhalten, wenn bestimmte Bedingungen an Ihren Wetterstationen erfüllt sind.",
+    "upgradeButton": "Upgraden für Zugriff auf Benachrichtigungen"
+  },
+  
+  "alertForm": {
+    "alertType": "Benachrichtigungstyp",
+    "valueType": "Wertbasiert",
+    "rangeType": "Bereichsbasiert",
+    "timeType": "Zeitbasiert",
+    "selectStation": "Station auswählen",
+    "selectAStation": "Wählen Sie eine Station aus",
+    "selectSensor": "Sensor auswählen",
+    "selectASensor": "Wählen Sie einen Sensor aus",
+    "recipients": "Empfänger",
+    "currentValue": "Aktueller Wert",
+    "value": "Wert",
+    "comparison": "Vergleich",
+    "greaterThan": "Größer als",
+    "lessThan": "Kleiner als",
+    "minimumValue": "Minimalwert",
+    "maximumValue": "Maximalwert",
+    "targetTime": "Zielzeit",
+    "errorTitle": "Bitte beheben Sie die folgenden Fehler:",
+    "cancelButton": "Abbrechen",
+    "addButton": "Benachrichtigung hinzufügen",
+    "errors": {
+      "alertTypeRequired": "Benachrichtigungstyp ist erforderlich",
+      "stationRequired": "Stationsauswahl ist erforderlich",
+      "sensorRequired": "Sensorauswahl ist erforderlich",
+      "emailRequired": "Mindestens ein E-Mail-Empfänger ist erforderlich",
+      "valueRequired": "Wert ist für wertbasierte Benachrichtigungen erforderlich",
+      "comparisonRequired": "Vergleichsoperator ist für wertbasierte Benachrichtigungen erforderlich",
+      "minValueRequired": "Minimalwert ist für bereichsbasierte Benachrichtigungen erforderlich",
+      "maxValueRequired": "Maximalwert ist für bereichsbasierte Benachrichtigungen erforderlich",
+      "targetTimeRequired": "Zielzeit ist für zeitbasierte Benachrichtigungen erforderlich",
+      "missingRequiredInfo": "Erforderliche Informationen fehlen",
+      "invalidSelection": "Ungültige Stations- oder Sensorauswahl"
+    }
+  },
+  
+  "alertItem": {
+    "valueAlert": "Wertbenachrichtigung",
+    "rangeAlert": "Bereichsbenachrichtigung",
+    "timeAlert": "Zeitbenachrichtigung",
+    "station": "Station",
+    "sensor": "Sensor",
+    "recipients": "Empfänger",
+    "triggerWhen": "Auslösung wenn",
+    "triggerRange": "Auslösung wenn Wert außerhalb des Bereichs",
+    "triggerAt": "Auslösung um",
+    "currentValue": "Aktueller Wert",
+    "monitoring": "Überwachung",
+    "alertTriggered": "Benachrichtigung ausgelöst"
+  },
+  
+  "helpModal": {
+    "title": "Leitfaden zum Benachrichtigungssystem",
+    "backButton": "Zurück zu Benachrichtigungen",
+    "introduction": "Das Benachrichtigungssystem ermöglicht es Ihnen, Ihre Wetterstationen zu überwachen und Mitteilungen zu erhalten, wenn bestimmte Bedingungen erfüllt sind.",
+    "emailRecipientsTitle": "E-Mail-Empfänger",
+    "emailRecipientsDescription": "Fügen Sie zuerst die E-Mail-Adressen hinzu, an die Sie Benachrichtigungen erhalten möchten. Sie können mehrere Empfänger hinzufügen, die für alle Ihre Benachrichtigungen verfügbar sein werden.",
+    "alertTypesTitle": "Benachrichtigungstypen",
+    "valueBased": {
+      "title": "Wertbasierte Benachrichtigungen",
+      "description": "Werden ausgelöst, wenn der Wert eines Sensors einen bestimmten Schwellenwert über- oder unterschreitet. Zum Beispiel, Benachrichtigung, wenn die Temperatur 30°C übersteigt."
+    },
+    "rangeBased": {
+      "title": "Bereichsbasierte Benachrichtigungen",
+      "description": "Werden ausgelöst, wenn der Wert eines Sensors außerhalb eines definierten Bereichs liegt. Zum Beispiel, Benachrichtigung, wenn die Luftfeuchtigkeit nicht zwischen 40% und 60% liegt."
+    },
+    "timeBased": {
+      "title": "Zeitbasierte Benachrichtigungen",
+      "description": "Legen Sie Benachrichtigungen für bestimmte zukünftige Zeiten fest. Das System wird unser Vorhersagemodell verwenden, um den Wert zu diesem Zeitpunkt zu schätzen und Sie 24 Stunden vorher zu benachrichtigen."
+    },
+    "bestPracticesTitle": "Bewährte Methoden",
+    "bestPracticesList": [
+      "Beginnen Sie mit einigen wichtigen Benachrichtigungen und passen Sie sie nach Bedarf an",
+      "Verwenden Sie sinnvolle Schwellenwerte basierend auf Ihren lokalen Wettermustern",
+      "Erwägen Sie die Verwendung mehrerer Benachrichtigungstypen für kritische Messungen",
+      "Überprüfen und aktualisieren Sie Ihre Benachrichtigungen regelmäßig, um sicherzustellen, dass sie relevant bleiben"
+    ]
+  }
+} 

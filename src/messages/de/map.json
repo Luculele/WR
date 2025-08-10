@@ -1,0 +1,31 @@
+{
+  "pageTitle": "Karte der Wetterstationen",
+  "pageSubtitle": "Sehen Sie alle Ihre Wetterstationen auf der Karte",
+  "premiumFeature": "Premium-Funktion",
+  "loading": "Karte wird geladen...",
+  
+  "stationDetails": {
+    "location": "Standort",
+    "status": "Status",
+    "temperature": "Temperatur",
+    "humidity": "Luftfeuchtigkeit",
+    "windSpeed": "Windgeschwindigkeit"
+  },
+  
+  "mapbox": {
+    "loadingError": {
+      "title": "Fehler beim Laden der Karte",
+      "reloadButton": "Seite neu laden"
+    },
+    "popup": {
+      "temp": "Temp",
+      "humidity": "Luftfeuchtigkeit",
+      "wind": "Wind"
+    }
+  },
+  
+  "premiumNotice": {
+    "title": "Premium-Funktion",
+    "description": "Abonnieren Sie, um Zugriff auf die vollständige Karte mit allen Wetterstationen zu erhalten"
+  }
+} 

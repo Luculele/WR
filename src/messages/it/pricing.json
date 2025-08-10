@@ -1,0 +1,68 @@
+{
+  "hero": {
+    "title": "Scegli il Tuo Piano",
+    "subtitle": "Seleziona il piano perfetto per le tue esigenze di monitoraggio meteorologico"
+  },
+  "plans": [
+    {
+      "id": "free",
+      "name": "Gratuito",
+      "price": "0",
+      "description": "Accesso base con funzionalità limitate",
+      "features": [
+        "Stazione meteo demo",
+        "Dashboard base"
+      ],
+      "callToAction": "Inizia Ora"
+    },
+    {
+      "id": "pro",
+      "name": "Pro",
+      "price": "9.99",
+      "description": "Monitoraggio meteorologico professionale",
+      "features": [
+        "Stazioni multiple",
+        "Avvisi",
+        "Dati storici",
+        "Qualità dell'acqua"
+      ],
+      "callToAction": "Passa a Pro"
+    },
+    {
+      "id": "business",
+      "name": "Business",
+      "price": "19.99",
+      "description": "Analisi avanzate per aziende",
+      "features": [
+        "Tutte le funzionalità Pro",
+        "Accesso API",
+        "Analisi avanzate",
+        "Supporto prioritario"
+      ],
+      "callToAction": "Ottieni Business"
+    },
+    {
+      "id": "enterprise",
+      "name": "Enterprise",
+      "price": "49.99",
+      "description": "Soluzione completa per organizzazioni",
+      "features": [
+        "Tutte le funzionalità Business",
+        "Integrazioni personalizzate",
+        "Supporto dedicato",
+        "White labeling"
+      ],
+      "callToAction": "Contatta Vendite"
+    }
+  ],
+  "faqTeaser": {
+    "title": "Hai Domande?",
+    "subtitle": "Visita la nostra pagina FAQ per trovare risposte alle domande più frequenti.",
+    "button": "Visualizza FAQ"
+  },
+  "contact": {
+    "title": "Hai Bisogno di una Soluzione Personalizzata?",
+    "subtitle": "Il nostro team è pronto ad aiutarti a trovare la soluzione perfetta per le tue esigenze specifiche.",
+    "button": "Contattaci"
+  }
+} 

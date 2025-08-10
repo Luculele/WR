@@ -1,0 +1,21 @@
+{
+  "title": "Crea un Account",
+  "fullName": "Nome Completo",
+  "fullNamePlaceholder": "Mario Rossi",
+  "email": "Email",
+  "emailPlaceholder": "tua@email.com",
+  "password": "Password",
+  "passwordPlaceholder": "••••••••",
+  "confirmPassword": "Conferma Password",
+  "confirmPasswordPlaceholder": "••••••••",
+  "createAccount": "Crea Account",
+  "creatingAccount": "Creazione Account...",
+  "alreadyHaveAccount": "Hai già un account?",
+  "signIn": "Accedi",
+  "errors": {
+    "passwordsDoNotMatch": "Le password non corrispondono",
+    "passwordTooShort": "La password deve contenere almeno 8 caratteri",
+    "registrationFailed": "Registrazione fallita",
+    "genericError": "Si è verificato un errore durante la registrazione"
+  }
+} 

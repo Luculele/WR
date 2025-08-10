@@ -1,0 +1,58 @@
+{
+  "hero": {
+    "title": "Domande Frequenti",
+    "subtitle": "Trova le risposte alle domande più comuni su Weather Revolution"
+  },
+  "questions": [
+    {
+      "question": "Che cos'è Weather Revolution?",
+      "answer": "Weather Revolution è una piattaforma di monitoraggio meteorologico in tempo reale progettata principalmente per migliorare la sicurezza dei laghi e rendere questi ambienti più sicuri. Il nostro obiettivo è allertare e consigliare la popolazione per permettere a tutti di trascorrere le giornate al lago in totale serenità. Serviamo anche gli appassionati di sport all'aperto, fornendo dati meteorologici iper-locali attraverso la nostra rete di stazioni meteorologiche posizionate strategicamente."
+    },
+    {
+      "question": "Quanto sono accurati i vostri dati meteorologici?",
+      "answer": "I nostri dati meteorologici sono estremamente accurati, raccolti da stazioni meteorologiche professionali con molteplici sensori. Forniamo aggiornamenti in tempo reale ogni minuto e i nostri dati sono specificamente focalizzati sul microclima delle località sportive."
+    },
+    {
+      "question": "Quante località coprite?",
+      "answer": "Attualmente copriamo la regione del Ticino ma stiamo pianificando di espanderci in tutta Europa. La nostra rete è in costante espansione - controlla la nostra homepage per vedere tutte le località attuali."
+    },
+    {
+      "question": "Posso accedere ai dati meteorologici storici?",
+      "answer": "Sì, con i nostri piani Pro, Business ed Enterprise, puoi accedere ai dati meteorologici storici. Questo è utile per analizzare modelli e pianificare attività future basate sulla storia meteorologica."
+    },
+    {
+      "question": "Come posso installare una stazione meteorologica nella mia località?",
+      "answer": "Se sei interessato ad avere una stazione Weather Revolution nella tua località, contattaci attraverso la nostra pagina Contatti. Il nostro team valuterà la fattibilità e discuterà con te le opzioni di installazione."
+    },
+    {
+      "question": "Qual è la differenza tra i piani di abbonamento?",
+      "answer": "Ti invitiamo a visitare la nostra pagina dei Prezzi per visualizzare tutti i dettagli e le caratteristiche dei nostri diversi piani di abbonamento."
+    },
+    {
+      "question": "Posso ricevere avvisi meteorologici?",
+      "answer": "Sì, i nostri piani Pro e superiori includono avvisi meteorologici personalizzabili. Puoi configurare notifiche per condizioni specifiche come soglie di velocità del vento, cambiamenti di temperatura o precipitazioni in arrivo."
+    },
+    {
+      "question": "Come accedo ai dati meteorologici?",
+      "answer": "Puoi accedere ai nostri dati meteorologici attraverso la nostra piattaforma web e app mobile. Per informazioni sull'accesso API, ti invitiamo a contattarci attraverso la nostra pagina Contatti."
+    },
+    {
+      "question": "È disponibile un'app mobile?",
+      "answer": "Non ancora, la stiamo costruendo! Ma la piattaforma web è completamente responsive su dispositivi mobili, tablet e desktop, fornendo dati e funzionalità in tempo reale, ottimizzati per l'accesso in mobilità."
+    },
+    {
+      "question": "Come posso contattare il supporto clienti?",
+      "answer": "Puoi raggiungere il nostro team di supporto clienti attraverso la pagina Contatti sul nostro sito web. Gli abbonati Pro, Business ed Enterprise ricevono supporto prioritario con tempi di risposta più rapidi."
+    }
+  ],
+  "stillHaveQuestions": {
+    "title": "Hai Ancora Domande?",
+    "subtitle": "Il nostro team è qui per aiutarti. Contattaci per un'assistenza personalizzata.",
+    "button": "Contattaci"
+  },
+  "getStarted": {
+    "title": "Pronto per Iniziare?",
+    "subtitle": "Scegli il piano che meglio si adatta alle tue esigenze e inizia a ottenere dati meteorologici accurati in tempo reale oggi stesso.",
+    "button": "Visualizza Prezzi"
+  }
+} 

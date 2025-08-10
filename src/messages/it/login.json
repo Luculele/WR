@@ -1,0 +1,27 @@
+{
+  "title": "Weather Revolution",
+  "email": "Email",
+  "emailPlaceholder": "tua@email.com",
+  "password": "Password",
+  "passwordPlaceholder": "••••••••",
+  "forgotPassword": "Password dimenticata?",
+  "signIn": "Accedi",
+  "signingIn": "Accesso in corso...",
+  "forceLogout": "Disconnetti l'altro dispositivo e accedi qui",
+  "processing": "Elaborazione...",
+  "noAccount": "Non hai un account?",
+  "signUp": "Registrati",
+  "loading": "Caricamento...",
+  "registrationSuccess": "Registrazione completata! Ora puoi accedere.",
+  "deviceError": "Impossibile identificare il dispositivo. Riprova.",
+  "loginError": "Si è verificato un errore durante l'accesso",
+  "forceLogoutError": "Si è verificato un errore durante la disconnessione forzata",
+  "alreadyLoggedIn": "Questo account è già connesso su un altro dispositivo.",
+  "sessionTerminated": "Sessione precedente terminata. Accesso in corso...",
+  "errorMessages": {
+    "session_expired": "La tua sessione è scaduta o hai effettuato l'accesso da un altro dispositivo, devi autenticarti di nuovo",
+    "invalid_credentials": "Email o password non valide",
+    "account_locked": "Il tuo account è stato bloccato a causa di troppi tentativi di accesso falliti",
+    "maintenance": "Il sistema è attualmente in manutenzione, riprova più tardi"
+  }
+} 

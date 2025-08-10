@@ -1,0 +1,43 @@
+{
+  "states": {
+    "verifying": {
+      "title": "Überprüfung Ihrer E-Mail",
+      "message": "Bitte warten Sie, während wir Ihre E-Mail-Adresse überprüfen..."
+    },
+    "success": {
+      "title": "E-Mail Bestätigt",
+      "message": "Ihre E-Mail wurde erfolgreich bestätigt!",
+      "description": "Vielen Dank für die Bestätigung Ihrer E-Mail-Adresse. Sie können jetzt auf alle Funktionen von Weather Revolution zugreifen.",
+      "signInButton": "Anmelden"
+    },
+    "error": {
+      "title": "Überprüfung Fehlgeschlagen",
+      "defaultMessage": "Bei der Überprüfung Ihrer E-Mail ist ein Fehler aufgetreten.",
+      "errors": {
+        "tokenMissing": "Überprüfungstoken fehlt",
+        "verificationFailed": "Überprüfung fehlgeschlagen",
+        "genericError": "Während der Überprüfung ist ein Fehler aufgetreten"
+      }
+    }
+  },
+  "resend": {
+    "title": "Bestätigungs-E-Mail erneut senden",
+    "description": "Wenn Ihr Bestätigungslink abgelaufen oder ungültig ist, können Sie einen neuen anfordern:",
+    "form": {
+      "emailLabel": "E-Mail-Adresse",
+      "emailPlaceholder": "ihre@email.com",
+      "submitButton": {
+        "idle": "Bestätigungs-E-Mail erneut senden",
+        "sending": "Wird gesendet..."
+      },
+      "errors": {
+        "emailRequired": "Bitte geben Sie Ihre E-Mail-Adresse ein",
+        "sendFailed": "Bestätigungs-E-Mail konnte nicht erneut gesendet werden",
+        "genericError": "Beim erneuten Senden der Bestätigungs-E-Mail ist ein Fehler aufgetreten"
+      },
+      "success": "Die Bestätigungs-E-Mail wurde an Ihren Posteingang gesendet. Bitte überprüfen Sie Ihre E-Mail und folgen Sie den Anweisungen."
+    }
+  },
+  "return": "Zurück zur Startseite",
+  "loading": "Wird geladen..."
+} 

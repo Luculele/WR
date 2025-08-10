@@ -1,0 +1,21 @@
+{
+  "title": "Create an Account",
+  "fullName": "Full Name",
+  "fullNamePlaceholder": "John Doe",
+  "email": "Email",
+  "emailPlaceholder": "your@email.com",
+  "password": "Password",
+  "passwordPlaceholder": "••••••••",
+  "confirmPassword": "Confirm Password",
+  "confirmPasswordPlaceholder": "••••••••",
+  "createAccount": "Create Account",
+  "creatingAccount": "Creating Account...",
+  "alreadyHaveAccount": "Already have an account?",
+  "signIn": "Sign in",
+  "errors": {
+    "passwordsDoNotMatch": "Passwords do not match",
+    "passwordTooShort": "Password must be at least 8 characters",
+    "registrationFailed": "Registration failed",
+    "genericError": "An error occurred during registration"
+  }
+} 

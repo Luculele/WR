@@ -1,0 +1,74 @@
+{
+  "hero": {
+    "title": "Chi Siamo",
+    "subtitle": "Trasformiamo il modo in cui gli appassionati di sport all'aria aperta accedono e utilizzano i dati meteorologici"
+  },
+  "story": {
+    "title": "La Nostra Storia",
+    "paragraph1": "Weather Revolution è nata nel 2023 quando abbiamo deciso di creare una rete di stazioni meteorologiche nei luoghi dedicati allo sport. Le previsioni meteorologiche generiche non catturano le condizioni microclimatiche che fanno la differenza per gli sport acquatici.",
+    "paragraph2": "Abbiamo installato la prima stazione Weather Revolution sul Lago di Lugano e condiviso i dati con amici. La voce si è diffusa rapidamente nella comunità sportiva, e la domanda di più stazioni in altri luoghi è cresciuta.",
+    "paragraph3": "Oggi ci impegniamo a espandere la nostra rete in tutta la Svizzera e nei paesi vicini, fornendo dati meteorologici iper-locali in tempo reale che aiutano gli atleti a prendere decisioni migliori su quando e dove praticare i loro sport."
+  },
+  "mission": {
+    "title": "La Nostra Missione",
+    "paragraph1": "Crediamo che l'accesso a dati meteorologici accurati e iper-locali dovrebbe essere disponibile per tutti coloro che ne hanno bisogno - non solo per le grandi organizzazioni con budget elevati.",
+    "paragraph2": "La nostra missione è costruire la più grande rete di stazioni meteorologiche alimentate dalla comunità nei luoghi dedicati allo sport, fornendo dati in tempo reale che migliorano la sicurezza, le prestazioni e il divertimento per gli atleti ovunque.",
+    "paragraph3": "Ci impegniamo a creare tecnologia che sia sia sofisticata nelle sue capacità che semplice nella sua usabilità, rendendo le informazioni meteorologiche di livello professionale accessibili a tutti."
+  },
+  "team": {
+    "title": "Il Nostro Team",
+    "subtitle": "Conosci le persone appassionate dietro Weather Revolution",
+    "members": [
+      {
+        "name": "Matteo Del Grande",
+        "role": "Fondatore e CEO",
+        "bio": "Matteo è il fondatore di Weather Revolution e ha una vasta esperienza nel campo dell'automazione e dell'elettronica. La sua passione per gli sport all'aria aperta lo ha portato a creare Weather Revolution."
+      },
+      {
+        "name": "Federico Alejandro Gritti",
+        "role": "Co-fondatore e Capo Ingegnere",
+        "bio": "Federico è il co-fondatore di Weather Revolution e guida il team di ingegneria. Ha una vasta esperienza nel campo dell'elettronica e dell'IoT."
+      },
+      {
+        "name": "Miro Rava",
+        "role": "Ingegnere del Software ed Esperto di AI",
+        "bio": "Miro è l'ingegnere del software ed esperto di AI di Weather Revolution. Ha una passione per la tecnologia e gli sport all'aria aperta."
+      },
+      {
+        "name": "Cristian Brugnara",
+        "role": "Capo Ingegnere AI",
+        "bio": "Cristian è il capo ingegnere AI di Weather Revolution. Si concentra sulla creazione di soluzioni innovative che aiutano gli atleti a prendere decisioni migliori su quando e dove godersi i loro sport."
+      }
+    ],
+    "joinUs": {
+      "title": "Unisciti al Nostro Team",
+      "description": "Siamo sempre alla ricerca di individui di talento appassionati di meteorologia, tecnologia e sport all'aria aperta.",
+      "button": "Vedi Posizioni Aperte"
+    }
+  },
+  "values": {
+    "title": "I Nostri Valori",
+    "items": [
+      {
+        "title": "Innovazione",
+        "description": "Spingiamo continuamente i confini di ciò che è possibile con la tecnologia di monitoraggio meteorologico."
+      },
+      {
+        "title": "Comunità",
+        "description": "Crediamo nel potere della comunità per creare reti preziose che avvantaggiano tutti."
+      },
+      {
+        "title": "Sostenibilità",
+        "description": "Le nostre stazioni sono progettate per essere efficienti dal punto di vista energetico ed ecologiche."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Pronto a Sperimentare Weather Revolution?",
+    "description": "Unisciti a migliaia di atleti che si affidano ogni giorno ai nostri dati meteorologici iper-locali.",
+    "buttons": {
+      "register": "Registrati Ora",
+      "contact": "Contattaci"
+    }
+  }
+} 

@@ -1,0 +1,80 @@
+{
+  "title": "Weather Dashboard",
+  "subtitle": "Real-time weather data from your stations",
+  "status": {
+    "offline": "This station is offline!",
+    "lastUpdate": "Last update was:",
+    "timeUnits": {
+      "days": "d",
+      "hours": "h",
+      "minutes": "m",
+      "ago": "ago!"
+    },
+    "limitedPreview": "Limited Preview"
+  },
+  "stationSelector": {
+    "label": "Select Weather Station",
+    "status": {
+      "offline": "Offline",
+      "maintenance": "Maintenance"
+    }
+  },
+  "stationInfo": {
+    "lastUpdated": "Last updated:",
+    "subscriptionRequired": "Subscription required for real-time updates",
+    "camera": {
+      "active": "Active"
+    },
+    "battery": {
+      "high": "High",
+      "medium": "Medium",
+      "low": "Low",
+      "critical": "Critical"
+    }
+  },
+  "sections": {
+    "atmospheric": "Atmospheric Conditions",
+    "measurements": {
+      "airTemp": "Air Temp",
+      "pressure": "Pressure",
+      "altitude": "Altitude",
+      "humidity": "Humidity",
+      "rainfall": "Rainfall",
+      "waterTemp": "Water Temp",
+      "windSpeed": "Wind Speed",
+      "windDirection": "Wind Direction",
+      "max": "max"
+    },
+    "sampleData": "Sample data only"
+  },
+  "charts": {
+    "temperatureTrend": "Temperature Trend",
+    "windHumidity": "Wind Speed & Humidity",
+    "loading": "Loading...",
+    "axes": {
+      "temperature": "Temperature (°C)",
+      "airTemperature": "Air Temperature (°C)",
+      "waterTemperature": "Water Temperature (°C)",
+      "ambientTemperature": "Ambient Temperature (°C)",
+      "windSpeed": "Wind Speed (km/h)",
+      "humidity": "Humidity (%)",
+      "batteryVoltage": "Battery Voltage (V)"
+    }
+  },
+  "camera": {
+    "title": "Live Camera Feed",
+    "offline": "Camera offline",
+    "live": "LIVE",
+    "notice": "Camera runs for 15 seconds every hour to conserve battery"
+  },
+  "power": {
+    "title": "Power Status"
+  },
+  "premium": {
+    "title": "Premium Feature",
+    "historical": "Subscribe to access historical data",
+    "camera": "Subscribe to access live camera feed",
+    "power": "Subscribe to access power monitoring",
+    "upgrade": "Upgrade"
+  }
+} 

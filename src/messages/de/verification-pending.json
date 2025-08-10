@@ -1,0 +1,32 @@
+{
+  "title": "Bestätigen Sie Ihre E-Mail",
+  "registrationSuccess": {
+    "heading": "Registrierung erfolgreich!",
+    "message": "Bevor Sie sich anmelden können, bestätigen Sie bitte Ihre E-Mail-Adresse."
+  },
+  "emailSent": {
+    "intro": "Wir haben einen Bestätigungslink gesendet an:",
+    "instruction": "Bitte überprüfen Sie Ihren Posteingang und klicken Sie auf den Bestätigungslink, um Ihr Konto zu aktivieren."
+  },
+  "noEmail": {
+    "heading": "Keine E-Mail erhalten?",
+    "instructions": "Wenn Sie die E-Mail nicht in Ihrem Posteingang sehen:",
+    "checkSpam": "Überprüfen Sie Ihren Spam- oder Junk-Ordner",
+    "checkAddress": "Stellen Sie sicher, dass Sie die richtige E-Mail-Adresse eingegeben haben",
+    "allowTime": "Geben Sie der E-Mail ein paar Minuten Zeit anzukommen"
+  },
+  "resendEmail": {
+    "button": {
+      "idle": "Bestätigungs-E-Mail erneut senden",
+      "sending": "Wird gesendet..."
+    },
+    "success": "Die Bestätigungs-E-Mail wurde erneut an Ihren Posteingang gesendet. Bitte überprüfen Sie Ihre E-Mail und folgen Sie den Anweisungen.",
+    "error": {
+      "missing": "E-Mail-Adresse fehlt",
+      "failed": "Bestätigungs-E-Mail konnte nicht erneut gesendet werden",
+      "generic": "Beim erneuten Senden der Bestätigungs-E-Mail ist ein Fehler aufgetreten"
+    }
+  },
+  "return": "Zurück zur Startseite",
+  "loading": "Wird geladen..."
+} 

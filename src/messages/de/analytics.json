@@ -1,0 +1,64 @@
+{
+  "pageTitle": "Analyse",
+  "pageSubtitle": "Vergleichen Sie Sensordaten verschiedener Wetterstationen und sehen Sie Vorhersagen",
+  "premiumFeature": "Premium-Funktion",
+  
+  "selectionPanel": {
+    "stationsTitle": "Wetterstationen",
+    "sensorsTitle": "Sensoren",
+    "optionsTitle": "Optionen",
+    "timeRange": {
+      "title": "Zeitraum",
+      "24h": "24 Stunden",
+      "7d": "7 Tage",
+      "30d": "30 Tage"
+    },
+    "predictions": {
+      "title": "Vorhersagen anzeigen",
+      "label": "Zeitreihenvorhersagen einbeziehen",
+      "premiumRequired": "Zeitreihenvorhersage ist mit einem kostenpflichtigen Abonnement verfügbar.",
+      "not30dAvailable": "Vorhersagen sind in der 30-Tage-Ansicht nicht verfügbar."
+    }
+  },
+
+  "chart": {
+    "title": "Datenvisualisierung",
+    "disclaimerButton": "Vorhersage-Haftungsausschluss",
+    "noDataTitle": "Keine Daten zur Anzeige",
+    "noDataDescription": "Bitte wählen Sie mindestens eine Wetterstation und einen Sensor aus, um das Diagramm anzuzeigen.",
+    "loading": "Wird geladen...",
+    "resetZoom": "Zoom zurücksetzen",
+    "zoomInstructions": "Verwenden Sie das Mausrad zum Zoomen, halten Sie Umschalt + ziehen Sie, um einen bestimmten Bereich auszuwählen, oder ziehen Sie zum Verschieben."
+  },
+
+  "premium": {
+    "title": "Upgraden Sie für Zugriff auf erweiterte Analysen",
+    "description": "Schalten Sie Zeitreihenvorhersagen, Exportfunktionen und Zugriff auf historische Daten für alle Wetterstationen frei.",
+    "button": "Jetzt upgraden"
+  },
+
+  "disclaimer": {
+    "backButton": "Zurück zur Analyse",
+    "title": "Vorhersage-Haftungsausschluss",
+    "intro": "Weather Revolution bietet Zeitreihenvorhersagen als ergänzende Funktion nur zu Informationszwecken an.",
+    "liability": {
+      "title": "Keine Haftung für Vorhersagen",
+      "description": "Die in unserer Anwendung angezeigten Vorhersagedaten werden mithilfe algorithmischer Modelle basierend auf historischen Mustern generiert. Wetter ist von Natur aus unvorhersehbar, und obwohl wir uns um Genauigkeit bemühen, können wir die Präzision von angezeigten Prognosen oder Vorhersagen nicht garantieren."
+    },
+    "responsibility": {
+      "title": "Verantwortung des Benutzers",
+      "description": "Durch die Nutzung unserer Vorhersagefunktionen erkennen Sie an und stimmen zu, dass:",
+      "points": [
+        "Alle Entscheidungen oder Handlungen, die Sie auf Grundlage unserer Vorhersagedaten treffen, vollständig auf Ihr eigenes Risiko und Ermessen erfolgen",
+        "Weather Revolution haftet nicht für Schäden, Verluste oder Folgen, die aus der Nutzung von Vorhersagedaten resultieren",
+        "Unsere Vorhersagealgorithmen haben Einschränkungen und berücksichtigen möglicherweise keine plötzlichen Änderungen in Wettermustern",
+        "Vorhersagedaten sollten als eine von vielen Quellen verwendet werden, wenn wetterabhängige Entscheidungen getroffen werden"
+      ]
+    },
+    "bestPractices": {
+      "title": "Bewährte Praktiken",
+      "description": "Wir empfehlen, Vorhersagen immer mit offiziellen Wetterdiensten abzugleichen, besonders für die Notfallplanung."
+    },
+    "contact": "Wenn Sie Fragen zu diesem Haftungsausschluss oder unseren Vorhersagefunktionen haben, kontaktieren Sie bitte unser Support-Team oder besuchen Sie die Seite"
+  }
+} 

@@ -1,0 +1,43 @@
+{
+  "states": {
+    "verifying": {
+      "title": "Verifying Your Email",
+      "message": "Please wait while we verify your email address..."
+    },
+    "success": {
+      "title": "Email Verified",
+      "message": "Your email has been successfully verified!",
+      "description": "Thank you for verifying your email address. You can now access all features of Weather Revolution.",
+      "signInButton": "Sign In"
+    },
+    "error": {
+      "title": "Verification Failed",
+      "defaultMessage": "There was an error verifying your email.",
+      "errors": {
+        "tokenMissing": "Verification token is missing",
+        "verificationFailed": "Verification failed",
+        "genericError": "An error occurred during verification"
+      }
+    }
+  },
+  "resend": {
+    "title": "Resend Verification Email",
+    "description": "If your verification link has expired or is invalid, you can request a new one:",
+    "form": {
+      "emailLabel": "Email Address",
+      "emailPlaceholder": "your@email.com",
+      "submitButton": {
+        "idle": "Resend Verification Email",
+        "sending": "Sending..."
+      },
+      "errors": {
+        "emailRequired": "Please enter your email address",
+        "sendFailed": "Failed to resend verification email",
+        "genericError": "An error occurred while resending verification email"
+      },
+      "success": "Verification email has been sent to your inbox. Please check your email and follow the instructions."
+    }
+  },
+  "return": "Return to home page",
+  "loading": "Loading..."
+} 

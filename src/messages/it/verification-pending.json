@@ -1,0 +1,32 @@
+{
+  "title": "Verifica la Tua Email",
+  "registrationSuccess": {
+    "heading": "Registrazione riuscita!",
+    "message": "Prima di poter accedere, verifica il tuo indirizzo email."
+  },
+  "emailSent": {
+    "intro": "Abbiamo inviato un link di verifica a:",
+    "instruction": "Controlla la tua casella di posta e clicca sul link di verifica per attivare il tuo account."
+  },
+  "noEmail": {
+    "heading": "Non hai ricevuto l'email?",
+    "instructions": "Se non vedi l'email nella tua casella di posta:",
+    "checkSpam": "Controlla la cartella spam o posta indesiderata",
+    "checkAddress": "Assicurati di aver inserito l'indirizzo email corretto",
+    "allowTime": "Concedi qualche minuto affinché l'email arrivi"
+  },
+  "resendEmail": {
+    "button": {
+      "idle": "Rinvia Email di Verifica",
+      "sending": "Invio in corso..."
+    },
+    "success": "L'email di verifica è stata reinviata alla tua casella di posta. Controlla la tua email e segui le istruzioni.",
+    "error": {
+      "missing": "Indirizzo email mancante",
+      "failed": "Impossibile rinviare l'email di verifica",
+      "generic": "Si è verificato un errore durante il rinvio dell'email di verifica"
+    }
+  },
+  "return": "Torna alla pagina iniziale",
+  "loading": "Caricamento..."
+} 

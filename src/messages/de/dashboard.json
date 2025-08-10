@@ -1,0 +1,80 @@
+{
+  "title": "Wetter-Dashboard",
+  "subtitle": "Echtzeit-Wetterdaten von Ihren Stationen",
+  "status": {
+    "offline": "Diese Station ist offline!",
+    "lastUpdate": "Letzte Aktualisierung vor:",
+    "timeUnits": {
+      "days": "T",
+      "hours": "h",
+      "minutes": "m",
+      "ago": "!"
+    },
+    "limitedPreview": "Eingeschränkte Vorschau"
+  },
+  "stationSelector": {
+    "label": "Wetterstation auswählen",
+    "status": {
+      "offline": "Offline",
+      "maintenance": "Wartung"
+    }
+  },
+  "stationInfo": {
+    "lastUpdated": "Zuletzt aktualisiert:",
+    "subscriptionRequired": "Abonnement erforderlich für Echtzeit-Updates",
+    "camera": {
+      "active": "Aktiv"
+    },
+    "battery": {
+      "high": "Hoch",
+      "medium": "Mittel",
+      "low": "Niedrig",
+      "critical": "Kritisch"
+    }
+  },
+  "sections": {
+    "atmospheric": "Atmosphärische Bedingungen",
+    "measurements": {
+      "airTemp": "Lufttemp.",
+      "pressure": "Druck",
+      "altitude": "Höhe",
+      "humidity": "Luftfeuchtigkeit",
+      "rainfall": "Niederschlag",
+      "waterTemp": "Wassertemp.",
+      "windSpeed": "Windgeschwindigkeit",
+      "windDirection": "Windrichtung",
+      "max": "max"
+    },
+    "sampleData": "Nur Beispieldaten"
+  },
+  "charts": {
+    "temperatureTrend": "Temperaturtrend",
+    "windHumidity": "Windgeschwindigkeit und Luftfeuchtigkeit",
+    "loading": "Wird geladen...",
+    "axes": {
+      "temperature": "Temperatur (°C)",
+      "airTemperature": "Lufttemperatur (°C)",
+      "waterTemperature": "Wassertemperatur (°C)",
+      "ambientTemperature": "Umgebungstemperatur (°C)",
+      "windSpeed": "Windgeschwindigkeit (km/h)",
+      "humidity": "Luftfeuchtigkeit (%)",
+      "batteryVoltage": "Batteriespannung (V)"
+    }
+  },
+  "camera": {
+    "title": "Live-Kamera-Feed",
+    "offline": "Kamera offline",
+    "live": "LIVE",
+    "notice": "Die Kamera läuft jede Stunde 15 Sekunden lang, um Batterie zu sparen"
+  },
+  "power": {
+    "title": "Stromversorgungsstatus"
+  },
+  "premium": {
+    "title": "Premium-Funktion",
+    "historical": "Abonnieren Sie für Zugriff auf historische Daten",
+    "camera": "Abonnieren Sie für Zugriff auf den Live-Kamera-Feed",
+    "power": "Abonnieren Sie für Zugriff auf die Stromüberwachung",
+    "upgrade": "Upgraden"
+  }
+} 

@@ -1,0 +1,18 @@
+{
+  "navigation": {
+    "dashboard": "Dashboard",
+    "analytics": "Analyse",
+    "map": "Karte",
+    "alerts": "Benachrichtigungen",
+    "regions": "Regionen",
+    "settings": "Einstellungen",
+    "administration": "Verwaltung"
+  },
+  "logout": "Abmelden",
+  "subscription": {
+    "pro": "Pro-Plan",
+    "business": "Business-Plan",
+    "enterprise": "Enterprise-Plan",
+    "free": "Kostenloser Plan"
+  }
+} 

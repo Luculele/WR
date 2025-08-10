@@ -1,0 +1,18 @@
+{
+  "navigation": {
+    "dashboard": "Tableau de Bord",
+    "analytics": "Analyses",
+    "map": "Carte",
+    "alerts": "Alertes",
+    "regions": "Régions",
+    "settings": "Paramètres",
+    "administration": "Administration"
+  },
+  "logout": "Déconnexion",
+  "subscription": {
+    "pro": "Forfait Pro",
+    "business": "Forfait Business",
+    "enterprise": "Forfait Entreprise",
+    "free": "Forfait Gratuit"
+  }
+} 

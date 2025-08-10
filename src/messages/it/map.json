@@ -1,0 +1,31 @@
+{
+  "pageTitle": "Mappa delle Stazioni Meteo",
+  "pageSubtitle": "Visualizza tutte le tue stazioni meteo sulla mappa",
+  "premiumFeature": "Funzionalità Premium",
+  "loading": "Caricamento mappa...",
+  
+  "stationDetails": {
+    "location": "Posizione",
+    "status": "Stato",
+    "temperature": "Temperatura",
+    "humidity": "Umidità",
+    "windSpeed": "Velocità del Vento"
+  },
+  
+  "mapbox": {
+    "loadingError": {
+      "title": "Errore di Caricamento Mappa",
+      "reloadButton": "Ricarica Pagina"
+    },
+    "popup": {
+      "temp": "Temp",
+      "humidity": "Umidità",
+      "wind": "Vento"
+    }
+  },
+  
+  "premiumNotice": {
+    "title": "Funzionalità Premium",
+    "description": "Abbonati per accedere alla mappa completa con tutte le stazioni meteo"
+  }
+} 

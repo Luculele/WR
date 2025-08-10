@@ -1,0 +1,64 @@
+{
+  "pageTitle": "Analytique",
+  "pageSubtitle": "Comparez les données des capteurs entre différentes stations météo et visualisez les prédictions",
+  "premiumFeature": "Fonctionnalité Premium",
+  
+  "selectionPanel": {
+    "stationsTitle": "Stations Météo",
+    "sensorsTitle": "Capteurs",
+    "optionsTitle": "Options",
+    "timeRange": {
+      "title": "Période",
+      "24h": "24 Heures",
+      "7d": "7 Jours",
+      "30d": "30 Jours"
+    },
+    "predictions": {
+      "title": "Afficher les Prédictions",
+      "label": "Inclure les prédictions de séries temporelles",
+      "premiumRequired": "La prédiction de séries temporelles est disponible avec un abonnement payant.",
+      "not30dAvailable": "Les prédictions ne sont pas disponibles dans la vue sur 30 jours."
+    }
+  },
+
+  "chart": {
+    "title": "Visualisation des Données",
+    "disclaimerButton": "Avertissement sur les Prédictions",
+    "noDataTitle": "Aucune Donnée à Afficher",
+    "noDataDescription": "Veuillez sélectionner au moins une station météo et un capteur pour afficher le graphique.",
+    "loading": "Chargement...",
+    "resetZoom": "Réinitialiser le Zoom",
+    "zoomInstructions": "Utilisez la molette de la souris pour zoomer, maintenez Maj + faites glisser pour sélectionner une zone spécifique, ou faites glisser pour déplacer."
+  },
+
+  "premium": {
+    "title": "Passez à la version supérieure pour accéder aux analyses avancées",
+    "description": "Débloquez les prédictions de séries temporelles, les capacités d'exportation et l'accès aux données historiques pour toutes les stations météo.",
+    "button": "Mettre à Niveau Maintenant"
+  },
+
+  "disclaimer": {
+    "backButton": "Retour à l'Analytique",
+    "title": "Avertissement sur les Prédictions",
+    "intro": "Weather Revolution fournit des prédictions de séries temporelles comme fonctionnalité supplémentaire à titre informatif uniquement.",
+    "liability": {
+      "title": "Aucune Responsabilité pour les Prédictions",
+      "description": "Les données de prévision affichées dans notre application sont générées à l'aide de modèles algorithmiques basés sur des schémas historiques. La météo est par nature imprévisible et, bien que nous visions la précision, nous ne pouvons garantir l'exactitude des prévisions ou prédictions affichées."
+    },
+    "responsibility": {
+      "title": "Responsabilité de l'Utilisateur",
+      "description": "En utilisant nos fonctionnalités de prédiction, vous reconnaissez et acceptez que :",
+      "points": [
+        "Toute décision ou action que vous prenez sur la base de nos données prévisionnelles est entièrement à vos propres risques et à votre discrétion",
+        "Weather Revolution n'est pas responsable des dommages, pertes ou conséquences résultant de l'utilisation des données de prédiction",
+        "Nos algorithmes de prédiction ont des limites et peuvent ne pas tenir compte des changements soudains dans les modèles météorologiques",
+        "Les données de prédiction doivent être utilisées comme l'une des nombreuses sources lors de la prise de décisions dépendantes de la météo"
+      ]
+    },
+    "bestPractices": {
+      "title": "Meilleures Pratiques",
+      "description": "Nous recommandons de toujours recouper les prévisions avec les services météorologiques gouvernementaux, en particulier pour les décisions critiques et pour la planification d'urgence."
+    },
+    "contact": "Si vous avez des questions sur cet avertissement ou nos fonctionnalités de prédiction, veuillez contacter notre équipe d'assistance ou visiter la page"
+  }
+} 

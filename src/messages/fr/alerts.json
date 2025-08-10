@@ -1,0 +1,109 @@
+{
+  "pageTitle": "Gestion des Alertes",
+  "pageSubtitle": "Configurez et gérez les alertes de vos stations météo pour rester informé des changements importants.",
+  "needHelp": "Besoin d'Aide ?",
+  "premiumFeature": "Fonctionnalité Premium",
+  
+  "upgrade": {
+    "title": "Passez à la Version Premium pour Activer les Alertes",
+    "description": "La gestion des alertes est une fonctionnalité premium qui vous permet de recevoir des notifications lorsque des conditions météorologiques spécifiques sont remplies. Mettez à niveau votre compte pour configurer des alertes personnalisées pour vos stations météo.",
+    "button": "Mettre à Niveau Maintenant"
+  },
+  
+  "emailRecipients": {
+    "title": "Destinataires des Emails",
+    "placeholder": "Entrez l'adresse email",
+    "emptyState": "Ajoutez des adresses email pour recevoir des alertes lorsque vous passerez à un forfait premium."
+  },
+  
+  "alerts": {
+    "title": "Alertes",
+    "createTitle": "Créer une Nouvelle Alerte",
+    "showForm": "Afficher le Formulaire",
+    "hideForm": "Masquer le Formulaire",
+    "availableWithPremium": "Disponible avec premium",
+    "noAlertsTitle": "Aucune Alerte Configurée",
+    "noAlertsDescription": "Configurez des alertes pour recevoir des notifications lorsque des conditions spécifiques sont remplies sur vos stations météo. Vous pouvez surveiller des valeurs, des plages ou définir des alertes temporelles.",
+    "premiumDescription": "Avec un compte premium, vous pouvez configurer des alertes pour recevoir des notifications lorsque des conditions spécifiques sont remplies sur vos stations météo.",
+    "upgradeButton": "Mettre à Niveau pour Accéder aux Alertes"
+  },
+  
+  "alertForm": {
+    "alertType": "Type d'Alerte",
+    "valueType": "Basée sur la Valeur",
+    "rangeType": "Basée sur la Plage",
+    "timeType": "Basée sur le Temps",
+    "selectStation": "Sélectionner une Station",
+    "selectAStation": "Sélectionnez une station",
+    "selectSensor": "Sélectionner un Capteur",
+    "selectASensor": "Sélectionnez un capteur",
+    "recipients": "Destinataires",
+    "currentValue": "Valeur actuelle",
+    "value": "Valeur",
+    "comparison": "Comparaison",
+    "greaterThan": "Supérieur à",
+    "lessThan": "Inférieur à",
+    "minimumValue": "Valeur Minimale",
+    "maximumValue": "Valeur Maximale",
+    "targetTime": "Heure Cible",
+    "errorTitle": "Veuillez corriger les erreurs suivantes :",
+    "cancelButton": "Annuler",
+    "addButton": "Ajouter l'Alerte",
+    "errors": {
+      "alertTypeRequired": "Le type d'alerte est requis",
+      "stationRequired": "La sélection de la station est requise",
+      "sensorRequired": "La sélection du capteur est requise",
+      "emailRequired": "Au moins un destinataire email est requis",
+      "valueRequired": "La valeur est requise pour les alertes basées sur la valeur",
+      "comparisonRequired": "L'opérateur de comparaison est requis pour les alertes basées sur la valeur",
+      "minValueRequired": "La valeur minimale est requise pour les alertes basées sur la plage",
+      "maxValueRequired": "La valeur maximale est requise pour les alertes basées sur la plage",
+      "targetTimeRequired": "L'heure cible est requise pour les alertes basées sur le temps",
+      "missingRequiredInfo": "Informations requises manquantes",
+      "invalidSelection": "Sélection de station ou de capteur invalide"
+    }
+  },
+  
+  "alertItem": {
+    "valueAlert": "Alerte de Valeur",
+    "rangeAlert": "Alerte de Plage",
+    "timeAlert": "Alerte Temporelle",
+    "station": "Station",
+    "sensor": "Capteur",
+    "recipients": "Destinataires",
+    "triggerWhen": "Déclenchement quand",
+    "triggerRange": "Déclenchement quand la valeur est hors de la plage",
+    "triggerAt": "Déclenchement à",
+    "currentValue": "Valeur Actuelle",
+    "monitoring": "Surveillance",
+    "alertTriggered": "Alerte Déclenchée"
+  },
+  
+  "helpModal": {
+    "title": "Guide du Système d'Alertes",
+    "backButton": "Retour aux Alertes",
+    "introduction": "Le système d'alertes vous permet de surveiller vos stations météo et de recevoir des notifications lorsque des conditions spécifiques sont remplies.",
+    "emailRecipientsTitle": "Destinataires des Emails",
+    "emailRecipientsDescription": "Tout d'abord, ajoutez les adresses email où vous souhaitez recevoir les notifications. Vous pouvez ajouter plusieurs destinataires, qui seront disponibles pour toutes vos alertes.",
+    "alertTypesTitle": "Types d'Alertes",
+    "valueBased": {
+      "title": "Alertes Basées sur la Valeur",
+      "description": "Déclenchement lorsque la valeur d'un capteur dépasse ou descend en dessous d'un seuil spécifique. Par exemple, alerte lorsque la température dépasse 30°C."
+    },
+    "rangeBased": {
+      "title": "Alertes Basées sur la Plage",
+      "description": "Déclenchement lorsque la valeur d'un capteur sort d'une plage définie. Par exemple, alerte lorsque l'humidité n'est pas entre 40% et 60%."
+    },
+    "timeBased": {
+      "title": "Alertes Basées sur le Temps",
+      "description": "Définissez des alertes pour des moments futurs spécifiques. Le système utilisera notre modèle de prédiction pour estimer la valeur à ce moment-là et vous avertira 24 heures avant."
+    },
+    "bestPracticesTitle": "Meilleures Pratiques",
+    "bestPracticesList": [
+      "Commencez par quelques alertes clés et ajustez-les en fonction de vos besoins",
+      "Utilisez des seuils significatifs basés sur vos modèles météorologiques locaux",
+      "Envisagez d'utiliser plusieurs types d'alertes pour les mesures critiques",
+      "Examinez et mettez à jour régulièrement vos alertes pour vous assurer qu'elles restent pertinentes"
+    ]
+  }
+} 

@@ -1,0 +1,103 @@
+{
+  "hero": {
+    "title": "Our Technology",
+    "subtitle": "Advanced weather stations for hyper-local and real-time data"
+  },
+  "overview": {
+    "title": "Cutting-edge Technology",
+    "paragraph1": "Weather Revolution stations combine high-precision sensors, IoT connectivity, and artificial intelligence to provide the most accurate and relevant weather data for outdoor sports.",
+    "paragraph2": "Each station is designed to be energy self-sufficient, weather-resistant, and capable of transmitting real-time data even from remote locations.",
+    "paragraph3": "Our network of weather stations is continuously expanding, thanks to collaborations with sports clubs, accommodations, and outdoor sports enthusiasts throughout Europe."
+  },
+  "sensors": {
+    "title": "Sensors and Features",
+    "subtitle": "High-quality components for reliable weather data",
+    "types": {
+      "barometric": {
+        "title": "Barometric Altimeter",
+        "features": [
+          "Measures atmospheric pressure",
+          "Measures temperature",
+          "Measures altitude"
+        ],
+        "description": "Our barometric altimeter provides precise data on atmospheric pressure, temperature, and altitude. These parameters are fundamental for predicting imminent weather changes and are particularly useful for mountain sports."
+      },
+      "bresser": {
+        "title": "Bresser 5-in-1 Station",
+        "features": [
+          "Measures ambient temperature",
+          "Measures relative humidity",
+          "Measures maximum and average wind speed",
+          "Measures wind direction",
+          "Measures accumulated rainfall"
+        ],
+        "description": "The Bresser 5-in-1 station is the heart of our monitoring system. It collects comprehensive data on environmental conditions, including temperature, humidity, wind, and precipitation. This data is essential for outdoor sports such as sailing, kitesurfing, trekking, and cycling."
+      },
+      "water-temp": {
+        "title": "Digital Water Temperature Sensor",
+        "features": [
+          "Measures water temperature"
+        ],
+        "description": "Our digital sensor constantly monitors water temperature, crucial data for water sports such as swimming, sailing, and surfing. Knowing the water temperature is essential for both safety and sports performance."
+      },
+      "battery": {
+        "title": "Battery Monitoring",
+        "features": [
+          "Measures battery voltage"
+        ],
+        "description": "The battery monitoring system ensures continuous operation of our stations even in remote locations. We use high-quality solar panels and batteries, constantly monitored to ensure service reliability."
+      },
+      "camera": {
+        "title": "Camera",
+        "features": [
+          "Activates based on battery voltage and system parameters",
+          "Can be remotely controlled",
+          "Automatically deactivates after a certain interval"
+        ],
+        "description": "Our weather stations can be equipped with cameras that provide real-time images of on-site conditions. This allows users to visually verify the weather situation before heading to their sports activity location."
+      }
+    }
+  },
+  "dataFlow": {
+    "title": "How It Works",
+    "steps": {
+      "collection": {
+        "title": "Data Collection",
+        "description": "Sensors collect real-time weather data every minute, ensuring always up-to-date information."
+      },
+      "processing": {
+        "title": "Processing",
+        "description": "Our servers analyze the data, validate it, and enhance it with forecasts and statistics."
+      },
+      "access": {
+        "title": "Access",
+        "description": "Users access the data through the Weather Revolution app, available on any device."
+      }
+    }
+  },
+  "installation": {
+    "title": "Simple Installation",
+    "intro": "Installing a Weather Revolution station is simple and fast. Our technical team takes care of everything:",
+    "steps": {
+      "step1": {
+        "title": "Site Survey",
+        "description": "Assessment of the site and identification of the optimal position."
+      },
+      "step2": {
+        "title": "Installation",
+        "description": "Mounting sensors, system configuration, and testing."
+      },
+      "step3": {
+        "title": "Maintenance",
+        "description": "Regular checks and continuous support to ensure data accuracy."
+      }
+    },
+    "requestButton": "Request an installation"
+  },
+  "cta": {
+    "title": "Ready to discover the benefits of Weather Revolution?",
+    "subtitle": "Join thousands of sports enthusiasts who use our weather data to enhance their outdoor experience.",
+    "registerButton": "Register Now",
+    "contactButton": "Contact Us"
+  }
+} 

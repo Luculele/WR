@@ -1,0 +1,53 @@
+{
+  "header": {
+    "home": "Home",
+    "dashboard": "Dashboard",
+    "contact": "Contact",
+    "about": "About",
+    "pricing": "Pricing",
+    "technology": "Technology",
+    "faq": "FAQ",
+    "login": "Login",
+    "register": "Register",
+    "logout": "Logout",
+    "profile": "Profile",
+    "language": "Language",
+    "english": "English",
+    "italian": "Italian",
+    "french": "French",
+    "german": "German"
+  },
+  "footer": {
+    "copyright": "© {year} Weather Revolution. All rights reserved.",
+    "terms": "Terms of Service",
+    "privacy": "Privacy Policy",
+    "contact": "Contact Us",
+    "faq": "FAQ",
+    "about": "About Us",
+    "pricing": "Plans & Pricing",
+    "technology": "Our Technology",
+    "register": "Register"
+  },
+  "buttons": {
+    "submit": "Submit",
+    "cancel": "Cancel",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "close": "Close",
+    "back": "Back",
+    "next": "Next"
+  },
+  "errors": {
+    "required": "This field is required",
+    "invalidEmail": "Invalid email address",
+    "passwordMismatch": "Passwords do not match",
+    "serverError": "Server error occurred. Please try again later."
+  },
+  "notFound": {
+    "title": "404",
+    "subtitle": "Page Not Found",
+    "description": "The page you are looking for might have been removed, had its name changed, or is temporarily unavailable.",
+    "returnHome": "Return to Home Page"
+  }
+} 

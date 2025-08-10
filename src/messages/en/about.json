@@ -1,0 +1,74 @@
+{
+  "hero": {
+    "title": "About Weather Revolution",
+    "subtitle": "Transforming how outdoor sports enthusiasts access and use weather data"
+  },
+  "story": {
+    "title": "Our Story",
+    "paragraph1": "Weather Revolution began in 2023 when we decided to create a network of weather stations at sports locations. Generic weather forecasts doesn't capture the microclimate conditions that makes all the difference for water sports.",
+    "paragraph2": "We installed the first Weather Revolution station at Lake Lugano and shared the data with fellow friends. Word spread quickly among the sports community, and demand grew for more stations at other locations.",
+    "paragraph3": "Today, we strive to expand our network across Switzerland and neighboring countries, providing real-time, hyper-local weather data that helps athletes make better decisions about when and where to enjoy their sports."
+  },
+  "mission": {
+    "title": "Our Mission",
+    "paragraph1": "We believe that access to accurate, hyper-local weather data should be available to everyone who needs it - not just major organizations with big budgets.",
+    "paragraph2": "Our mission is to build the the biggest network of community-powered weather stations at sports locations, providing real-time data that enhances safety, performance, and enjoyment for athletes everywhere.",
+    "paragraph3": "We're committed to creating technology that is both sophisticated in its capabilities and simple in its usability, making professional-grade weather insights accessible to everyone."
+  },
+  "team": {
+    "title": "Our Team",
+    "subtitle": "Meet the passionate people behind Weather Revolution",
+    "members": [
+      {
+        "name": "Matteo Del Grande",
+        "role": "Founder & CEO",
+        "bio": "Matteo is the founder of Weather Revolution and has a wide experience in the automation and electronics field. His passion for outdoor sports led him to create Weather Revolution."
+      },
+      {
+        "name": "Federico Alejandro Gritti",
+        "role": "Co-Founder & Lead Engineer",
+        "bio": "Federico is the co-founder of Weather Revolution and leads the engineering team. He has a wide experience in the electronics and IoT field."
+      },
+      {
+        "name": "Miro Rava",
+        "role": "Software Engineer and AI Expert",
+        "bio": "Miro is the software engineer and AI expert of Weather Revolution. He has a passion for technology and outdoor sports."
+      },
+      {
+        "name": "Cristian Brugnara",
+        "role": "Lead AI Engineer",
+        "bio": "Cristian is the lead AI engineer of Weather Revolution. He is focused on creating innovative solutions that help athletes make better decisions about when and where to enjoy their sports."
+      }
+    ],
+    "joinUs": {
+      "title": "Join Our Team",
+      "description": "We're always looking for talented individuals who are passionate about weather, technology, and outdoor sports.",
+      "button": "View Open Positions"
+    }
+  },
+  "values": {
+    "title": "Our Values",
+    "items": [
+      {
+        "title": "Innovation",
+        "description": "We continuously push the boundaries of what's possible with weather monitoring technology."
+      },
+      {
+        "title": "Community",
+        "description": "We believe in the power of community to create valuable networks that benefit everyone."
+      },
+      {
+        "title": "Sustainability",
+        "description": "Our stations are designed to be energy-efficient and environmentally friendly."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Ready to Experience Weather Revolution?",
+    "description": "Join thousands of athletes who rely on our hyper-local weather data every day.",
+    "buttons": {
+      "register": "Register Now",
+      "contact": "Contact Us"
+    }
+  }
+} 

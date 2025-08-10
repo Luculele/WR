@@ -1,0 +1,103 @@
+{
+  "hero": {
+    "title": "Unsere Technologie",
+    "subtitle": "Fortschrittliche Wetterstationen für hyperlokale Echtzeitdaten"
+  },
+  "overview": {
+    "title": "Spitzentechnologie",
+    "paragraph1": "Weather Revolution-Stationen kombinieren hochpräzise Sensoren, IoT-Konnektivität und künstliche Intelligenz, um die genauesten und relevantesten Wetterdaten für Outdoor-Sportarten bereitzustellen.",
+    "paragraph2": "Jede Station ist energieautark, witterungsbeständig und in der Lage, Echtzeitdaten auch von abgelegenen Standorten zu übertragen.",
+    "paragraph3": "Unser Netz von Wetterstationen wächst kontinuierlich, dank Kooperationen mit Sportvereinen, Unterkünften und Outdoor-Sportbegeisterten in ganz Europa."
+  },
+  "sensors": {
+    "title": "Sensoren und Funktionen",
+    "subtitle": "Hochwertige Komponenten für zuverlässige Wetterdaten",
+    "types": {
+      "barometric": {
+        "title": "Barometrischer Höhenmesser",
+        "features": [
+          "Misst den Luftdruck",
+          "Misst die Temperatur",
+          "Misst die Höhe"
+        ],
+        "description": "Unser barometrischer Höhenmesser liefert präzise Daten zu Luftdruck, Temperatur und Höhe. Diese Parameter sind grundlegend für die Vorhersage unmittelbarer Wetteränderungen und besonders nützlich für Bergsportarten."
+      },
+      "bresser": {
+        "title": "Bresser 5-in-1-Station",
+        "features": [
+          "Misst die Umgebungstemperatur",
+          "Misst die relative Luftfeuchtigkeit",
+          "Misst die maximale und durchschnittliche Windgeschwindigkeit",
+          "Misst die Windrichtung",
+          "Misst die akkumulierte Niederschlagsmenge"
+        ],
+        "description": "Die Bresser 5-in-1-Station ist das Herzstück unseres Überwachungssystems. Sie sammelt umfassende Daten zu den Umweltbedingungen, einschließlich Temperatur, Luftfeuchtigkeit, Wind und Niederschlag. Diese Daten sind essentiell für Outdoor-Sportarten wie Segeln, Kitesurfen, Trekking und Radfahren."
+      },
+      "water-temp": {
+        "title": "Digitaler Wassertemperatursensor",
+        "features": [
+          "Misst die Wassertemperatur"
+        ],
+        "description": "Unser digitaler Sensor überwacht ständig die Wassertemperatur, was für Wassersportarten wie Schwimmen, Segeln und Surfen entscheidend ist. Die Kenntnis der Wassertemperatur ist sowohl für die Sicherheit als auch für die sportliche Leistung unerlässlich."
+      },
+      "battery": {
+        "title": "Batterieüberwachung",
+        "features": [
+          "Misst die Batteriespannung"
+        ],
+        "description": "Das Batterieüberwachungssystem gewährleistet den kontinuierlichen Betrieb unserer Stationen auch an abgelegenen Orten. Wir verwenden hochwertige Solarpanels und Batterien, die ständig überwacht werden, um die Zuverlässigkeit des Dienstes zu gewährleisten."
+      },
+      "camera": {
+        "title": "Kamera",
+        "features": [
+          "Aktiviert sich basierend auf Batteriespannung und Systemparametern",
+          "Kann ferngesteuert werden",
+          "Deaktiviert sich nach einem bestimmten Intervall automatisch"
+        ],
+        "description": "Unsere Wetterstationen können mit Kameras ausgestattet werden, die Echtzeit-Bilder der Bedingungen vor Ort liefern. Dies ermöglicht es den Nutzern, die Wettersituation visuell zu überprüfen, bevor sie sich zum Ort ihrer sportlichen Aktivität begeben."
+      }
+    }
+  },
+  "dataFlow": {
+    "title": "Wie Es Funktioniert",
+    "steps": {
+      "collection": {
+        "title": "Datenerfassung",
+        "description": "Sensoren sammeln minütlich Echtzeit-Wetterdaten und gewährleisten so stets aktuelle Informationen."
+      },
+      "processing": {
+        "title": "Verarbeitung",
+        "description": "Unsere Server analysieren die Daten, validieren sie und reichern sie mit Prognosen und Statistiken an."
+      },
+      "access": {
+        "title": "Zugriff",
+        "description": "Nutzer greifen über die Weather Revolution-App, die auf jedem Gerät verfügbar ist, auf die Daten zu."
+      }
+    }
+  },
+  "installation": {
+    "title": "Einfache Installation",
+    "intro": "Die Installation einer Weather Revolution-Station ist einfach und schnell. Unser technisches Team kümmert sich um alles:",
+    "steps": {
+      "step1": {
+        "title": "Standortbegutachtung",
+        "description": "Bewertung des Standorts und Identifizierung der optimalen Position."
+      },
+      "step2": {
+        "title": "Installation",
+        "description": "Montage der Sensoren, Systemkonfiguration und Tests."
+      },
+      "step3": {
+        "title": "Wartung",
+        "description": "Regelmäßige Kontrollen und kontinuierliche Unterstützung zur Sicherstellung der Datengenauigkeit."
+      }
+    },
+    "requestButton": "Eine Installation anfragen"
+  },
+  "cta": {
+    "title": "Bereit, die Vorteile von Weather Revolution zu entdecken?",
+    "subtitle": "Schließen Sie sich Tausenden von Sportbegeisterten an, die unsere Wetterdaten nutzen, um ihr Outdoor-Erlebnis zu verbessern.",
+    "registerButton": "Jetzt Registrieren",
+    "contactButton": "Kontaktieren Sie Uns"
+  }
+} 

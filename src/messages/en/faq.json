@@ -1,0 +1,58 @@
+{
+  "hero": {
+    "title": "Frequently Asked Questions",
+    "subtitle": "Find answers to the most common questions about Weather Revolution"
+  },
+  "questions": [
+    {
+      "question": "What is Weather Revolution?",
+      "answer": "Weather Revolution is a real-time weather monitoring platform primarily designed to enhance lake safety and make these environments safer. Our goal is to alert and provide guidance to people so they can enjoy their time at the lake with peace of mind. We also serve outdoor sports enthusiasts by providing hyper-local weather data through our network of strategically placed weather stations."
+    },
+    {
+      "question": "How accurate is your weather data?",
+      "answer": "Our weather data is highly accurate, collected from professional-grade weather stations with multiple sensors. We provide real-time updates every minute and our data is specifically focused on the micro-climate of sport locations."
+    },
+    {
+      "question": "How many locations do you cover?",
+      "answer": "We currently cover the Ticino region but we are planning to expand across Europe. Our network is constantly expanding - check our homepage to see all current locations."
+    },
+    {
+      "question": "Can I access historical weather data?",
+      "answer": "Yes, with our Pro, Business, and Enterprise plans, you can access historical weather data. This is useful for analyzing patterns and planning future activities based on weather history."
+    },
+    {
+      "question": "How do I install a weather station in my location?",
+      "answer": "If you're interested in having a Weather Revolution station at your location, please contact us through our Contact page. Our team will evaluate the feasibility and discuss installation options with you."
+    },
+    {
+      "question": "What is the difference between the subscription plans?",
+      "answer": "Please visit our Pricing page to view all the details and features of our different subscription plans."
+    },
+    {
+      "question": "Can I get weather alerts?",
+      "answer": "Yes, our Pro and higher plans include customizable weather alerts. You can set up notifications for specific conditions such as wind speed thresholds, temperature changes, or incoming precipitation."
+    },
+    {
+      "question": "How do I access the weather data?",
+      "answer": "You can access our weather data through our web platform and mobile app. For information about API access, please contact us through our Contact page."
+    },
+    {
+      "question": "Is there a mobile app available?",
+      "answer": "Not yet, we are building it! but the web platform is fully responsive on mobile, tablet and desktop devices, providing real-time data and features, optimized for on-the-go access."
+    },
+    {
+      "question": "How can I contact customer support?",
+      "answer": "You can reach our customer support team through the Contact page on our website. Pro, Business, and Enterprise subscribers receive priority support with faster response times."
+    }
+  ],
+  "stillHaveQuestions": {
+    "title": "Still Have Questions?",
+    "subtitle": "Our team is here to help. Reach out to us for personalized assistance.",
+    "button": "Contact Us"
+  },
+  "getStarted": {
+    "title": "Ready to Get Started?",
+    "subtitle": "Choose the plan that best fits your needs and start getting accurate, real-time weather data today.",
+    "button": "View Pricing"
+  }
+} 

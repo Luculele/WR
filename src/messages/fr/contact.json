@@ -1,0 +1,36 @@
+{
+  "title": "Contactez-Nous",
+  "subtitle": "Vous avez des questions sur Weather Revolution? Nous sommes là pour vous aider!",
+  "getInTouch": {
+    "title": "Entrer en Contact",
+    "location": {
+      "label": "Emplacement",
+      "value": "Lugano, Suisse"
+    },
+    "email": {
+      "label": "Email",
+      "value": "info@weatherevolution.ch"
+    },
+    "followUs": "Suivez-Nous"
+  },
+  "form": {
+    "name": "Votre Nom",
+    "email": "Votre Email",
+    "subject": "Sujet",
+    "message": "Message",
+    "required": "obligatoire",
+    "submitButton": "Envoyer le Message",
+    "sending": "Envoi en cours...",
+    "sendAnother": "Envoyer un autre message",
+    "validation": {
+      "requiredFields": "Veuillez remplir tous les champs obligatoires"
+    },
+    "success": {
+      "title": "Message Envoyé!",
+      "message": "Merci de nous avoir contacté. Nous vous répondrons dès que possible."
+    },
+    "error": {
+      "default": "Une erreur s'est produite lors de l'envoi de votre message. Veuillez réessayer."
+    }
+  }
+} 

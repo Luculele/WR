@@ -1,0 +1,27 @@
+{
+  "title": "Weather Revolution",
+  "email": "Email",
+  "emailPlaceholder": "your@email.com",
+  "password": "Password",
+  "passwordPlaceholder": "••••••••",
+  "forgotPassword": "Forgot password?",
+  "signIn": "Sign In",
+  "signingIn": "Signing in...",
+  "forceLogout": "Force logout and login here",
+  "processing": "Processing...",
+  "noAccount": "Don't have an account?",
+  "signUp": "Sign up",
+  "loading": "Loading...",
+  "registrationSuccess": "Registration successful! You can now log in.",
+  "deviceError": "Unable to identify device. Please try again.",
+  "loginError": "An error occurred during login",
+  "forceLogoutError": "An error occurred during force logout",
+  "alreadyLoggedIn": "This account is already logged in on another device.",
+  "sessionTerminated": "Previous session terminated. Logging in...",
+  "errorMessages": {
+    "session_expired": "Your session has expired or you logged in from another device, you need to authenticate again",
+    "invalid_credentials": "Invalid email or password",
+    "account_locked": "Your account has been locked due to too many failed login attempts",
+    "maintenance": "System is currently under maintenance, please try again later"
+  }
+} 

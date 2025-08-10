@@ -1,0 +1,58 @@
+{
+  "hero": {
+    "title": "Questions Fréquemment Posées",
+    "subtitle": "Trouvez des réponses aux questions les plus courantes sur Weather Revolution"
+  },
+  "questions": [
+    {
+      "question": "Qu'est-ce que Weather Revolution?",
+      "answer": "Weather Revolution est une plateforme de surveillance météorologique en temps réel conçue principalement pour améliorer la sécurité des lacs et rendre ces environnements plus sûrs. Notre objectif est d'alerter et de conseiller la population afin que chacun puisse profiter sereinement de sa journée au bord du lac. Nous servons également les amateurs de sports de plein air en fournissant des données météorologiques hyper-locales grâce à notre réseau de stations météorologiques stratégiquement placées."
+    },
+    {
+      "question": "Quelle est la précision de vos données météorologiques?",
+      "answer": "Nos données météorologiques sont très précises, collectées à partir de stations météorologiques professionnelles équipées de multiples capteurs. Nous fournissons des mises à jour en temps réel toutes les minutes et nos données sont spécifiquement centrées sur le microclimat des sites sportifs."
+    },
+    {
+      "question": "Combien de lieux couvrez-vous?",
+      "answer": "Nous couvrons actuellement la région du Tessin mais nous prévoyons de nous étendre dans toute l'Europe. Notre réseau est en constante expansion - consultez notre page d'accueil pour voir tous les emplacements actuels."
+    },
+    {
+      "question": "Puis-je accéder aux données météorologiques historiques?",
+      "answer": "Oui, avec nos forfaits Pro, Business et Enterprise, vous pouvez accéder aux données météorologiques historiques. C'est utile pour analyser les tendances et planifier les activités futures en fonction de l'historique météorologique."
+    },
+    {
+      "question": "Comment installer une station météo à mon emplacement?",
+      "answer": "Si vous souhaitez avoir une station Weather Revolution à votre emplacement, veuillez nous contacter via notre page Contact. Notre équipe évaluera la faisabilité et discutera des options d'installation avec vous."
+    },
+    {
+      "question": "Quelle est la différence entre les forfaits d'abonnement?",
+      "answer": "Veuillez consulter notre page Tarifs pour voir tous les détails et les fonctionnalités de nos différents forfaits d'abonnement."
+    },
+    {
+      "question": "Puis-je recevoir des alertes météo?",
+      "answer": "Oui, nos forfaits Pro et supérieurs incluent des alertes météorologiques personnalisables. Vous pouvez configurer des notifications pour des conditions spécifiques comme des seuils de vitesse du vent, des changements de température ou des précipitations imminentes."
+    },
+    {
+      "question": "Comment accéder aux données météorologiques?",
+      "answer": "Vous pouvez accéder à nos données météorologiques via notre plateforme web et notre application mobile. Pour des informations sur l'accès API, veuillez nous contacter via notre page Contact."
+    },
+    {
+      "question": "Y a-t-il une application mobile disponible?",
+      "answer": "Pas encore, nous la construisons! Mais la plateforme web est entièrement responsive sur les appareils mobiles, tablettes et ordinateurs de bureau, fournissant des données et des fonctionnalités en temps réel, optimisées pour un accès en déplacement."
+    },
+    {
+      "question": "Comment puis-je contacter le service client?",
+      "answer": "Vous pouvez joindre notre équipe de support client via la page Contact de notre site web. Les abonnés Pro, Business et Enterprise bénéficient d'un support prioritaire avec des temps de réponse plus rapides."
+    }
+  ],
+  "stillHaveQuestions": {
+    "title": "Vous Avez Encore des Questions?",
+    "subtitle": "Notre équipe est là pour vous aider. Contactez-nous pour une assistance personnalisée.",
+    "button": "Contactez-Nous"
+  },
+  "getStarted": {
+    "title": "Prêt à Commencer?",
+    "subtitle": "Choisissez le forfait qui correspond le mieux à vos besoins et commencez à obtenir des données météorologiques précises en temps réel dès aujourd'hui.",
+    "button": "Voir les Tarifs"
+  }
+} 

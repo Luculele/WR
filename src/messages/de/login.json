@@ -1,0 +1,27 @@
+{
+  "title": "Weather Revolution",
+  "email": "E-Mail",
+  "emailPlaceholder": "ihre@email.com",
+  "password": "Passwort",
+  "passwordPlaceholder": "••••••••",
+  "forgotPassword": "Passwort vergessen?",
+  "signIn": "Anmelden",
+  "signingIn": "Anmeldung läuft...",
+  "forceLogout": "Andere Sitzung beenden und hier anmelden",
+  "processing": "Verarbeitung...",
+  "noAccount": "Haben Sie kein Konto?",
+  "signUp": "Registrieren",
+  "loading": "Wird geladen...",
+  "registrationSuccess": "Registrierung erfolgreich! Sie können sich jetzt anmelden.",
+  "deviceError": "Gerät konnte nicht identifiziert werden. Bitte versuchen Sie es erneut.",
+  "loginError": "Bei der Anmeldung ist ein Fehler aufgetreten",
+  "forceLogoutError": "Bei der erzwungenen Abmeldung ist ein Fehler aufgetreten",
+  "alreadyLoggedIn": "Dieses Konto ist bereits auf einem anderen Gerät angemeldet.",
+  "sessionTerminated": "Vorherige Sitzung beendet. Anmeldung läuft...",
+  "errorMessages": {
+    "session_expired": "Ihre Sitzung ist abgelaufen oder Sie haben sich von einem anderen Gerät aus angemeldet, Sie müssen sich erneut authentifizieren",
+    "invalid_credentials": "Ungültige E-Mail oder Passwort",
+    "account_locked": "Ihr Konto wurde aufgrund zu vieler fehlgeschlagener Anmeldeversuche gesperrt",
+    "maintenance": "Das System befindet sich derzeit in Wartung, bitte versuchen Sie es später erneut"
+  }
+} 

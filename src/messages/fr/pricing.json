@@ -1,0 +1,68 @@
+{
+  "hero": {
+    "title": "Choisissez Votre Forfait",
+    "subtitle": "Sélectionnez le forfait parfait pour vos besoins de surveillance météorologique"
+  },
+  "plans": [
+    {
+      "id": "free",
+      "name": "Gratuit",
+      "price": "0",
+      "description": "Accès de base avec fonctionnalités limitées",
+      "features": [
+        "Station météo démo",
+        "Tableau de bord basique"
+      ],
+      "callToAction": "Commencer"
+    },
+    {
+      "id": "pro",
+      "name": "Pro",
+      "price": "9.99",
+      "description": "Surveillance météorologique professionnelle",
+      "features": [
+        "Stations multiples",
+        "Alertes",
+        "Données historiques",
+        "Qualité de l'eau"
+      ],
+      "callToAction": "Passer à Pro"
+    },
+    {
+      "id": "business",
+      "name": "Business",
+      "price": "19.99",
+      "description": "Analyses avancées pour entreprises",
+      "features": [
+        "Toutes les fonctionnalités Pro",
+        "Accès API",
+        "Analyses avancées",
+        "Support prioritaire"
+      ],
+      "callToAction": "Obtenir Business"
+    },
+    {
+      "id": "enterprise",
+      "name": "Enterprise",
+      "price": "49.99",
+      "description": "Solution complète pour organisations",
+      "features": [
+        "Toutes les fonctionnalités Business",
+        "Intégrations personnalisées",
+        "Support dédié",
+        "White labeling"
+      ],
+      "callToAction": "Contacter Commercial"
+    }
+  ],
+  "faqTeaser": {
+    "title": "Vous Avez des Questions?",
+    "subtitle": "Visitez notre page FAQ pour trouver des réponses aux questions les plus fréquemment posées.",
+    "button": "Voir FAQ"
+  },
+  "contact": {
+    "title": "Besoin d'une Solution Personnalisée?",
+    "subtitle": "Notre équipe est prête à vous aider à trouver la solution parfaite pour vos besoins spécifiques.",
+    "button": "Contactez-Nous"
+  }
+} 

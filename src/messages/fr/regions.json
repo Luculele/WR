@@ -1,0 +1,39 @@
+{
+  "pageTitle": "Régions",
+  "pageSubtitle": "Regroupez et surveillez vos stations météo par région",
+  "pageDescription": "Ajoutez des régions à votre plan pour accéder à plus de données de stations météo",
+  "loading": "Chargement des régions...",
+  "error": "Échec du chargement des régions",
+  
+  "regions": {
+    "counter": {
+      "unlimited": "Régions illimitées disponibles",
+      "limited": "{current}/{max} régions ajoutées"
+    },
+    "upgradePrompt": "Mettez à niveau pour ajouter des régions",
+    "stationsLabel": "Stations dans cette région :",
+    "usage": "{current} sur {max} régions utilisées",
+    "upgradeDescription": "Mettez à niveau votre plan pour ajouter plus de régions"
+  },
+  
+  "buttons": {
+    "adding": "Ajout en cours...",
+    "addRegion": "Ajouter la Région",
+    "upgradePlan": "Mettre à Niveau",
+    "added": "Ajoutée"
+  },
+  
+  "confirmModal": {
+    "title": "Êtes-vous absolument sûr ?",
+    "warning": "Des choses inattendues se produiront si vous ne lisez pas ceci !",
+    "description": "Cette action <b>ne peut pas être annulée</b>. Une fois que vous ajoutez la Région <b>{regionName}</b> à votre compte :",
+    "consequences": [
+      "Elle sera définitivement liée à votre compte",
+      "Vous ne pourrez pas la supprimer ultérieurement",
+      "Si vous atteignez la limite de régions de votre plan, vous devrez mettre à niveau pour ajouter plus de régions"
+    ],
+    "termsAgreement": "J'ai lu et j'accepte les Conditions Générales",
+    "confirmButton": "Je comprends les conséquences, ajouter cette région",
+    "cancelButton": "Retour"
+  }
+} 

@@ -1,0 +1,18 @@
+{
+  "navigation": {
+    "dashboard": "Dashboard",
+    "analytics": "Analytics",
+    "map": "Map",
+    "alerts": "Alerts",
+    "regions": "Regions",
+    "settings": "Settings",
+    "administration": "Administration"
+  },
+  "logout": "Logout",
+  "subscription": {
+    "pro": "Pro Plan",
+    "business": "Business Plan",
+    "enterprise": "Enterprise Plan",
+    "free": "Free Plan"
+  }
+} 

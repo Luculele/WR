@@ -1,0 +1,64 @@
+{
+  "pageTitle": "Analytics",
+  "pageSubtitle": "Compare sensor data across different weather stations and view predictions",
+  "premiumFeature": "Premium Feature",
+  
+  "selectionPanel": {
+    "stationsTitle": "Weather Stations",
+    "sensorsTitle": "Sensors",
+    "optionsTitle": "Options",
+    "timeRange": {
+      "title": "Time Range",
+      "24h": "24 Hours",
+      "7d": "7 Days",
+      "30d": "30 Days"
+    },
+    "predictions": {
+      "title": "Show Predictions",
+      "label": "Include time series predictions",
+      "premiumRequired": "Time series prediction is available with a paid subscription.",
+      "not30dAvailable": "Predictions are not available in 30-day view."
+    }
+  },
+
+  "chart": {
+    "title": "Data Visualization",
+    "disclaimerButton": "Prediction Disclaimer",
+    "noDataTitle": "No Data to Display",
+    "noDataDescription": "Please select at least one weather station and one sensor to view the chart.",
+    "loading": "Loading...",
+    "resetZoom": "Reset Zoom",
+    "zoomInstructions": "Use mouse wheel to zoom, hold Shift + drag to select a specific area, or drag to pan."
+  },
+
+  "premium": {
+    "title": "Upgrade to access advanced analytics",
+    "description": "Unlock time series predictions, export capabilities, and access to historical data for all weather stations.",
+    "button": "Upgrade Now"
+  },
+
+  "disclaimer": {
+    "backButton": "Back to Analytics",
+    "title": "Prediction Disclaimer",
+    "intro": "Weather Revolution provides time series predictions as a supplementary feature for informational purposes only.",
+    "liability": {
+      "title": "No Liability for Predictions",
+      "description": "The prediction data shown in our application is generated using algorithmic models based on historical patterns. Weather is inherently unpredictable, and while we strive for accuracy, we cannot guarantee the precision of any forecasts or predictions displayed."
+    },
+    "responsibility": {
+      "title": "User Responsibility",
+      "description": "By using our prediction features, you acknowledge and agree that:",
+      "points": [
+        "Any decisions or actions you take based on our prediction data are entirely at your own risk and discretion",
+        "Weather Revolution is not liable for any damages, losses, or consequences resulting from the use of prediction data",
+        "Our prediction algorithms have limitations and may not account for sudden changes in weather patterns",
+        "Prediction data should be used as one of many sources when making weather-dependent decisions"
+      ]
+    },
+    "bestPractices": {
+      "title": "Best Practices",
+      "description": "We recommend always cross-referencing predictions with official weather services, especially for emergency planning."
+    },
+    "contact": "If you have any questions about this disclaimer or our prediction features, please contact our support team or visit the"
+  }
+} 

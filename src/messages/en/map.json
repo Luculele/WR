@@ -1,0 +1,31 @@
+{
+  "pageTitle": "Weather Stations Map",
+  "pageSubtitle": "View all your weather stations on the map",
+  "premiumFeature": "Premium Feature",
+  "loading": "Loading map...",
+  
+  "stationDetails": {
+    "location": "Location",
+    "status": "Status",
+    "temperature": "Temperature",
+    "humidity": "Humidity",
+    "windSpeed": "Wind Speed"
+  },
+  
+  "mapbox": {
+    "loadingError": {
+      "title": "Map Loading Error",
+      "reloadButton": "Reload Page"
+    },
+    "popup": {
+      "temp": "Temp",
+      "humidity": "Humidity",
+      "wind": "Wind"
+    }
+  },
+  
+  "premiumNotice": {
+    "title": "Premium Feature",
+    "description": "Subscribe to access the full map with all weather stations"
+  }
+} 

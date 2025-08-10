@@ -1,0 +1,94 @@
+{
+  "pageTitle": "Account Settings",
+  "pageSubtitle": "Manage your account settings and subscription",
+  "loading": "Loading...",
+  
+  "tabs": {
+    "profile": "Profile",
+    "security": "Security",
+    "subscription": "Subscription"
+  },
+  
+  "alerts": {
+    "success": {
+      "profileUpdated": "Profile updated successfully!",
+      "passwordUpdated": "Password updated successfully!",
+      "imageUpdated": "Profile image updated successfully!",
+      "subscriptionCreated": "Subscription created successfully!",
+      "subscriptionCanceled": "Subscription canceled successfully!"
+    },
+    "error": {
+      "generic": "An error occurred. Please try again.",
+      "deviceAuth": "Could not authenticate your device",
+      "profileUpdate": "Failed to update profile",
+      "passwordUpdate": "Failed to update password",
+      "passwordsDoNotMatch": "New passwords do not match!",
+      "imageUpdate": "Failed to update profile image",
+      "imageSizeLimit": "Image size exceeds 1MB limit",
+      "imageReadError": "Error reading file",
+      "subscriptionCreate": "Failed to create subscription",
+      "subscriptionCancel": "Failed to cancel subscription",
+      "fetchSubscription": "Failed to fetch current subscription details.",
+      "checkoutCreate": "Failed to create checkout session.",
+      "portalCreate": "Failed to create billing portal session."
+    }
+  },
+  
+  "profile": {
+    "pictureSection": {
+      "userSince": "User since"
+    },
+    "contactSection": {
+      "title": "Contact Information",
+      "fullName": "Full Name",
+      "email": "Email Address",
+      "emailChangeInfo": "For security reasons, email changes require verification. Please contact support.",
+      "contactSupport": "Contact Support to Change Email",
+      "phone": "Phone Number",
+      "saveChanges": "Save Changes",
+      "saving": "Saving..."
+    }
+  },
+  
+  "security": {
+    "title": "Change Password",
+    "currentPassword": "Current Password",
+    "newPassword": "New Password",
+    "confirmPassword": "Confirm New Password",
+    "updatePassword": "Update Password",
+    "updating": "Updating..."
+  },
+  
+  "subscription": {
+    "currentSubscription": {
+      "title": "Current Subscription",
+      "planName": "{name} Plan",
+      "activeUntil": "Active until: {date}",
+      "canceledOn": "Canceled, access ends: {date}",
+      "status": "Status: {status}",
+      "renewsOn": "Renews on: {date}",
+      "expiresOn": "Expires on: {date}",
+      "manageButton": "Manage Subscription",
+      "redirecting": "Redirecting...",
+      "nextBilling": "Next billing date: {date}",
+      "notRenewing": "Not renewing",
+      "cancelButton": "Cancel Subscription",
+      "canceledStatus": "Canceled",
+      "processing": "Processing..."
+    },
+    "paymentMethod": {
+      "title": "Payment Method",
+      "cardEnding": "•••• •••• •••• {last4}",
+      "expires": "Expires {month}/{year}"
+    },
+    "plans": {
+      "choosePlan": "Choose a Subscription Plan",
+      "changePlan": "Change Your Plan",
+      "mostPopular": "Most Popular",
+      "perMonth": "per month",
+      "currentPlanButton": "Current Plan",
+      "changePlanButton": "Change Plan",
+      "upgradeButton": "Upgrade Plan"
+    }
+  }
+} 

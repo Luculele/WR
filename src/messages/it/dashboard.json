@@ -1,0 +1,80 @@
+{
+  "title": "Dashboard Meteo",
+  "subtitle": "Dati meteorologici in tempo reale dalle tue stazioni",
+  "status": {
+    "offline": "Questa stazione è offline!",
+    "lastUpdate": "Ultimo aggiornamento:",
+    "timeUnits": {
+      "days": "g",
+      "hours": "h",
+      "minutes": "m",
+      "ago": "fa!"
+    },
+    "limitedPreview": "Anteprima Limitata"
+  },
+  "stationSelector": {
+    "label": "Seleziona Stazione Meteo",
+    "status": {
+      "offline": "Offline",
+      "maintenance": "Manutenzione"
+    }
+  },
+  "stationInfo": {
+    "lastUpdated": "Ultimo aggiornamento:",
+    "subscriptionRequired": "Abbonamento richiesto per aggiornamenti in tempo reale",
+    "camera": {
+      "active": "Attiva"
+    },
+    "battery": {
+      "high": "Alta",
+      "medium": "Media",
+      "low": "Bassa",
+      "critical": "Critica"
+    }
+  },
+  "sections": {
+    "atmospheric": "Condizioni Atmosferiche",
+    "measurements": {
+      "airTemp": "Temp. Aria",
+      "pressure": "Pressione",
+      "altitude": "Altitudine",
+      "humidity": "Umidità",
+      "rainfall": "Precipitazioni",
+      "waterTemp": "Temp. Acqua",
+      "windSpeed": "Velocità Vento",
+      "windDirection": "Direzione Vento",
+      "max": "max"
+    },
+    "sampleData": "Solo dati di esempio"
+  },
+  "charts": {
+    "temperatureTrend": "Andamento Temperatura",
+    "windHumidity": "Velocità Vento e Umidità",
+    "loading": "Caricamento...",
+    "axes": {
+      "temperature": "Temperatura (°C)",
+      "airTemperature": "Temperatura Aria (°C)",
+      "waterTemperature": "Temperatura Acqua (°C)",
+      "ambientTemperature": "Temperatura Ambiente (°C)",
+      "windSpeed": "Velocità Vento (km/h)",
+      "humidity": "Umidità (%)",
+      "batteryVoltage": "Tensione Batteria (V)"
+    }
+  },
+  "camera": {
+    "title": "Live Camera",
+    "offline": "Camera offline",
+    "live": "LIVE",
+    "notice": "La camera funziona per 15 secondi ogni ora per risparmiare batteria"
+  },
+  "power": {
+    "title": "Stato Batteria"
+  },
+  "premium": {
+    "title": "Funzionalità Premium",
+    "historical": "Abbonati per accedere ai dati storici",
+    "camera": "Abbonati per accedere alla live camera",
+    "power": "Abbonati per accedere al monitoraggio della batteria",
+    "upgrade": "Aggiorna"
+  }
+} 

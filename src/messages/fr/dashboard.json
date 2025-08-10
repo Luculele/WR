@@ -1,0 +1,80 @@
+{
+  "title": "Tableau de Bord Météo",
+  "subtitle": "Données météorologiques en temps réel de vos stations",
+  "status": {
+    "offline": "Cette station est hors ligne !",
+    "lastUpdate": "Dernière mise à jour il y a :",
+    "timeUnits": {
+      "days": "j",
+      "hours": "h",
+      "minutes": "m",
+      "ago": "!"
+    },
+    "limitedPreview": "Aperçu Limité"
+  },
+  "stationSelector": {
+    "label": "Sélectionner une Station Météo",
+    "status": {
+      "offline": "Hors ligne",
+      "maintenance": "Maintenance"
+    }
+  },
+  "stationInfo": {
+    "lastUpdated": "Dernière mise à jour :",
+    "subscriptionRequired": "Abonnement requis pour les mises à jour en temps réel",
+    "camera": {
+      "active": "Active"
+    },
+    "battery": {
+      "high": "Élevée",
+      "medium": "Moyenne",
+      "low": "Faible",
+      "critical": "Critique"
+    }
+  },
+  "sections": {
+    "atmospheric": "Conditions Atmosphériques",
+    "measurements": {
+      "airTemp": "Temp. Air",
+      "pressure": "Pression",
+      "altitude": "Altitude",
+      "humidity": "Humidité",
+      "rainfall": "Précipitations",
+      "waterTemp": "Temp. Eau",
+      "windSpeed": "Vitesse Vent",
+      "windDirection": "Direction Vent",
+      "max": "max"
+    },
+    "sampleData": "Données d'exemple uniquement"
+  },
+  "charts": {
+    "temperatureTrend": "Tendance de Température",
+    "windHumidity": "Vitesse du Vent et Humidité",
+    "loading": "Chargement...",
+    "axes": {
+      "temperature": "Température (°C)",
+      "airTemperature": "Température de l'Air (°C)",
+      "waterTemperature": "Température de l'Eau (°C)",
+      "ambientTemperature": "Température Ambiante (°C)",
+      "windSpeed": "Vitesse du Vent (km/h)",
+      "humidity": "Humidité (%)",
+      "batteryVoltage": "Tension de Batterie (V)"
+    }
+  },
+  "camera": {
+    "title": "Flux Caméra en Direct",
+    "offline": "Caméra hors ligne",
+    "live": "DIRECT",
+    "notice": "La caméra fonctionne pendant 15 secondes chaque heure pour économiser la batterie"
+  },
+  "power": {
+    "title": "État de l'Alimentation"
+  },
+  "premium": {
+    "title": "Fonctionnalité Premium",
+    "historical": "Abonnez-vous pour accéder aux données historiques",
+    "camera": "Abonnez-vous pour accéder au flux caméra en direct",
+    "power": "Abonnez-vous pour accéder à la surveillance de l'alimentation",
+    "upgrade": "Mettre à Niveau"
+  }
+} 

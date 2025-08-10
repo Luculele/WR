@@ -1,0 +1,96 @@
+{
+  "hero": {
+    "title": "Meteo Iper-Locale per Tutti",
+    "subtitle": "Dati meteo in tempo reale e previsioni dalle stazioni intelligenti nei tuoi luoghi sportivi preferiti.",
+    "buttons": {
+      "login": "Accedi",
+      "dashboard": "Dashboard",
+      "register": "Registrati"
+    }
+  },
+  "forAthletes": {
+    "title": "Per Sportivi all'Aperto",
+    "subtitle": "Accedi a dati meteo iper-locali che fanno la differenza per le tue attività sportive",
+    "features": {
+      "realtime": {
+        "title": "Condizioni in Tempo Reale",
+        "description": "Ottieni velocità del vento, raffiche, direzione, temperatura e altro dalle stazioni nei tuoi luoghi preferiti."
+      },
+      "stationMap": {
+        "title": "Mappa delle Stazioni",
+        "description": "Trova stazioni meteo vicino alle tue attività con la nostra mappa interattiva che mostra dati in tempo reale."
+      },
+      "alerts": {
+        "title": "Avvisi Sportivi",
+        "description": "Ricevi notifiche quando le condizioni sono perfette per il tuo sport nei luoghi scelti."
+      }
+    }
+  },
+  "forClubs": {
+    "title": "Per Club Sportivi e Strutture",
+    "subtitle": "Fornisci dati meteo preziosi ai tuoi membri e alla comunità",
+    "features": {
+      "installation": {
+        "title": "Installazione Facile",
+        "description": "Gestiamo tutto, dai permessi all'installazione e manutenzione."
+      },
+      "benefits": {
+        "title": "Vantaggi per i Membri",
+        "description": "Offri alla tua comunità l'accesso a dati meteo premium per le loro attività."
+      },
+      "safety": {
+        "title": "Sicurezza Migliorata",
+        "description": "Prendi decisioni informate su operazioni ed eventi con dati in tempo reale."
+      }
+    },
+    "buttons": {
+      "register": "Registrati Oggi",
+      "contact": "Contattaci"
+    }
+  },
+  "testimonials": {
+    "title": "Di cui si Fidano Atleti e Club",
+    "items": [
+      {
+        "name": "Club Velico Locale",
+        "location": "Lugano, Svizzera",
+        "text": "I nostri membri si affidano ai dati della stazione per decisioni sicure sulla navigazione. L'installazione è stata semplice e i dati sono stati preziosi."
+      },
+      {
+        "name": "Alex Henderson",
+        "role": "Mountain Biker",
+        "text": "Controllo le condizioni dei sentieri dalla stazione base della montagna prima di ogni uscita. È molto più preciso delle previsioni generiche."
+      },
+      {
+        "name": "Matteo Butti",
+        "role": "Scuola di Kitesurf",
+        "text": "Avere la nostra stazione meteo ha trasformato la nostra capacità di programmare lezioni e garantire condizioni perfette per i nostri studenti."
+      }
+    ]
+  },
+  "sponsors": {
+    "title": "I Nostri Sponsor e Partner"
+  },
+  "cta": {
+    "title": "Unisciti alla Rivoluzione Meteo",
+    "subtitle": "Accedi a dati meteo iper-locali da stazioni nei tuoi luoghi sportivi preferiti, o diventa un host di stazione."
+  },
+  "faq": {
+    "title": "Domande Frequenti",
+    "items": [
+      {
+        "question": "Quanto sono accurati i dati meteo?",
+        "answer": "Le nostre stazioni utilizzano sensori professionali per fornire dati in tempo reale altamente accurati, aggiornati ogni minuto con una precisione ben oltre i servizi meteo standard."
+      },
+      {
+        "question": "Quanto costa l'installazione di una stazione?",
+        "answer": "I costi di installazione variano in base alla posizione e ai requisiti. Offriamo piani flessibili per club e strutture. Contattaci per un preventivo personalizzato."
+      },
+      {
+        "question": "Posso accedere ai dati senza abbonamento?",
+        "answer": "I dati meteo di base dalle stazioni pubbliche sono disponibili gratuitamente. Le funzionalità premium e le analisi dettagliate richiedono un abbonamento."
+      }
+    ],
+    "viewAll": "Visualizza tutte le FAQ"
+  }
+} 

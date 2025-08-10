@@ -1,0 +1,68 @@
+{
+  "hero": {
+    "title": "Wählen Sie Ihren Plan",
+    "subtitle": "Wählen Sie den perfekten Plan für Ihre Wetterüberwachungsbedürfnisse"
+  },
+  "plans": [
+    {
+      "id": "free",
+      "name": "Kostenlos",
+      "price": "0",
+      "description": "Basiszugang mit eingeschränkten Funktionen",
+      "features": [
+        "Demo-Wetterstation",
+        "Basis-Dashboard"
+      ],
+      "callToAction": "Jetzt Starten"
+    },
+    {
+      "id": "pro",
+      "name": "Pro",
+      "price": "9.99",
+      "description": "Professionelle Wetterüberwachung",
+      "features": [
+        "Mehrere Stationen",
+        "Benachrichtigungen",
+        "Historische Daten",
+        "Wasserqualität"
+      ],
+      "callToAction": "Auf Pro Upgraden"
+    },
+    {
+      "id": "business",
+      "name": "Business",
+      "price": "19.99",
+      "description": "Erweiterte Analysen für Unternehmen",
+      "features": [
+        "Alle Pro-Funktionen",
+        "API-Zugriff",
+        "Erweiterte Analysen",
+        "Prioritäts-Support"
+      ],
+      "callToAction": "Business Erhalten"
+    },
+    {
+      "id": "enterprise",
+      "name": "Enterprise",
+      "price": "49.99",
+      "description": "Komplettlösung für Organisationen",
+      "features": [
+        "Alle Business-Funktionen",
+        "Benutzerdefinierte Integrationen",
+        "Dedizierter Support",
+        "White-Labeling"
+      ],
+      "callToAction": "Vertrieb Kontaktieren"
+    }
+  ],
+  "faqTeaser": {
+    "title": "Haben Sie Fragen?",
+    "subtitle": "Besuchen Sie unsere FAQ-Seite, um Antworten auf die am häufigsten gestellten Fragen zu finden.",
+    "button": "FAQ Anzeigen"
+  },
+  "contact": {
+    "title": "Benötigen Sie eine individuelle Lösung?",
+    "subtitle": "Unser Team steht bereit, um Ihnen bei der Suche nach der perfekten Lösung für Ihre spezifischen Anforderungen zu helfen.",
+    "button": "Kontaktieren Sie Uns"
+  }
+} 

@@ -1,0 +1,39 @@
+{
+  "pageTitle": "Regions",
+  "pageSubtitle": "Group and monitor your weather stations by region",
+  "pageDescription": "Add regions to your plan to access more weather station data",
+  "loading": "Loading regions...",
+  "error": "Failed to load regions",
+  
+  "regions": {
+    "counter": {
+      "unlimited": "Unlimited regions available",
+      "limited": "{current}/{max} regions added"
+    },
+    "upgradePrompt": "Upgrade to add regions",
+    "stationsLabel": "Stations in this region:",
+    "usage": "{current} of {max} regions used",
+    "upgradeDescription": "Upgrade your plan to add more regions"
+  },
+  
+  "buttons": {
+    "adding": "Adding...",
+    "addRegion": "Add Region",
+    "upgradePlan": "Upgrade Plan",
+    "added": "Added"
+  },
+  
+  "confirmModal": {
+    "title": "Are you absolutely sure?",
+    "warning": "Unexpected bad things will happen if you don't read this!",
+    "description": "This action <b>cannot be undone</b>. Once you add <b>{regionName}</b> Region to your account:",
+    "consequences": [
+      "It will be permanently linked to your account",
+      "You cannot remove it later",
+      "If you reach your plan's region limit, you'll need to upgrade to add more regions"
+    ],
+    "termsAgreement": "I have read and agree to the Terms and Conditions",
+    "confirmButton": "I understand the consequences, add this region",
+    "cancelButton": "Go back"
+  }
+} 

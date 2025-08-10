@@ -1,0 +1,94 @@
+{
+  "pageTitle": "Kontoeinstellungen",
+  "pageSubtitle": "Verwalten Sie Ihre Kontoeinstellungen und Ihr Abonnement",
+  "loading": "Wird geladen...",
+  
+  "tabs": {
+    "profile": "Profil",
+    "security": "Sicherheit",
+    "subscription": "Abonnement"
+  },
+  
+  "alerts": {
+    "success": {
+      "profileUpdated": "Profil erfolgreich aktualisiert!",
+      "passwordUpdated": "Passwort erfolgreich aktualisiert!",
+      "imageUpdated": "Profilbild erfolgreich aktualisiert!",
+      "subscriptionCreated": "Abonnement erfolgreich erstellt!",
+      "subscriptionCanceled": "Abonnement erfolgreich gekündigt!"
+    },
+    "error": {
+      "generic": "Ein Fehler ist aufgetreten. Bitte versuchen Sie es erneut.",
+      "deviceAuth": "Ihr Gerät konnte nicht authentifiziert werden",
+      "profileUpdate": "Profil konnte nicht aktualisiert werden",
+      "passwordUpdate": "Passwort konnte nicht aktualisiert werden",
+      "passwordsDoNotMatch": "Die neuen Passwörter stimmen nicht überein!",
+      "imageUpdate": "Profilbild konnte nicht aktualisiert werden",
+      "imageSizeLimit": "Bildgröße überschreitet das Limit von 1MB",
+      "imageReadError": "Fehler beim Lesen der Datei",
+      "subscriptionCreate": "Abonnement konnte nicht erstellt werden",
+      "subscriptionCancel": "Abonnement konnte nicht gekündigt werden",
+      "fetchSubscription": "Aktuelle Abonnementdetails konnten nicht abgerufen werden.",
+      "checkoutCreate": "Checkout-Sitzung konnte nicht erstellt werden.",
+      "portalCreate": "Abrechnungsportal-Sitzung konnte nicht erstellt werden."
+    }
+  },
+  
+  "profile": {
+    "pictureSection": {
+      "userSince": "Nutzer seit"
+    },
+    "contactSection": {
+      "title": "Kontaktinformationen",
+      "fullName": "Vollständiger Name",
+      "email": "E-Mail-Adresse",
+      "emailChangeInfo": "Aus Sicherheitsgründen erfordern E-Mail-Änderungen eine Verifizierung. Bitte kontaktieren Sie den Support.",
+      "contactSupport": "Support kontaktieren, um E-Mail zu ändern",
+      "phone": "Telefonnummer",
+      "saveChanges": "Änderungen speichern",
+      "saving": "Wird gespeichert..."
+    }
+  },
+  
+  "security": {
+    "title": "Passwort ändern",
+    "currentPassword": "Aktuelles Passwort",
+    "newPassword": "Neues Passwort",
+    "confirmPassword": "Neues Passwort bestätigen",
+    "updatePassword": "Passwort aktualisieren",
+    "updating": "Wird aktualisiert..."
+  },
+  
+  "subscription": {
+    "currentSubscription": {
+      "title": "Aktuelles Abonnement",
+      "planName": "{name}-Plan",
+      "activeUntil": "Aktiv bis: {date}",
+      "canceledOn": "Gekündigt, Zugang endet: {date}",
+      "status": "Status: {status}",
+      "renewsOn": "Verlängert sich am: {date}",
+      "expiresOn": "Läuft ab am: {date}",
+      "manageButton": "Abonnement verwalten",
+      "redirecting": "Weiterleitung...",
+      "nextBilling": "Nächstes Abrechnungsdatum: {date}",
+      "notRenewing": "Keine Verlängerung",
+      "cancelButton": "Abonnement kündigen",
+      "canceledStatus": "Gekündigt",
+      "processing": "Wird verarbeitet..."
+    },
+    "paymentMethod": {
+      "title": "Zahlungsmethode",
+      "cardEnding": "•••• •••• •••• {last4}",
+      "expires": "Läuft ab {month}/{year}"
+    },
+    "plans": {
+      "choosePlan": "Wählen Sie einen Abonnementplan",
+      "changePlan": "Ändern Sie Ihren Plan",
+      "mostPopular": "Beliebteste",
+      "perMonth": "pro Monat",
+      "currentPlanButton": "Aktueller Plan",
+      "changePlanButton": "Plan ändern",
+      "upgradeButton": "Plan upgraden"
+    }
+  }
+} 

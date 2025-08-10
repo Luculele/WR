@@ -1,0 +1,94 @@
+{
+  "pageTitle": "Impostazioni Account",
+  "pageSubtitle": "Gestisci le impostazioni del tuo account e l'abbonamento",
+  "loading": "Caricamento...",
+  
+  "tabs": {
+    "profile": "Profilo",
+    "security": "Sicurezza",
+    "subscription": "Abbonamento"
+  },
+  
+  "alerts": {
+    "success": {
+      "profileUpdated": "Profilo aggiornato con successo!",
+      "passwordUpdated": "Password aggiornata con successo!",
+      "imageUpdated": "Immagine del profilo aggiornata con successo!",
+      "subscriptionCreated": "Abbonamento creato con successo!",
+      "subscriptionCanceled": "Abbonamento annullato con successo!"
+    },
+    "error": {
+      "generic": "Si è verificato un errore. Per favore riprova.",
+      "deviceAuth": "Impossibile autenticare il tuo dispositivo",
+      "profileUpdate": "Impossibile aggiornare il profilo",
+      "passwordUpdate": "Impossibile aggiornare la password",
+      "passwordsDoNotMatch": "Le nuove password non corrispondono!",
+      "imageUpdate": "Impossibile aggiornare l'immagine del profilo",
+      "imageSizeLimit": "La dimensione dell'immagine supera il limite di 1MB",
+      "imageReadError": "Errore nella lettura del file",
+      "subscriptionCreate": "Impossibile creare l'abbonamento",
+      "subscriptionCancel": "Impossibile annullare l'abbonamento",
+      "fetchSubscription": "Impossibile recuperare i dettagli dell'abbonamento corrente.",
+      "checkoutCreate": "Impossibile creare la sessione di checkout.",
+      "portalCreate": "Impossibile creare la sessione del portale di fatturazione."
+    }
+  },
+  
+  "profile": {
+    "pictureSection": {
+      "userSince": "Utente dal"
+    },
+    "contactSection": {
+      "title": "Informazioni di Contatto",
+      "fullName": "Nome Completo",
+      "email": "Indirizzo Email",
+      "emailChangeInfo": "Per motivi di sicurezza, le modifiche all'email richiedono una verifica. Contatta il supporto.",
+      "contactSupport": "Contatta il Supporto per Cambiare Email",
+      "phone": "Numero di Telefono",
+      "saveChanges": "Salva Modifiche",
+      "saving": "Salvando..."
+    }
+  },
+  
+  "security": {
+    "title": "Cambia Password",
+    "currentPassword": "Password Attuale",
+    "newPassword": "Nuova Password",
+    "confirmPassword": "Conferma Nuova Password",
+    "updatePassword": "Aggiorna Password",
+    "updating": "Aggiornamento..."
+  },
+  
+  "subscription": {
+    "currentSubscription": {
+      "title": "Abbonamento Attuale",
+      "planName": "Piano {name}",
+      "activeUntil": "Attivo fino a: {date}",
+      "canceledOn": "Annullato, accesso termina il: {date}",
+      "status": "Stato: {status}",
+      "renewsOn": "Si rinnova il: {date}",
+      "expiresOn": "Scade il: {date}",
+      "manageButton": "Gestisci Abbonamento",
+      "redirecting": "Reindirizzamento...",
+      "nextBilling": "Prossima data di fatturazione: {date}",
+      "notRenewing": "Non si rinnova",
+      "cancelButton": "Annulla Abbonamento",
+      "canceledStatus": "Annullato",
+      "processing": "Elaborazione..."
+    },
+    "paymentMethod": {
+      "title": "Metodo di Pagamento",
+      "cardEnding": "•••• •••• •••• {last4}",
+      "expires": "Scadenza {month}/{year}"
+    },
+    "plans": {
+      "choosePlan": "Scegli un Piano di Abbonamento",
+      "changePlan": "Cambia il Tuo Piano",
+      "mostPopular": "Più Popolare",
+      "perMonth": "al mese",
+      "currentPlanButton": "Piano Attuale",
+      "changePlanButton": "Cambia Piano",
+      "upgradeButton": "Aggiorna Piano"
+    }
+  }
+} 

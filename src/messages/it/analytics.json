@@ -1,0 +1,64 @@
+{
+  "pageTitle": "Analisi",
+  "pageSubtitle": "Confronta i dati dei sensori tra diverse stazioni meteorologiche e visualizza le previsioni",
+  "premiumFeature": "Funzionalità Premium",
+  
+  "selectionPanel": {
+    "stationsTitle": "Stazioni Meteorologiche",
+    "sensorsTitle": "Sensori",
+    "optionsTitle": "Opzioni",
+    "timeRange": {
+      "title": "Intervallo di Tempo",
+      "24h": "24 Ore",
+      "7d": "7 Giorni",
+      "30d": "30 Giorni"
+    },
+    "predictions": {
+      "title": "Mostra Previsioni",
+      "label": "Includi previsioni delle serie temporali",
+      "premiumRequired": "La previsione delle serie temporali è disponibile con un abbonamento a pagamento.",
+      "not30dAvailable": "Le previsioni non sono disponibili nella visualizzazione a 30 giorni."
+    }
+  },
+
+  "chart": {
+    "title": "Visualizzazione Dati",
+    "disclaimerButton": "Disclaimer Previsioni",
+    "noDataTitle": "Nessun Dato da Visualizzare",
+    "noDataDescription": "Seleziona almeno una stazione meteorologica e un sensore per visualizzare il grafico.",
+    "loading": "Caricamento...",
+    "resetZoom": "Reimposta Zoom",
+    "zoomInstructions": "Usa la rotellina del mouse per zoomare, tieni premuto Shift + trascina per selezionare un'area specifica, o trascina per spostare."
+  },
+
+  "premium": {
+    "title": "Aggiorna per accedere ad analisi avanzate",
+    "description": "Sblocca previsioni di serie temporali, funzionalità di esportazione e accesso a dati storici per tutte le stazioni meteorologiche.",
+    "button": "Aggiorna Ora"
+  },
+
+  "disclaimer": {
+    "backButton": "Torna alle Analisi",
+    "title": "Disclaimer sulle Previsioni",
+    "intro": "Weather Revolution fornisce previsioni di serie temporali come funzionalità supplementare solo a scopo informativo.",
+    "liability": {
+      "title": "Nessuna Responsabilità per le Previsioni",
+      "description": "I dati di previsione mostrati nella nostra applicazione sono generati utilizzando modelli algoritmici basati su schemi storici. Il tempo è intrinsecamente imprevedibile e, sebbene ci sforziamo per la precisione, non possiamo garantire l'esattezza di previsioni o proiezioni visualizzate."
+    },
+    "responsibility": {
+      "title": "Responsabilità dell'Utente",
+      "description": "Utilizzando le nostre funzionalità di previsione, riconosci e accetti che:",
+      "points": [
+        "Qualsiasi decisione o azione intrapresa sulla base dei nostri dati previsionali è interamente a tuo rischio e discrezione",
+        "Weather Revolution non è responsabile per danni, perdite o conseguenze derivanti dall'uso dei dati di previsione",
+        "I nostri algoritmi di previsione hanno limitazioni e potrebbero non tener conto di cambiamenti improvvisi nei modelli meteorologici",
+        "I dati di previsione dovrebbero essere utilizzati come una delle molte fonti quando si prendono decisioni dipendenti dal meteo"
+      ]
+    },
+    "bestPractices": {
+      "title": "Consigli Utili",
+      "description": "Consigliamo di incrociare sempre le previsioni con servizi meteorologici governativi, specialmente per decisioni critiche e per la pianificazione di emergenze."
+    },
+    "contact": "Se hai domande su questo disclaimer o sulle nostre funzionalità di previsione, contatta il nostro team di supporto o visita la pagina"
+  }
+} 

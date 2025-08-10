@@ -1,0 +1,103 @@
+{
+  "hero": {
+    "title": "Notre Technologie",
+    "subtitle": "Stations météorologiques avancées pour des données hyper-locales et en temps réel"
+  },
+  "overview": {
+    "title": "Technologie de Pointe",
+    "paragraph1": "Les stations Weather Revolution combinent des capteurs de haute précision, la connectivité IoT et l'intelligence artificielle pour fournir les données météorologiques les plus précises et pertinentes pour les sports de plein air.",
+    "paragraph2": "Chaque station est conçue pour être énergétiquement autonome, résistante aux intempéries et capable de transmettre des données en temps réel même depuis des endroits isolés.",
+    "paragraph3": "Notre réseau de stations météorologiques ne cesse de s'étendre, grâce à des collaborations avec des clubs sportifs, des hébergements et des passionnés de sports de plein air dans toute l'Europe."
+  },
+  "sensors": {
+    "title": "Capteurs et Fonctionnalités",
+    "subtitle": "Composants de haute qualité pour des données météorologiques fiables",
+    "types": {
+      "barometric": {
+        "title": "Altimètre Barométrique",
+        "features": [
+          "Mesure la pression atmosphérique",
+          "Mesure la température",
+          "Mesure l'altitude"
+        ],
+        "description": "Notre altimètre barométrique fournit des données précises sur la pression atmosphérique, la température et l'altitude. Ces paramètres sont fondamentaux pour prédire les changements météorologiques imminents et sont particulièrement utiles pour les sports de montagne."
+      },
+      "bresser": {
+        "title": "Station Bresser 5-en-1",
+        "features": [
+          "Mesure la température ambiante",
+          "Mesure l'humidité relative",
+          "Mesure la vitesse maximale et moyenne du vent",
+          "Mesure la direction du vent",
+          "Mesure les précipitations accumulées"
+        ],
+        "description": "La station Bresser 5-en-1 est le cœur de notre système de surveillance. Elle collecte des données complètes sur les conditions environnementales, notamment la température, l'humidité, le vent et les précipitations. Ces données sont essentielles pour les sports de plein air comme la voile, le kitesurf, le trekking et le cyclisme."
+      },
+      "water-temp": {
+        "title": "Capteur Numérique de Température de l'Eau",
+        "features": [
+          "Mesure la température de l'eau"
+        ],
+        "description": "Notre capteur numérique surveille constamment la température de l'eau, donnée cruciale pour les sports nautiques comme la natation, la voile et le surf. Connaître la température de l'eau est essentiel tant pour la sécurité que pour les performances sportives."
+      },
+      "battery": {
+        "title": "Surveillance de la Batterie",
+        "features": [
+          "Mesure la tension de la batterie"
+        ],
+        "description": "Le système de surveillance de la batterie assure le fonctionnement continu de nos stations même dans des endroits isolés. Nous utilisons des panneaux solaires et des batteries de haute qualité, constamment surveillés pour garantir la fiabilité du service."
+      },
+      "camera": {
+        "title": "Caméra",
+        "features": [
+          "S'active en fonction de la tension de la batterie et des paramètres du système",
+          "Peut être contrôlée à distance",
+          "Se désactive automatiquement après un certain intervalle"
+        ],
+        "description": "Nos stations météorologiques peuvent être équipées de caméras qui fournissent des images en temps réel des conditions sur place. Cela permet aux utilisateurs de vérifier visuellement la situation météorologique avant de se rendre sur le lieu de leur activité sportive."
+      }
+    }
+  },
+  "dataFlow": {
+    "title": "Comment Ça Fonctionne",
+    "steps": {
+      "collection": {
+        "title": "Collecte de Données",
+        "description": "Les capteurs collectent des données météorologiques en temps réel chaque minute, garantissant des informations toujours à jour."
+      },
+      "processing": {
+        "title": "Traitement",
+        "description": "Nos serveurs analysent les données, les valident et les enrichissent avec des prévisions et des statistiques."
+      },
+      "access": {
+        "title": "Accès",
+        "description": "Les utilisateurs accèdent aux données via l'application Weather Revolution, disponible sur n'importe quel appareil."
+      }
+    }
+  },
+  "installation": {
+    "title": "Installation Simple",
+    "intro": "L'installation d'une station Weather Revolution est simple et rapide. Notre équipe technique s'occupe de tout :",
+    "steps": {
+      "step1": {
+        "title": "Étude du Site",
+        "description": "Évaluation du site et identification de la position optimale."
+      },
+      "step2": {
+        "title": "Installation",
+        "description": "Montage des capteurs, configuration du système et tests."
+      },
+      "step3": {
+        "title": "Maintenance",
+        "description": "Vérifications régulières et support continu pour garantir l'exactitude des données."
+      }
+    },
+    "requestButton": "Demander une installation"
+  },
+  "cta": {
+    "title": "Prêt à découvrir les avantages de Weather Revolution ?",
+    "subtitle": "Rejoignez des milliers de passionnés de sport qui utilisent nos données météorologiques pour améliorer leur expérience en plein air.",
+    "registerButton": "S'inscrire Maintenant",
+    "contactButton": "Nous Contacter"
+  }
+} 

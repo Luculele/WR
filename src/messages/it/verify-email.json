@@ -1,0 +1,43 @@
+{
+  "states": {
+    "verifying": {
+      "title": "Verifica della Tua Email",
+      "message": "Attendi mentre verifichiamo il tuo indirizzo email..."
+    },
+    "success": {
+      "title": "Email Verificata",
+      "message": "La tua email è stata verificata con successo!",
+      "description": "Grazie per aver verificato il tuo indirizzo email. Ora puoi accedere a tutte le funzionalità di Weather Revolution.",
+      "signInButton": "Accedi"
+    },
+    "error": {
+      "title": "Verifica Fallita",
+      "defaultMessage": "Si è verificato un errore durante la verifica della tua email.",
+      "errors": {
+        "tokenMissing": "Token di verifica mancante",
+        "verificationFailed": "Verifica fallita",
+        "genericError": "Si è verificato un errore durante la verifica"
+      }
+    }
+  },
+  "resend": {
+    "title": "Rinvia Email di Verifica",
+    "description": "Se il tuo link di verifica è scaduto o non è valido, puoi richiederne uno nuovo:",
+    "form": {
+      "emailLabel": "Indirizzo Email",
+      "emailPlaceholder": "tua@email.com",
+      "submitButton": {
+        "idle": "Rinvia Email di Verifica",
+        "sending": "Invio in corso..."
+      },
+      "errors": {
+        "emailRequired": "Inserisci il tuo indirizzo email",
+        "sendFailed": "Impossibile rinviare l'email di verifica",
+        "genericError": "Si è verificato un errore durante l'invio dell'email di verifica"
+      },
+      "success": "L'email di verifica è stata inviata alla tua casella di posta. Controlla la tua email e segui le istruzioni."
+    }
+  },
+  "return": "Torna alla pagina iniziale",
+  "loading": "Caricamento..."
+} 

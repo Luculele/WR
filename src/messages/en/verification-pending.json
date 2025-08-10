@@ -1,0 +1,32 @@
+{
+  "title": "Verify Your Email",
+  "registrationSuccess": {
+    "heading": "Registration successful!",
+    "message": "Before you can log in, please verify your email address."
+  },
+  "emailSent": {
+    "intro": "We've sent a verification link to:",
+    "instruction": "Please check your inbox and click the verification link to activate your account."
+  },
+  "noEmail": {
+    "heading": "Didn't receive the email?",
+    "instructions": "If you don't see the email in your inbox:",
+    "checkSpam": "Check your spam or junk folder",
+    "checkAddress": "Make sure you entered the correct email address",
+    "allowTime": "Allow a few minutes for the email to arrive"
+  },
+  "resendEmail": {
+    "button": {
+      "idle": "Resend Verification Email",
+      "sending": "Sending..."
+    },
+    "success": "Verification email has been resent to your inbox. Please check your email and follow the instructions.",
+    "error": {
+      "missing": "Email address is missing",
+      "failed": "Failed to resend verification email",
+      "generic": "An error occurred while resending verification email"
+    }
+  },
+  "return": "Return to home page",
+  "loading": "Loading..."
+} 

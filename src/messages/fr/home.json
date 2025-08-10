@@ -1,0 +1,96 @@
+{
+  "hero": {
+    "title": "Météo hyper-locale pour tous",
+    "subtitle": "Données météorologiques en temps réel et prévisions de stations intelligentes à vos endroits sportifs préférés.",
+    "buttons": {
+      "login": "Connexion",
+      "dashboard": "Tableau de bord",
+      "register": "S'inscrire"
+    }
+  },
+  "forAthletes": {
+    "title": "Pour les amateurs de sports de plein air",
+    "subtitle": "Accédez à des données météorologiques hyper-locales qui font une réelle différence pour vos activités sportives",
+    "features": {
+      "realtime": {
+        "title": "Conditions en temps réel",
+        "description": "Obtenez en direct la vitesse du vent, les rafales, la direction, la température et plus encore depuis les stations à vos endroits préférés."
+      },
+      "stationMap": {
+        "title": "Carte des stations",
+        "description": "Trouvez des stations météo près de vos activités avec notre carte interactive affichant des données en temps réel."
+      },
+      "alerts": {
+        "title": "Alertes sportives",
+        "description": "Recevez des notifications lorsque les conditions sont parfaites pour votre sport aux endroits que vous avez choisis."
+      }
+    }
+  },
+  "forClubs": {
+    "title": "Pour les clubs sportifs et installations",
+    "subtitle": "Fournissez des données météorologiques précieuses à vos membres et à votre communauté",
+    "features": {
+      "installation": {
+        "title": "Installation facile",
+        "description": "Nous nous occupons de tout, des permis à l'installation et à la maintenance."
+      },
+      "benefits": {
+        "title": "Avantages pour les membres",
+        "description": "Donnez à votre communauté accès à des données météorologiques premium pour leurs activités."
+      },
+      "safety": {
+        "title": "Sécurité améliorée",
+        "description": "Prenez des décisions éclairées concernant les opérations et les événements grâce aux données en temps réel."
+      }
+    },
+    "buttons": {
+      "register": "Inscrivez-vous aujourd'hui",
+      "contact": "Contactez-nous"
+    }
+  },
+  "testimonials": {
+    "title": "Approuvé par les athlètes et les clubs",
+    "items": [
+      {
+        "name": "Club de voile local",
+        "location": "Lugano, Suisse",
+        "text": "Nos membres comptent sur les données de la station pour prendre des décisions de navigation en toute sécurité. L'installation a été simple et les données ont été inestimables."
+      },
+      {
+        "name": "Alex Henderson",
+        "role": "Vététiste",
+        "text": "Je vérifie les conditions des sentiers depuis la station de base de la montagne avant chaque sortie. C'est tellement plus précis que les prévisions génériques."
+      },
+      {
+        "name": "Matteo Butti",
+        "role": "École de kitesurf",
+        "text": "Avoir notre propre station météo a transformé notre capacité à planifier des leçons et à assurer des conditions parfaites pour nos élèves."
+      }
+    ]
+  },
+  "sponsors": {
+    "title": "Nos sponsors et partenaires"
+  },
+  "cta": {
+    "title": "Rejoignez la révolution météo",
+    "subtitle": "Accédez à des données météorologiques hyper-locales depuis des stations situées à vos endroits sportifs préférés, ou devenez un hôte de station."
+  },
+  "faq": {
+    "title": "Questions fréquemment posées",
+    "items": [
+      {
+        "question": "Quelle est la précision des données météorologiques?",
+        "answer": "Nos stations utilisent des capteurs de qualité professionnelle pour fournir des données en temps réel hautement précises, mises à jour chaque minute avec une précision bien supérieure aux services météorologiques standard."
+      },
+      {
+        "question": "Combien coûte l'installation d'une station?",
+        "answer": "Les coûts d'installation varient en fonction de l'emplacement et des exigences. Nous proposons des plans flexibles pour les clubs et les installations. Contactez-nous pour un devis personnalisé."
+      },
+      {
+        "question": "Puis-je accéder aux données sans abonnement?",
+        "answer": "Les données météorologiques de base des stations publiques sont disponibles gratuitement. Les fonctionnalités premium et les analyses détaillées nécessitent un abonnement."
+      }
+    ],
+    "viewAll": "Voir toutes les FAQ"
+  }
+} 

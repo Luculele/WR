@@ -1,0 +1,43 @@
+{
+  "states": {
+    "verifying": {
+      "title": "Vérification de Votre Email",
+      "message": "Veuillez patienter pendant que nous vérifions votre adresse email..."
+    },
+    "success": {
+      "title": "Email Vérifié",
+      "message": "Votre email a été vérifié avec succès !",
+      "description": "Merci d'avoir vérifié votre adresse email. Vous pouvez maintenant accéder à toutes les fonctionnalités de Weather Revolution.",
+      "signInButton": "Se Connecter"
+    },
+    "error": {
+      "title": "Échec de la Vérification",
+      "defaultMessage": "Une erreur s'est produite lors de la vérification de votre email.",
+      "errors": {
+        "tokenMissing": "Le jeton de vérification est manquant",
+        "verificationFailed": "La vérification a échoué",
+        "genericError": "Une erreur s'est produite pendant la vérification"
+      }
+    }
+  },
+  "resend": {
+    "title": "Renvoyer l'Email de Vérification",
+    "description": "Si votre lien de vérification a expiré ou n'est pas valide, vous pouvez en demander un nouveau :",
+    "form": {
+      "emailLabel": "Adresse Email",
+      "emailPlaceholder": "votre@email.com",
+      "submitButton": {
+        "idle": "Renvoyer l'Email de Vérification",
+        "sending": "Envoi en cours..."
+      },
+      "errors": {
+        "emailRequired": "Veuillez entrer votre adresse email",
+        "sendFailed": "Échec de l'envoi de l'email de vérification",
+        "genericError": "Une erreur s'est produite lors de l'envoi de l'email de vérification"
+      },
+      "success": "L'email de vérification a été envoyé à votre boîte de réception. Veuillez vérifier votre email et suivre les instructions."
+    }
+  },
+  "return": "Retourner à la page d'accueil",
+  "loading": "Chargement..."
+} 

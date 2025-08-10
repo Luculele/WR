@@ -1,0 +1,58 @@
+{
+  "hero": {
+    "title": "Häufig Gestellte Fragen",
+    "subtitle": "Finden Sie Antworten auf die häufigsten Fragen über Weather Revolution"
+  },
+  "questions": [
+    {
+      "question": "Was ist Weather Revolution?",
+      "answer": "Weather Revolution ist eine Echtzeit-Wetterüberwachungsplattform, die in erster Linie zur Verbesserung der Sicherheit an Seen entwickelt wurde, um diese Umgebungen sicherer zu machen. Unser Ziel ist es, die Bevölkerung zu warnen und zu beraten, damit alle ihren Tag am See sorgenfrei verbringen können. Wir unterstützen auch Outdoor-Sportbegeisterte, indem wir hyperlokale Wetterdaten über unser Netzwerk strategisch platzierter Wetterstationen liefern."
+    },
+    {
+      "question": "Wie genau sind Ihre Wetterdaten?",
+      "answer": "Unsere Wetterdaten sind äußerst präzise und werden von professionellen Wetterstationen mit mehreren Sensoren erfasst. Wir bieten Echtzeit-Updates jede Minute, und unsere Daten konzentrieren sich speziell auf das Mikroklima von Sportorten."
+    },
+    {
+      "question": "Wie viele Standorte decken Sie ab?",
+      "answer": "Derzeit decken wir die Region Tessin ab, planen aber eine Expansion in ganz Europa. Unser Netzwerk wird ständig erweitert - schauen Sie auf unserer Homepage nach, um alle aktuellen Standorte zu sehen."
+    },
+    {
+      "question": "Kann ich auf historische Wetterdaten zugreifen?",
+      "answer": "Ja, mit unseren Pro-, Business- und Enterprise-Plänen können Sie auf historische Wetterdaten zugreifen. Dies ist nützlich für die Analyse von Mustern und die Planung zukünftiger Aktivitäten basierend auf der Wettergeschichte."
+    },
+    {
+      "question": "Wie installiere ich eine Wetterstation an meinem Standort?",
+      "answer": "Wenn Sie an einer Weather Revolution-Station an Ihrem Standort interessiert sind, kontaktieren Sie uns bitte über unsere Kontaktseite. Unser Team wird die Machbarkeit prüfen und Installationsoptionen mit Ihnen besprechen."
+    },
+    {
+      "question": "Was ist der Unterschied zwischen den Abonnementplänen?",
+      "answer": "Bitte besuchen Sie unsere Preisseite, um alle Details und Funktionen unserer verschiedenen Abonnementpläne einzusehen."
+    },
+    {
+      "question": "Kann ich Wetterwarnungen erhalten?",
+      "answer": "Ja, unsere Pro- und höheren Pläne beinhalten anpassbare Wetterwarnungen. Sie können Benachrichtigungen für bestimmte Bedingungen einrichten, wie Windgeschwindigkeitsschwellen, Temperaturänderungen oder eintreffende Niederschläge."
+    },
+    {
+      "question": "Wie greife ich auf die Wetterdaten zu?",
+      "answer": "Sie können über unsere Webplattform und mobile App auf unsere Wetterdaten zugreifen. Für Informationen zum API-Zugriff kontaktieren Sie uns bitte über unsere Kontaktseite."
+    },
+    {
+      "question": "Gibt es eine mobile App?",
+      "answer": "Noch nicht, wir arbeiten daran! Aber die Webplattform ist vollständig responsiv auf Mobilgeräten, Tablets und Desktops und bietet Echtzeitdaten und Funktionen, optimiert für den mobilen Zugriff."
+    },
+    {
+      "question": "Wie kann ich den Kundensupport kontaktieren?",
+      "answer": "Sie können unser Kundensupport-Team über die Kontaktseite auf unserer Website erreichen. Pro-, Business- und Enterprise-Abonnenten erhalten vorrangigen Support mit schnelleren Antwortzeiten."
+    }
+  ],
+  "stillHaveQuestions": {
+    "title": "Noch Fragen?",
+    "subtitle": "Unser Team ist hier, um zu helfen. Kontaktieren Sie uns für individuelle Unterstützung.",
+    "button": "Kontaktieren Sie Uns"
+  },
+  "getStarted": {
+    "title": "Bereit zum Starten?",
+    "subtitle": "Wählen Sie den Plan, der am besten zu Ihren Bedürfnissen passt, und beginnen Sie noch heute mit dem Empfang genauer Echtzeit-Wetterdaten.",
+    "button": "Preise Ansehen"
+  }
+} 

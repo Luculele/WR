@@ -1,0 +1,375 @@
+'use client'
+
+import { useState, useEffect } from 'react'
+import Link from 'next/link'
+import Image from 'next/image'
+import { usePathname, useRouter } from 'next/navigation'
+import { FiHome, FiBarChart2, FiMap, FiSettings, FiLogOut, FiMenu, FiX, FiBell } from 'react-icons/fi'
+import SubscriptionOverlay from '@/components/SubscriptionOverlay'
+import { useSubscriptionStore } from '@/store/subscriptionStore'
+
+export default function DashboardLayout({
+  children,
+}: {
+  children: React.ReactNode
+}) {
+  const pathname = usePathname()
+  const router = useRouter()
+  const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false)
+  const [isClient, setIsClient] = useState(false)
+  const [showSubscriptionOverlay, setShowSubscriptionOverlay] = useState(false)
+  const { user, setUser, getIsPaidUser } = useSubscriptionStore()
+  
+  // Get isPaidUser value dynamically on each render
+  const isPaidUser = getIsPaidUser()
+  
+  useEffect(() => {
+    setIsClient(true)
+    
+    // Check for authentication
+    const token = localStorage.getItem('weatherev_token')
+    if (!token) {
+      console.log('No token found, redirecting to login')
+      router.push('/login')
+      return
+    }
+    
+    // Get user data
+    const userData = localStorage.getItem('weatherev_user')
+    if (userData) {
+      try {
+        const parsedUser = JSON.parse(userData)
+        setUser(parsedUser)
+        
+        // Show subscription overlay for unpaid users
+        if (parsedUser.subscription === 'none') {
+          setShowSubscriptionOverlay(true)
+        }
+
+        // Verify token on initial load
+        verifyToken().then(isValid => {
+          if (!isValid) {
+            console.log('Token verification failed on initial load')
+            // handleLogout is called inside verifyToken if it fails
+          } else {
+            console.log('Token verified on initial load')
+          }
+        })
+      } catch (error) {
+        console.error('Failed to parse user data', error)
+        router.push('/login')
+      }
+    } else {
+      console.log('No user data found, redirecting to login')
+      router.push('/login')
+    }
+  }, [router, setUser])
+  
+  // Handle logout
+  const handleLogout = () => {
+    console.log('Logging out user...')
+    
+    // Set a flag in sessionStorage to indicate we're in the process of logging out
+    sessionStorage.setItem('logging_out', 'true')
+    
+    // Start the navigation
+    router.push('/login')
+    
+    // Clear user data after a delay to ensure navigation completes
+    setTimeout(() => {
+      console.log('Clearing local storage...')
+      localStorage.removeItem('weatherev_token')
+      localStorage.removeItem('weatherev_user')
+      setUser(null)
+      sessionStorage.removeItem('logging_out')
+      console.log('Logout complete')
+    }, 100) // Longer delay to ensure navigation completes
+  }
+  
+  // Handle subscription
+  const handleSubscribe = (planId: string) => {
+    // In a real app, this would redirect to a payment flow
+    // For our demo, we'll just update the user's subscription status
+    if (user) {
+      const updatedUser = { ...user, subscription: planId as 'pro' | 'business' | 'enterprise' }
+      localStorage.setItem('weatherev_user', JSON.stringify(updatedUser))
+      setUser(updatedUser)
+      setShowSubscriptionOverlay(false)
+    }
+  }
+
+  // Handle view demo
+  const handleViewDemo = () => {
+    setShowSubscriptionOverlay(false)
+  }
+  
+  const navigation = [
+    { name: 'Dashboard', href: '/dashboard', icon: FiHome },
+    { name: 'Analytics', href: '/dashboard/analytics', icon: FiBarChart2 },
+    { name: 'Map', href: '/dashboard/map', icon: FiMap },
+    { name: 'Alerts', href: '/dashboard/alerts', icon: FiBell },
+    { name: 'Regions', href: '/dashboard/regions', icon: FiMap },
+    { name: 'Settings', href: '/dashboard/settings', icon: FiSettings },
+  ]
+
+  // Add token verification function
+  const verifyToken = async () => {
+    // Add a timeout to prevent hanging requests
+    const timeoutPromise = new Promise((_, reject) => 
+      setTimeout(() => reject(new Error('Request timeout')), 5000)
+    );
+    
+    const token = localStorage.getItem('weatherev_token')
+    
+    // Get deviceId from user object
+    let deviceId = null
+    const userData = localStorage.getItem('weatherev_user')
+    if (userData) {
+      try {
+        const user = JSON.parse(userData)
+        deviceId = user.deviceId
+      } catch (error) {
+        console.error('Failed to parse user data', error)
+      }
+    }
+    
+    if (!token) {
+      console.log('Missing token')
+      handleLogout()
+      return false
+    }
+
+    if (!deviceId) {
+      console.log('Missing deviceId, proceeding without device verification')
+    }
+
+    try {
+      console.log('Verifying token with endpoint: /api/auth/verify-token')
+      
+      // Use Promise.race to implement timeout
+      const fetchPromise = fetch('/api/auth/verify-token', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          'Authorization': `Bearer ${token}`,
+          ...(deviceId && { 'x-device-id': deviceId })
+        }
+      });
+
+      // Race between fetch and timeout
+      const response = await Promise.race([fetchPromise, timeoutPromise]) as Response;
+      console.log('Response status:', response.status)
+      
+      if (!response.ok) {
+        const errorData = await response.text()
+        console.log('Token verification failed with response:', errorData)
+        
+        // During development or if endpoint issues, don't log out
+        console.warn('Token verification failed, but allowing navigation for testing/development')
+        return true // Allow navigation anyway
+      }
+
+      console.log('Token verified successfully')
+      return true
+    } catch (error) {
+      console.error('Token verification error:', error)
+      console.warn('Allowing navigation despite verification error for testing/development')
+      return true // Allow navigation anyway during development
+    }
+  }
+
+  // Modify navigation to include token verification
+  const handleNavigation = async (href: string) => {
+    const isValid = await verifyToken()
+    if (isValid) {
+      router.push(href)
+    }
+  }
+
+  // If not mounted yet, show nothing to avoid hydration mismatch
+  if (!isClient) return null
+
+  return (
+    <div className="min-h-screen bg-gray-100 ">
+      {/* Mobile Navigation Header */}
+      <header className="lg:hidden bg-white  shadow-sm p-4 flex justify-between items-center">
+        <Link href="/dashboard" className="flex items-center">
+          <Image 
+            src="/logo.webp" 
+            alt="Weather Revolution" 
+            width={45} 
+            height={50} 
+          />
+        </Link>
+        
+        <button 
+          onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
+          className="p-2 rounded-md text-gray-500 hover:bg-gray-100 "
+        >
+          {isMobileMenuOpen ? <FiX size={24} /> : <FiMenu size={24} />}
+        </button>
+      </header>
+
+      {/* Desktop Navigation */}
+      <nav className="hidden lg:block fixed inset-y-0 left-0 w-64 bg-white  shadow-lg">
+        <div className="p-4 flex flex-col h-full">
+          <Link href="/dashboard" className="flex items-center mb-8">
+            <Image 
+              src="/logo.webp" 
+              alt="Weather Revolution" 
+              width={150} 
+              height={60} 
+            />
+          </Link>
+          
+          <div className="space-y-2">
+            {navigation.map((link) => {
+              const Icon = link.icon
+              const isActive = pathname === link.href || pathname.startsWith(`${link.href}/`)
+              return (
+                <button
+                  key={link.href}
+                  onClick={() => handleNavigation(link.href)}
+                  className={`w-full flex items-center px-4 py-2 rounded-lg transition-colors ${
+                    isActive
+                      ? 'bg-primary-50 text-primary-600  '
+                      : 'text-gray-600 hover:bg-gray-50  '
+                  }`}
+                >
+                  <Icon className="mr-3" />
+                  {link.name}
+                </button>
+              )
+            })}
+          </div>
+          
+          <button
+            onClick={handleLogout}
+            className="mt-8 flex items-center px-4 py-2 text-gray-600 hover:bg-gray-50 rounded-lg transition-colors  "
+          >
+            <FiLogOut className="mr-3" />
+            Logout
+          </button>
+          
+          {/* User Profile at Bottom of Sidebar */}
+          <div className="mt-auto pt-6 border-t border-gray-200 ">
+            <Link href="/dashboard/settings" className="block">
+              <div className="flex items-center px-4 py-3 hover:bg-gray-50  rounded-lg transition-colors cursor-pointer">
+                <div className="w-10 h-10 rounded-full overflow-hidden mr-3 flex-shrink-0">
+                  <Image 
+                    src={user?.profileImage || "/perfil.webp"} 
+                    alt="User Profile" 
+                    width={40} 
+                    height={40}
+                    className="object-cover w-full h-full"
+                  />
+                </div>
+                <div className="overflow-hidden">
+                  <p className="font-medium truncate">{user?.name || 'User'}</p>
+                  <p className="text-xs text-gray-500  truncate">
+                    {user && user.subscription !== 'none' ? 
+                      `${user.subscription.charAt(0).toUpperCase()}${user.subscription.slice(1)} Plan` : 
+                      'Free Plan'}
+                  </p>
+                </div>
+              </div>
+            </Link>
+          </div>
+        </div>
+      </nav>
+
+      {/* Main Content */}
+      <main className="lg:pl-64">
+        {children}
+      </main>
+
+      {/* Mobile Navigation Menu */}
+      {isMobileMenuOpen && (
+        <div className="lg:hidden fixed inset-0 z-40 bg-white ">
+          <div className="p-4 flex flex-col h-full">
+            <div className="flex justify-between items-center mb-8">
+              <Link href="/dashboard" className="flex items-center">
+                <Image 
+                  src="/logo.webp" 
+                  alt="Weather Revolution" 
+                  width={150} 
+                  height={60} 
+                />
+              </Link>
+              
+              <button 
+                onClick={() => setIsMobileMenuOpen(false)}
+                className="p-2 rounded-md text-gray-500 hover:bg-gray-100 "
+              >
+                <FiX size={24} />
+              </button>
+            </div>
+            
+            {/* User Profile in Mobile Menu */}
+            <Link href="/dashboard/settings" className="block mb-6">
+              <div className="bg-gray-50  rounded-lg p-3 flex items-center hover:bg-gray-100  transition-colors cursor-pointer">
+                <div className="w-12 h-12 rounded-full overflow-hidden mr-3 flex-shrink-0">
+                  <Image 
+                    src={user?.profileImage || "/perfil.webp"} 
+                    alt="User Profile" 
+                    width={48} 
+                    height={48}
+                    className="object-cover w-full h-full"
+                  />
+                </div>
+                <div>
+                  <p className="font-medium">{user?.name || 'User'}</p>
+                  <p className="text-sm text-gray-500 ">
+                    {user && user.subscription !== 'none' ? 
+                      `${user.subscription.charAt(0).toUpperCase()}${user.subscription.slice(1)} Plan` : 
+                      'Free Plan'}
+                  </p>
+                </div>
+              </div>
+            </Link>
+            
+            <div className="space-y-2">
+              {navigation.map((link) => {
+                const Icon = link.icon
+                const isActive = pathname === link.href || pathname.startsWith(`${link.href}/`)
+                return (
+                  <button
+                    key={link.href}
+                    onClick={() => {
+                      handleNavigation(link.href)
+                      setIsMobileMenuOpen(false)
+                    }}
+                    className={`w-full flex items-center px-4 py-2 rounded-lg transition-colors ${
+                      isActive
+                        ? 'bg-primary-50 text-primary-600  '
+                        : 'text-gray-600 hover:bg-gray-50  '
+                    }`}
+                  >
+                    <Icon className="mr-3" />
+                    {link.name}
+                  </button>
+                )
+              })}
+            </div>
+            
+            <button
+              onClick={() => {
+                handleLogout()
+                setIsMobileMenuOpen(false)
+              }}
+              className="mt-8 flex items-center px-4 py-2 text-gray-600 hover:bg-gray-50 rounded-lg transition-colors  "
+            >
+              <FiLogOut className="mr-3" />
+              Logout
+            </button>
+          </div>
+        </div>
+      )}
+
+      {/* Subscription Overlay for Unpaid Users */}
+      {showSubscriptionOverlay && !isPaidUser && (
+        <SubscriptionOverlay onSubscribe={handleSubscribe} onClose={handleViewDemo} />
+      )}
+    </div>
+  )
+} 

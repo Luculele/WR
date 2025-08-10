@@ -1,0 +1,94 @@
+{
+  "header": {
+    "title": "Conditions Générales",
+    "effectiveDate": "Date d'Entrée en Vigueur"
+  },
+  "intro": "Bienvenue sur Weather Revolution (exploité par Weather Revolution, \"nous\", \"notre\" ou \"nos\"). Ces Conditions Générales (\"Conditions\") régissent votre accès et utilisation de notre site web (www.weatherevolution.ch), applications mobiles, flux de données des stations météorologiques, API et services associés (collectivement, le \"Service\"). Veuillez lire attentivement ces Conditions avant d'utiliser le Service.",
+  "sections": {
+    "acceptance": {
+      "title": "1. Acceptation des Conditions",
+      "content": "En accédant ou en utilisant le Service, vous acceptez d'être lié par ces Conditions et par notre <privacy>Politique de Confidentialité</privacy>. Si vous n'êtes pas d'accord avec ces Conditions, vous ne pouvez pas accéder ou utiliser le Service. Nous pouvons modifier ces Conditions à tout moment, et ces modifications seront effectives immédiatement après la publication des Conditions modifiées sur le Service. Vous acceptez de revoir périodiquement les Conditions pour prendre connaissance de telles modifications, et votre accès ou utilisation continue du Service constitue votre acceptation définitive des Conditions modifiées."
+    },
+    "description": {
+      "title": "2. Description du Service",
+      "content": "Weather Revolution fournit des données météorologiques hyper-locales, des prévisions et des informations connexes dérivées d'un réseau de stations météorologiques propriétaires et partenaires. Le Service comprend:",
+      "items": [
+        "Accès aux données météorologiques en temps réel et historiques via notre site web et applications.",
+        "Prévisions météorologiques et analyses.",
+        "Services d'installation, de maintenance et de fourniture de données pour les stations météorologiques hébergées (soumis à des accords séparés).",
+        "API pour les développeurs (soumises à des conditions API spécifiques).",
+        "Notifications et alertes basées sur les préférences de l'utilisateur et les conditions météorologiques."
+      ]
+    },
+    "accounts": {
+      "title": "3. Compte Utilisateur et Inscription",
+      "content": "Pour accéder à certaines fonctionnalités du Service, vous pourriez devoir vous inscrire pour un compte. Vous acceptez de:",
+      "items": [
+        "Fournir des informations précises, actuelles et complètes lors du processus d'inscription.",
+        "Maintenir et mettre à jour rapidement les informations de votre compte.",
+        "Maintenir la sécurité de votre mot de passe et accepter tous les risques d'accès non autorisé à votre compte.",
+        "Nous avertir immédiatement si vous découvrez ou soupçonnez des violations de sécurité liées au Service ou à votre compte."
+      ],
+      "responsibility": "Vous êtes responsable de toutes les activités qui se produisent sous votre compte."
+    },
+    "usage": {
+      "title": "4. Utilisation du Service",
+      "content": "Vous acceptez d'utiliser le Service uniquement à des fins légales et conformément à ces Conditions. Vous acceptez de ne pas utiliser le Service:",
+      "items": [
+        "D'une manière qui violerait toute loi ou réglementation fédérale, étatique, locale ou internationale applicable (y compris, sans limitation, toute loi concernant l'exportation de données ou de logiciels depuis et vers la Suisse, l'UE, les États-Unis ou d'autres pays).",
+        "Pour transmettre, ou procurer l'envoi de, tout matériel publicitaire ou promotionnel, y compris tout \"courrier indésirable\", \"chaîne de lettres\", \"spam\" ou toute autre sollicitation similaire.",
+        "Pour usurper l'identité ou tenter d'usurper l'identité de Weather Revolution, d'un employé de Weather Revolution, d'un autre utilisateur ou de toute autre personne ou entité.",
+        "Pour vous engager dans toute autre conduite qui restreint ou empêche l'utilisation ou la jouissance du Service par quiconque, ou qui, selon nous, pourrait nuire à Weather Revolution ou aux utilisateurs du Service ou les exposer à une responsabilité.",
+        "Pour scraper, extraire des données ou autrement extraire des données du Service sans notre permission écrite expresse."
+      ]
+    },
+    "weatherStation": {
+      "title": "5. Installation et Hébergement de Station Météorologique (Le Cas Échéant)",
+      "content": "Si vous chargez Weather Revolution d'installer et d'héberger une station météorologique (\"Station Hébergée\"), les conditions spécifiques relatives à l'accès au site, aux exigences d'installation, aux responsabilités de maintenance, à la propriété des données et aux frais de service seront définies dans un Accord d'Hébergement séparé. Vous accordez à Weather Revolution l'accès nécessaire à la propriété désignée pour l'installation, la maintenance et le retrait de l'équipement de la Station Hébergée. Les données générées par les Stations Hébergées contribuent au réseau global de Weather Revolution, et les droits spécifiques d'utilisation des données seront définis dans l'Accord d'Hébergement."
+    },
+    "intellectualProperty": {
+      "title": "6. Droits de Propriété Intellectuelle",
+      "paragraph1": "Le Service et tout son contenu, caractéristiques et fonctionnalités (y compris, mais sans s'y limiter, toutes les informations, logiciels, textes, affichages, images, vidéos et audio, et la conception, la sélection et l'arrangement de ceux-ci) sont la propriété de Weather Revolution, de ses concédants de licence ou d'autres fournisseurs de ce matériel et sont protégés par les lois suisses et internationales sur le droit d'auteur, la marque, le brevet, le secret commercial et autres droits de propriété intellectuelle ou propriétaires.",
+      "paragraph2": "Ces Conditions vous permettent d'utiliser le Service uniquement pour un usage personnel, non commercial, ou à des fins commerciales internes si vous avez un abonnement commercial. Vous ne devez pas reproduire, distribuer, modifier, créer des œuvres dérivées, afficher publiquement, exécuter publiquement, republier, télécharger, stocker ou transmettre tout matériel sur notre Service, sauf comme suit:",
+      "items": [
+        "Votre ordinateur peut temporairement stocker des copies de tels matériaux dans la RAM accessoirement à votre accès et visualisation de tels matériaux.",
+        "Vous pouvez stocker les fichiers qui sont automatiquement mis en cache par votre navigateur Web à des fins d'amélioration de l'affichage.",
+        "Vous pouvez imprimer ou télécharger une copie d'un nombre raisonnable de pages du site Web pour votre usage personnel, non commercial et non pour une reproduction, publication ou distribution ultérieure.",
+        "Si nous fournissons des applications de bureau, mobiles ou autres à télécharger, vous pouvez télécharger une seule copie sur votre ordinateur ou appareil mobile exclusivement pour votre usage personnel, non commercial, à condition que vous acceptiez d'être lié par notre accord de licence utilisateur final pour ces applications.",
+        "Si nous fournissons des fonctionnalités de médias sociaux avec certains contenus, vous pouvez entreprendre les actions qui sont activées par ces fonctionnalités."
+      ],
+      "contact": "Si vous souhaitez faire tout usage du matériel sur le Service autre que celui indiqué dans cette section, veuillez adresser votre demande à: info@weatherevolution.ch."
+    },
+    "disclaimer": {
+      "title": "7. Exactitude des Données et Clause de Non-Responsabilité",
+      "paragraph1": "Bien que Weather Revolution s'efforce de fournir des données météorologiques et des prévisions précises et opportunes, les prévisions météorologiques et les mesures sont intrinsèquement complexes et soumises à divers facteurs hors de notre contrôle (par exemple, dysfonctionnement de l'équipement, erreurs de transmission, conditions atmosphériques en évolution rapide).",
+      "disclaimer": "LE SERVICE ET LES DONNÉES FOURNIS SONT OFFERTS \"TELS QUELS\" ET \"SELON DISPONIBILITÉ\" SANS GARANTIES D'AUCUNE SORTE, EXPRESSES OU IMPLICITES, Y COMPRIS, MAIS SANS S'Y LIMITER, LES GARANTIES IMPLICITES DE QUALITÉ MARCHANDE, D'ADÉQUATION À UN USAGE PARTICULIER, D'EXACTITUDE, D'OPPORTUNITÉ OU DE NON-VIOLATION. WEATHER REVOLUTION NE GARANTIT PAS QUE LE SERVICE SERA ININTERROMPU, EXEMPT D'ERREURS OU ENTIÈREMENT SÉCURISÉ.",
+      "risk": "Vous reconnaissez que toute confiance accordée au Service ou aux données fournies est à vos propres risques. Weather Revolution ne sera pas responsable des décisions prises ou des actions entreprises sur la base des informations fournies via le Service. Utilisez toujours plusieurs sources et faites preuve de prudence lorsque vous prenez des décisions basées sur des informations météorologiques, en particulier pour les activités critiques pour la sécurité."
+    },
+    "liability": {
+      "title": "8. Limitation de Responsabilité",
+      "disclaimer": "DANS LA MESURE MAXIMALE PERMISE PAR LA LOI APPLICABLE, EN AUCUN CAS WEATHER REVOLUTION, SES AFFILIÉS, CONCÉDANTS, FOURNISSEURS DE SERVICES, EMPLOYÉS, AGENTS, DIRIGEANTS OU ADMINISTRATEURS NE SERONT RESPONSABLES DE DOMMAGES DE QUELQUE NATURE QUE CE SOIT, SOUS TOUTE THÉORIE JURIDIQUE, DÉCOULANT DE OU EN RELATION AVEC VOTRE UTILISATION, OU INCAPACITÉ À UTILISER, LE SERVICE, TOUT SITE WEB LIÉ À CELUI-CI, TOUT CONTENU SUR LE SERVICE OU TELS AUTRES SITES WEB, Y COMPRIS TOUT DOMMAGE DIRECT, INDIRECT, SPÉCIAL, ACCESSOIRE, CONSÉCUTIF OU PUNITIF, Y COMPRIS MAIS SANS S'Y LIMITER, LES BLESSURES CORPORELLES, LA DOULEUR ET LA SOUFFRANCE, LA DÉTRESSE ÉMOTIONNELLE, LA PERTE DE REVENUS, LA PERTE DE PROFITS, LA PERTE D'AFFAIRES OU D'ÉCONOMIES ANTICIPÉES, LA PERTE D'USAGE, LA PERTE DE CLIENTÈLE, LA PERTE DE DONNÉES, ET QU'ILS SOIENT CAUSÉS PAR UN DÉLIT (Y COMPRIS LA NÉGLIGENCE), UNE RUPTURE DE CONTRAT OU AUTREMENT, MÊME SI PRÉVISIBLES.",
+      "exemption": "Cette limitation de responsabilité n'affecte aucune responsabilité qui ne peut être exclue ou limitée en vertu de la loi applicable (comme la responsabilité pour décès ou blessures corporelles causées par notre négligence grave ou intention délibérée, ou fraude)."
+    },
+    "indemnification": {
+      "title": "9. Indemnisation",
+      "content": "Vous acceptez de défendre, indemniser et tenir indemnes Weather Revolution, ses affiliés, concédants et fournisseurs de services, et leurs dirigeants, administrateurs, employés, contractants, agents, concédants, fournisseurs, successeurs et cessionnaires respectifs de et contre toute réclamation, responsabilité, dommage, jugement, récompense, perte, coût, dépense ou frais (y compris les honoraires d'avocat raisonnables) découlant de ou liés à votre violation de ces Conditions ou à votre utilisation du Service, y compris, mais sans s'y limiter, toute utilisation du contenu, des services et des produits du Service autre que celle expressément autorisée dans ces Conditions ou votre utilisation de toute information obtenue à partir du Service."
+    },
+    "jurisdiction": {
+      "title": "10. Loi Applicable et Juridiction",
+      "paragraph1": "Ces Conditions et tout litige ou réclamation découlant de, ou lié à, celles-ci, leur objet ou leur formation (dans chaque cas, y compris les litiges ou réclamations non contractuels) seront régis et interprétés conformément aux lois substantielles de la Suisse, sans donner effet à toute disposition ou règle de choix ou de conflit de lois.",
+      "paragraph2": "Toute poursuite judiciaire, action ou procédure découlant de, ou liée à, ces Conditions ou au Service sera instituée exclusivement devant les tribunaux compétents de Lugano, Canton du Tessin, Suisse, bien que nous nous réservions le droit d'intenter toute poursuite, action ou procédure contre vous pour violation de ces Conditions dans votre pays de résidence ou tout autre pays pertinent. Vous renoncez à toutes et à toutes les objections à l'exercice de la juridiction sur vous par ces tribunaux et au lieu dans ces tribunaux."
+    },
+    "termination": {
+      "title": "11. Résiliation",
+      "paragraph1": "Nous pouvons résilier ou suspendre votre accès à tout ou partie du Service, sans préavis ni responsabilité, pour quelque raison que ce soit, y compris sans limitation si vous violez les Conditions. En cas de résiliation, votre droit d'utiliser le Service cessera immédiatement.",
+      "paragraph2": "Toutes les dispositions des Conditions qui, de par leur nature, devraient survivre à la résiliation survivront à la résiliation, y compris, sans limitation, les dispositions de propriété, les clauses de non-responsabilité de garantie, l'indemnisation et les limitations de responsabilité."
+    },
+    "miscellaneous": {
+      "title": "12. Divers",
+      "agreement": "Accord Complet: Ces Conditions et notre Politique de Confidentialité constituent l'accord unique et entier entre vous et Weather Revolution concernant le Service et remplacent toutes les ententes, accords, représentations et garanties antérieurs et contemporains, tant écrits qu'oraux, concernant le Service.",
+      "waiver": "Renonciation et Divisibilité: Aucune renonciation par Weather Revolution à tout terme ou condition énoncé dans ces Conditions ne sera considérée comme une renonciation supplémentaire ou continue à ce terme ou condition ou une renonciation à tout autre terme ou condition, et tout manquement de Weather Revolution à faire valoir un droit ou une disposition en vertu de ces Conditions ne constituera pas une renonciation à ce droit ou à cette disposition. Si une disposition de ces Conditions est jugée par un tribunal ou autre tribunal de juridiction compétente comme étant invalide, illégale ou inapplicable pour quelque raison que ce soit, cette disposition sera éliminée ou limitée au minimum de sorte que les dispositions restantes des Conditions continueront à avoir plein effet.",
+      "contact": "Informations de Contact: Les questions concernant les Conditions Générales doivent nous être envoyées à info@weatherevolution.ch."
+    }
+  }
+} 

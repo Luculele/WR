@@ -1,0 +1,109 @@
+{
+  "pageTitle": "Alerts Management",
+  "pageSubtitle": "Configure and manage your weather station alerts to stay informed about important changes.",
+  "needHelp": "Need Help?",
+  "premiumFeature": "Premium Feature",
+  
+  "upgrade": {
+    "title": "Upgrade to Enable Alerts",
+    "description": "Alert management is a premium feature that allows you to receive notifications when specific weather conditions are met. Upgrade your account to set up personalized alerts for your weather stations.",
+    "button": "Upgrade Now"
+  },
+  
+  "emailRecipients": {
+    "title": "Email Recipients",
+    "placeholder": "Enter email address",
+    "emptyState": "Add email addresses to receive alerts when you upgrade to a premium plan."
+  },
+  
+  "alerts": {
+    "title": "Alerts",
+    "createTitle": "Create New Alert",
+    "showForm": "Show Form",
+    "hideForm": "Hide Form",
+    "availableWithPremium": "Available with premium",
+    "noAlertsTitle": "No Alerts Configured",
+    "noAlertsDescription": "Set up alerts to receive notifications when specific conditions are met at your weather stations. You can monitor values, ranges, or set time-based alerts.",
+    "premiumDescription": "With a premium account, you can set up alerts to receive notifications when specific conditions are met at your weather stations.",
+    "upgradeButton": "Upgrade to Access Alerts"
+  },
+  
+  "alertForm": {
+    "alertType": "Alert Type",
+    "valueType": "Value Based",
+    "rangeType": "Range Based",
+    "timeType": "Time Based",
+    "selectStation": "Select Station",
+    "selectAStation": "Select a station",
+    "selectSensor": "Select Sensor",
+    "selectASensor": "Select a sensor",
+    "recipients": "Recipients",
+    "currentValue": "Current value",
+    "value": "Value",
+    "comparison": "Comparison",
+    "greaterThan": "Greater Than",
+    "lessThan": "Less Than",
+    "minimumValue": "Minimum Value",
+    "maximumValue": "Maximum Value",
+    "targetTime": "Target Time",
+    "errorTitle": "Please fix the following errors:",
+    "cancelButton": "Cancel",
+    "addButton": "Add Alert",
+    "errors": {
+      "alertTypeRequired": "Alert type is required",
+      "stationRequired": "Station selection is required",
+      "sensorRequired": "Sensor selection is required",
+      "emailRequired": "At least one email recipient is required",
+      "valueRequired": "Value is required for value-based alerts",
+      "comparisonRequired": "Comparison operator is required for value-based alerts",
+      "minValueRequired": "Minimum value is required for range-based alerts",
+      "maxValueRequired": "Maximum value is required for range-based alerts",
+      "targetTimeRequired": "Target time is required for time-based alerts",
+      "missingRequiredInfo": "Missing required alert information",
+      "invalidSelection": "Invalid station or sensor selection"
+    }
+  },
+  
+  "alertItem": {
+    "valueAlert": "Value Alert",
+    "rangeAlert": "Range Alert",
+    "timeAlert": "Time Alert",
+    "station": "Station",
+    "sensor": "Sensor",
+    "recipients": "Recipients",
+    "triggerWhen": "Trigger when",
+    "triggerRange": "Trigger when value is outside range",
+    "triggerAt": "Trigger at",
+    "currentValue": "Current Value",
+    "monitoring": "Monitoring",
+    "alertTriggered": "Alert Triggered"
+  },
+  
+  "helpModal": {
+    "title": "Alert System Guide",
+    "backButton": "Back to Alerts",
+    "introduction": "The alert system allows you to monitor your weather stations and receive notifications when specific conditions are met.",
+    "emailRecipientsTitle": "Email Recipients",
+    "emailRecipientsDescription": "First, add the email addresses where you want to receive notifications. You can add multiple recipients, and they will be available for all your alerts.",
+    "alertTypesTitle": "Alert Types",
+    "valueBased": {
+      "title": "Value-Based Alerts",
+      "description": "Trigger when a sensor's value goes above or below a specific threshold. For example, alert when temperature exceeds 30°C."
+    },
+    "rangeBased": {
+      "title": "Range-Based Alerts",
+      "description": "Trigger when a sensor's value goes outside a defined range. For example, alert when humidity is not between 40% and 60%."
+    },
+    "timeBased": {
+      "title": "Time-Based Alerts",
+      "description": "Set alerts for specific future times. The system will use our prediction model to estimate the value at that time and notify you 24 hours before."
+    },
+    "bestPracticesTitle": "Best Practices",
+    "bestPracticesList": [
+      "Start with a few key alerts and adjust based on your needs",
+      "Use meaningful thresholds based on your local weather patterns",
+      "Consider using multiple alert types for critical measurements",
+      "Regularly review and update your alerts to ensure they remain relevant"
+    ]
+  }
+} 

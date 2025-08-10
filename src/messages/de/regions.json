@@ -1,0 +1,39 @@
+{
+  "pageTitle": "Regionen",
+  "pageSubtitle": "Gruppieren und überwachen Sie Ihre Wetterstationen nach Region",
+  "pageDescription": "Fügen Sie Ihrem Plan Regionen hinzu, um Zugriff auf mehr Wetterstationsdaten zu erhalten",
+  "loading": "Regionen werden geladen...",
+  "error": "Regionen konnten nicht geladen werden",
+  
+  "regions": {
+    "counter": {
+      "unlimited": "Unbegrenzte Regionen verfügbar",
+      "limited": "{current}/{max} Regionen hinzugefügt"
+    },
+    "upgradePrompt": "Upgrade, um Regionen hinzuzufügen",
+    "stationsLabel": "Stationen in dieser Region:",
+    "usage": "{current} von {max} Regionen verwendet",
+    "upgradeDescription": "Führen Sie ein Upgrade Ihres Plans durch, um mehr Regionen hinzuzufügen"
+  },
+  
+  "buttons": {
+    "adding": "Wird hinzugefügt...",
+    "addRegion": "Region hinzufügen",
+    "upgradePlan": "Plan upgraden",
+    "added": "Hinzugefügt"
+  },
+  
+  "confirmModal": {
+    "title": "Sind Sie absolut sicher?",
+    "warning": "Unerwartete Probleme werden auftreten, wenn Sie dies nicht lesen!",
+    "description": "Diese Aktion <b>kann nicht rückgängig gemacht werden</b>. Sobald Sie die Region <b>{regionName}</b> zu Ihrem Konto hinzufügen:",
+    "consequences": [
+      "Sie wird dauerhaft mit Ihrem Konto verknüpft",
+      "Sie können sie später nicht mehr entfernen",
+      "Wenn Sie das Regionenlimit Ihres Plans erreichen, müssen Sie ein Upgrade durchführen, um weitere Regionen hinzuzufügen"
+    ],
+    "termsAgreement": "Ich habe die Allgemeinen Geschäftsbedingungen gelesen und stimme ihnen zu",
+    "confirmButton": "Ich verstehe die Konsequenzen, diese Region hinzufügen",
+    "cancelButton": "Zurück"
+  }
+} 

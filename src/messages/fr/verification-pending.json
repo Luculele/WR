@@ -1,0 +1,32 @@
+{
+  "title": "Vérifiez Votre Email",
+  "registrationSuccess": {
+    "heading": "Inscription réussie !",
+    "message": "Avant de pouvoir vous connecter, veuillez vérifier votre adresse email."
+  },
+  "emailSent": {
+    "intro": "Nous avons envoyé un lien de vérification à :",
+    "instruction": "Veuillez vérifier votre boîte de réception et cliquer sur le lien de vérification pour activer votre compte."
+  },
+  "noEmail": {
+    "heading": "Vous n'avez pas reçu l'email ?",
+    "instructions": "Si vous ne voyez pas l'email dans votre boîte de réception :",
+    "checkSpam": "Vérifiez votre dossier spam ou courrier indésirable",
+    "checkAddress": "Assurez-vous d'avoir saisi la bonne adresse email",
+    "allowTime": "Accordez quelques minutes pour que l'email arrive"
+  },
+  "resendEmail": {
+    "button": {
+      "idle": "Renvoyer l'Email de Vérification",
+      "sending": "Envoi en cours..."
+    },
+    "success": "L'email de vérification a été renvoyé à votre boîte de réception. Veuillez vérifier votre email et suivre les instructions.",
+    "error": {
+      "missing": "L'adresse email est manquante",
+      "failed": "Échec de l'envoi de l'email de vérification",
+      "generic": "Une erreur s'est produite lors du renvoi de l'email de vérification"
+    }
+  },
+  "return": "Retourner à la page d'accueil",
+  "loading": "Chargement..."
+} 

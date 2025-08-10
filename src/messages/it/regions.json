@@ -1,0 +1,39 @@
+{
+  "pageTitle": "Regioni",
+  "pageSubtitle": "Raggruppa e monitora le tue stazioni meteo per regione",
+  "pageDescription": "Aggiungi regioni al tuo piano per accedere a più dati delle stazioni meteo",
+  "loading": "Caricamento regioni...",
+  "error": "Impossibile caricare le regioni",
+  
+  "regions": {
+    "counter": {
+      "unlimited": "Regioni illimitate disponibili",
+      "limited": "{current}/{max} regioni aggiunte"
+    },
+    "upgradePrompt": "Aggiorna per aggiungere regioni",
+    "stationsLabel": "Stazioni in questa regione:",
+    "usage": "{current} di {max} regioni utilizzate",
+    "upgradeDescription": "Aggiorna il tuo piano per aggiungere più regioni"
+  },
+  
+  "buttons": {
+    "adding": "Aggiunta in corso...",
+    "addRegion": "Aggiungi Regione",
+    "upgradePlan": "Aggiorna Piano",
+    "added": "Aggiunta"
+  },
+  
+  "confirmModal": {
+    "title": "Sei assolutamente sicuro?",
+    "warning": "Cose inaspettate accadranno se non leggi questo!",
+    "description": "Questa azione <b>non può essere annullata</b>. Una volta aggiunta la Regione <b>{regionName}</b> al tuo account:",
+    "consequences": [
+      "Sarà permanentemente collegata al tuo account",
+      "Non potrai rimuoverla in seguito",
+      "Se raggiungi il limite di regioni del tuo piano, dovrai fare un upgrade per aggiungerne altre"
+    ],
+    "termsAgreement": "Ho letto e accetto i Termini e Condizioni",
+    "confirmButton": "Comprendo le conseguenze, aggiungi questa regione",
+    "cancelButton": "Torna indietro"
+  }
+} 

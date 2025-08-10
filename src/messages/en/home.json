@@ -1,0 +1,96 @@
+{
+  "hero": {
+    "title": "Hyper-Local Weather for Everyone",
+    "subtitle": "Real-time weather data and forecasts from smart stations at your favorite sport locations.",
+    "buttons": {
+      "login": "Login",
+      "dashboard": "Dashboard",
+      "register": "Register"
+    }
+  },
+  "forAthletes": {
+    "title": "For Outdoor Sports Enthusiasts",
+    "subtitle": "Access hyper-local weather data that makes a real difference for your sport activities",
+    "features": {
+      "realtime": {
+        "title": "Real-time Conditions",
+        "description": "Get live wind speed, gusts, direction, temperature, and more from stations at your favorite spots."
+      },
+      "stationMap": {
+        "title": "Station Map",
+        "description": "Find weather stations near your activities with our interactive map showing real-time data."
+      },
+      "alerts": {
+        "title": "Sport Alerts",
+        "description": "Receive notifications when conditions are perfect for your sport at your chosen locations."
+      }
+    }
+  },
+  "forClubs": {
+    "title": "For Sports Clubs & Facilities",
+    "subtitle": "Provide valuable weather data to your members and community",
+    "features": {
+      "installation": {
+        "title": "Easy Installation",
+        "description": "We handle everything from permits to setup and maintenance."
+      },
+      "benefits": {
+        "title": "Member Benefits",
+        "description": "Give your community access to premium weather data for their activities."
+      },
+      "safety": {
+        "title": "Enhanced Safety",
+        "description": "Make informed decisions about operations and events with real-time data."
+      }
+    },
+    "buttons": {
+      "register": "Register Today",
+      "contact": "Contact Us"
+    }
+  },
+  "testimonials": {
+    "title": "Trusted by Athletes & Clubs",
+    "items": [
+      {
+        "name": "Local Sailing Club",
+        "location": "Lugano, Switzerland",
+        "text": "Our members rely on the station data for safe sailing decisions. Installation was seamless and the data has been invaluable."
+      },
+      {
+        "name": "Alex Henderson",
+        "role": "Mountain Biker",
+        "text": "I check the trail conditions from the mountain base station before every ride. It's so much more accurate than generic forecasts."
+      },
+      {
+        "name": "Matteo Butti",
+        "role": "Kitesurfing School",
+        "text": "Having our own weather station has transformed our ability to schedule lessons and ensure perfect conditions for our students."
+      }
+    ]
+  },
+  "sponsors": {
+    "title": "Our Sponsors and Partners"
+  },
+  "cta": {
+    "title": "Join the Weather Revolution",
+    "subtitle": "Get access to hyper-local weather data from stations at your favorite sport locations, or become a station host."
+  },
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "items": [
+      {
+        "question": "How accurate is the weather data?",
+        "answer": "Our stations use professional-grade sensors to provide highly accurate real-time data, updated every minute with precision far beyond standard weather services."
+      },
+      {
+        "question": "How much does a station installation cost?",
+        "answer": "Installation costs vary based on location and requirements. We offer flexible plans for clubs and facilities. Contact us for a custom quote."
+      },
+      {
+        "question": "Can I access data without a subscription?",
+        "answer": "Basic weather data from public stations is available for free. Premium features and detailed analytics require a subscription."
+      }
+    ],
+    "viewAll": "View All FAQs"
+  }
+} 

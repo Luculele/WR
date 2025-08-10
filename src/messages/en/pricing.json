@@ -1,0 +1,68 @@
+{
+  "hero": {
+    "title": "Choose Your Plan",
+    "subtitle": "Select the perfect plan for your weather monitoring needs"
+  },
+  "plans": [
+    {
+      "id": "free",
+      "name": "Free",
+      "price": "0",
+      "description": "Basic access with limited features",
+      "features": [
+        "Demo weather station",
+        "Basic dashboard"
+      ],
+      "callToAction": "Get Started"
+    },
+    {
+      "id": "pro",
+      "name": "Pro",
+      "price": "9.99",
+      "description": "Professional weather monitoring",
+      "features": [
+        "Multiple stations",
+        "Alerts",
+        "Historical data",
+        "Water quality"
+      ],
+      "callToAction": "Upgrade to Pro"
+    },
+    {
+      "id": "business",
+      "name": "Business",
+      "price": "19.99",
+      "description": "Advanced analytics for businesses",
+      "features": [
+        "All Pro features",
+        "API access",
+        "Advanced analytics",
+        "Priority support"
+      ],
+      "callToAction": "Get Business"
+    },
+    {
+      "id": "enterprise",
+      "name": "Enterprise",
+      "price": "49.99",
+      "description": "Complete solution for organizations",
+      "features": [
+        "All Business features",
+        "Custom integrations",
+        "Dedicated support",
+        "White labeling"
+      ],
+      "callToAction": "Contact Sales"
+    }
+  ],
+  "faqTeaser": {
+    "title": "Have Questions?",
+    "subtitle": "Visit our FAQ page to find answers to the most commonly asked questions.",
+    "button": "View FAQ"
+  },
+  "contact": {
+    "title": "Need a Custom Solution?",
+    "subtitle": "Our team is ready to help you find the perfect solution for your specific requirements.",
+    "button": "Contact Us"
+  }
+} 

@@ -1,0 +1,178 @@
+{
+  "header": {
+    "title": "Informativa sulla Privacy",
+    "lastUpdated": "Ultimo Aggiornamento"
+  },
+  "intro": {
+    "paragraph1": "Weather Revolution (gestito da Weather Revolution, \"noi\", \"ci\", o \"nostro\") si impegna a proteggere la tua privacy. Questa Informativa sulla Privacy spiega come raccogliamo, utilizziamo, divulghiamo e salvaguardiamo le tue informazioni quando utilizzi il nostro sito web (www.weatherevolution.ch), le applicazioni mobili e i servizi correlati (collettivamente, il \"Servizio\"). Ti preghiamo di leggere attentamente questa informativa sulla privacy. Se non sei d'accordo con i termini di questa informativa sulla privacy, ti preghiamo di non accedere al sito.",
+    "paragraph2": "Rispettiamo la Legge Federale Svizzera sulla Protezione dei Dati (FADP) e, ove applicabile, il Regolamento Generale sulla Protezione dei Dati dell'UE (GDPR)."
+  },
+  "sections": {
+    "collection": {
+      "title": "1. Informazioni che Raccogliamo",
+      "intro": "Possiamo raccogliere informazioni personali in vari modi, tra cui:",
+      "items": [
+        {
+          "title": "Dati Personali",
+          "content": "Informazioni personalmente identificabili, come nome, indirizzo email, numero di telefono, indirizzo e informazioni demografiche (come età, genere, città natale e interessi), che ci fornisci volontariamente quando ti registri al Servizio o quando scegli di partecipare a varie attività relative al Servizio."
+        },
+        {
+          "title": "Dati Derivati",
+          "content": "Informazioni che i nostri server raccolgono automaticamente quando accedi al Servizio, come il tipo di browser, il sistema operativo, gli orari di accesso. Se stai utilizzando la nostra applicazione mobile, queste informazioni possono includere anche il nome e il tipo del tuo dispositivo, il tuo sistema operativo e altre interazioni con l'applicazione e altri utenti tramite i file di registro del server, nonché qualsiasi altra informazione che scegli di fornire."
+        },
+        {
+          "title": "Dati Finanziari",
+          "content": "Informazioni finanziarie, come i dati relativi al tuo metodo di pagamento (ad es. numero di carta di credito valido, marca della carta, data di scadenza) che possiamo raccogliere quando acquisti, ordini, restituisci, scambi o richiedi informazioni sui nostri servizi dal Servizio. Conserviamo solo informazioni finanziarie molto limitate, se presenti. Altrimenti, tutte le informazioni finanziarie sono archiviate dal nostro processore di pagamento (Stripe), e ti incoraggiamo a rivedere la loro informativa sulla privacy e contattarli direttamente per risposte alle tue domande."
+        },
+        {
+          "title": "Dati di Localizzazione",
+          "content": "Potremmo richiedere l'accesso o il permesso e tracciare informazioni basate sulla posizione dal tuo dispositivo mobile, sia continuamente che mentre stai utilizzando la nostra applicazione mobile, per fornire servizi basati sulla posizione (ad esempio, meteo per la tua posizione attuale). Se desideri modificare il nostro accesso o le autorizzazioni, puoi farlo nelle impostazioni del tuo dispositivo."
+        },
+        {
+          "title": "Dati dalle Stazioni Meteorologiche Ospitate",
+          "content": "Dati generati dalle stazioni meteorologiche che installiamo e gestiamo, incluse misurazioni meteorologiche (temperatura, vento, umidità, pressione, ecc.). Questi dati sono generalmente anonimizzati o aggregati per il Servizio pubblico ma possono essere collegati all'account dell'host della stazione."
+        }
+      ]
+    },
+    "usage": {
+      "title": "2. Come Utilizziamo le Tue Informazioni",
+      "intro": "Disporre di informazioni accurate ci permette di fornirti un'esperienza fluida, efficiente e personalizzata. Nello specifico, possiamo utilizzare le informazioni raccolte su di te tramite il Servizio per:",
+      "items": [
+        "Creare e gestire il tuo account.",
+        "Fornire, gestire e mantenere il Servizio, inclusa la visualizzazione di dati meteorologici e previsioni.",
+        "Elaborare le tue transazioni e abbonamenti.",
+        "Inviarti email riguardanti il tuo account o ordine.",
+        "Inviarti newsletter, avvisi e informazioni promozionali, soggetti ai tuoi diritti di opt-out.",
+        "Migliorare, personalizzare ed espandere il nostro Servizio.",
+        "Comprendere e analizzare come utilizzi il nostro Servizio.",
+        "Sviluppare nuovi prodotti, servizi, funzionalità e funzionalità.",
+        "Comunicare con te, direttamente o tramite uno dei nostri partner, anche per il servizio clienti, per fornirti aggiornamenti e altre informazioni relative al Servizio.",
+        "Monitorare e analizzare l'utilizzo e le tendenze per migliorare la tua esperienza con il Servizio.",
+        "Rilevare, prevenire e affrontare problemi tecnici e attività fraudolente.",
+        "Rispettare gli obblighi legali."
+      ]
+    },
+    "legalBasis": {
+      "title": "3. Base Giuridica per il Trattamento (GDPR)",
+      "intro": "Se provieni dallo Spazio Economico Europeo (SEE), la nostra base giuridica per la raccolta e l'utilizzo delle informazioni personali descritte sopra dipende dai Dati Personali che raccogliamo e dal contesto specifico in cui li raccogliamo:",
+      "items": [
+        {
+          "title": "Consenso",
+          "content": "Possiamo trattare i tuoi dati se ci hai dato un consenso specifico per utilizzare le tue informazioni personali per uno scopo specifico."
+        },
+        {
+          "title": "Contratto",
+          "content": "Il trattamento dei tuoi dati è necessario per l'esecuzione di un contratto con te o per intraprendere azioni su tua richiesta prima di stipulare tale contratto."
+        },
+        {
+          "title": "Interessi Legittimi",
+          "content": "Il trattamento è necessario per gli scopi degli interessi legittimi perseguiti da noi o da terzi, tranne quando tali interessi sono sopraffatti dai tuoi interessi o diritti e libertà fondamentali."
+        },
+        {
+          "title": "Obbligo Legale",
+          "content": "Il trattamento è necessario per l'adempimento di un obbligo legale a cui siamo soggetti."
+        }
+      ]
+    },
+    "disclosure": {
+      "title": "4. Divulgazione delle Tue Informazioni",
+      "intro": "Possiamo condividere le informazioni che abbiamo raccolto su di te in determinate situazioni. Le tue informazioni possono essere divulgate come segue:",
+      "items": [
+        {
+          "title": "Per Legge o per Proteggere i Diritti",
+          "content": "Se riteniamo che il rilascio di informazioni su di te sia necessario per rispondere a un processo legale, per indagare o porre rimedio a potenziali violazioni delle nostre politiche, o per proteggere i diritti, la proprietà e la sicurezza di altri, possiamo condividere le tue informazioni come consentito o richiesto da qualsiasi legge, regola o regolamento applicabile."
+        },
+        {
+          "title": "Fornitori di Servizi Terzi",
+          "content": "Possiamo condividere le tue informazioni con terze parti che eseguono servizi per noi o per nostro conto, inclusi elaborazione dei pagamenti, analisi dei dati, consegna di email, servizi di hosting, servizio clienti e assistenza marketing."
+        },
+        {
+          "title": "Trasferimenti Aziendali",
+          "content": "Possiamo condividere o trasferire le tue informazioni in relazione a, o durante le negoziazioni di, qualsiasi fusione, vendita di beni aziendali, finanziamento o acquisizione di tutta o parte della nostra attività a un'altra società."
+        },
+        {
+          "title": "Affiliati",
+          "content": "Possiamo condividere le tue informazioni con i nostri affiliati, nel qual caso richiederemo a tali affiliati di onorare questa Informativa sulla Privacy."
+        },
+        {
+          "title": "Dati Aggregati o Anonimizzati",
+          "content": "Possiamo condividere informazioni aggregate o anonimizzate che non ti identificano direttamente con terze parti per scopi di ricerca, analisi o altri."
+        },
+        {
+          "title": "Con il Tuo Consenso",
+          "content": "Possiamo divulgare le tue informazioni personali per qualsiasi altro scopo con il tuo consenso."
+        }
+      ],
+      "noSale": "Non vendiamo le tue informazioni personali a terze parti."
+    },
+    "transfers": {
+      "title": "5. Trasferimenti Internazionali di Dati",
+      "content": "Le tue informazioni, inclusi i Dati Personali, possono essere trasferite a — e mantenute su — computer situati al di fuori del tuo stato, provincia, paese o altra giurisdizione governativa dove le leggi sulla protezione dei dati possono differire da quelle della tua giurisdizione. Se ti trovi al di fuori della Svizzera e scegli di fornirci informazioni, tieni presente che trasferiamo i dati, inclusi i Dati Personali, in Svizzera e li elaboriamo lì. Adotteremo tutte le misure ragionevolmente necessarie per garantire che i tuoi dati siano trattati in modo sicuro e in conformità con la presente Informativa sulla Privacy e nessun trasferimento dei tuoi Dati Personali avverrà a un'organizzazione o un paese a meno che non vi siano controlli adeguati in atto, compresa la sicurezza dei tuoi dati e altre informazioni personali (ad es. utilizzando Clausole Contrattuali Standard approvate dalla Commissione Europea o dalle autorità svizzere, ove applicabile)."
+    },
+    "rights": {
+      "title": "6. I Tuoi Diritti sulla Protezione dei Dati (FADP & GDPR)",
+      "intro": "A seconda della tua posizione, potresti avere i seguenti diritti riguardo ai tuoi dati personali:",
+      "items": [
+        {
+          "title": "Diritto di Accesso",
+          "content": "Hai il diritto di richiedere copie dei tuoi dati personali."
+        },
+        {
+          "title": "Diritto di Rettifica",
+          "content": "Hai il diritto di richiedere che correggiamo qualsiasi informazione che ritieni inesatta o completiamo informazioni che ritieni incomplete."
+        },
+        {
+          "title": "Diritto alla Cancellazione (Diritto all'Oblio)",
+          "content": "Hai il diritto di richiedere che cancelliamo i tuoi dati personali, a determinate condizioni."
+        },
+        {
+          "title": "Diritto alla Limitazione del Trattamento",
+          "content": "Hai il diritto di richiedere che limitiamo il trattamento dei tuoi dati personali, a determinate condizioni."
+        },
+        {
+          "title": "Diritto di Opposizione al Trattamento",
+          "content": "Hai il diritto di opporti al nostro trattamento dei tuoi dati personali, a determinate condizioni."
+        },
+        {
+          "title": "Diritto alla Portabilità dei Dati",
+          "content": "Hai il diritto di richiedere che trasferiamo i dati che abbiamo raccolto a un'altra organizzazione, o direttamente a te, a determinate condizioni."
+        },
+        {
+          "title": "Diritto di Revocare il Consenso",
+          "content": "Se stiamo trattando i tuoi dati personali sulla base del tuo consenso, hai il diritto di revocare tale consenso in qualsiasi momento."
+        }
+      ],
+      "exercise": "Per esercitare uno qualsiasi di questi diritti, ti preghiamo di contattarci utilizzando i dettagli di contatto forniti di seguito. Risponderemo alla tua richiesta entro un tempo ragionevole, di solito entro un mese.",
+      "complaint": "Hai anche il diritto di presentare un reclamo a un'autorità di controllo. In Svizzera, l'autorità competente è l'Incaricato Federale della Protezione dei Dati e della Trasparenza (IFPDT). Per i residenti del SEE, puoi presentare un reclamo all'autorità di controllo nel tuo stato membro."
+    },
+    "retention": {
+      "title": "7. Conservazione dei Dati",
+      "content": "Conserveremo le tue informazioni personali solo per il tempo necessario agli scopi indicati nella presente Informativa sulla Privacy. Conserveremo e utilizzeremo le tue informazioni nella misura necessaria per rispettare i nostri obblighi legali (ad esempio, se siamo tenuti a conservare i tuoi dati per rispettare le leggi applicabili), risolvere controversie e far rispettare i nostri accordi e politiche legali."
+    },
+    "security": {
+      "title": "8. Sicurezza delle Tue Informazioni",
+      "content": "Utilizziamo misure di sicurezza amministrative, tecniche e fisiche per aiutare a proteggere le tue informazioni personali. Sebbene abbiamo adottato misure ragionevoli per proteggere le informazioni personali che ci fornisci, tieni presente che, nonostante i nostri sforzi, nessuna misura di sicurezza è perfetta o impenetrabile, e nessun metodo di trasmissione dei dati può essere garantito contro qualsiasi intercettazione o altro tipo di uso improprio. Qualsiasi informazione divulgata online è vulnerabile all'intercettazione e all'uso improprio da parte di parti non autorizzate."
+    },
+    "cookies": {
+      "title": "9. Cookie e Tecnologie di Tracciamento",
+      "content": "Possiamo utilizzare cookie, web beacon, pixel di tracciamento e altre tecnologie di tracciamento sul Servizio per aiutare a personalizzare il Servizio e migliorare la tua esperienza. Quando accedi al Servizio, le tue informazioni personali non vengono raccolte attraverso l'uso della tecnologia di tracciamento. La maggior parte dei browser è impostata per accettare i cookie per impostazione predefinita. Puoi rimuovere o rifiutare i cookie, ma tieni presente che tale azione potrebbe influenzare la disponibilità e la funzionalità del Servizio. Per ulteriori informazioni su come utilizziamo i cookie, consulta la nostra Politica sui Cookie."
+    },
+    "children": {
+      "title": "10. Politica per i Bambini",
+      "content": "Non raccogliamo consapevolmente informazioni o facciamo marketing a bambini di età inferiore ai 16 anni. Se vieni a conoscenza di dati che abbiamo raccolto da bambini di età inferiore ai 16 anni, ti preghiamo di contattarci utilizzando le informazioni di contatto fornite di seguito."
+    },
+    "changes": {
+      "title": "11. Modifiche a questa Informativa sulla Privacy",
+      "content": "Possiamo aggiornare questa Informativa sulla Privacy di tanto in tanto. Ti informeremo di eventuali modifiche pubblicando la nuova Informativa sulla Privacy su questa pagina e aggiornando la data \"Ultimo Aggiornamento\". Ti consigliamo di rivedere periodicamente questa Informativa sulla Privacy per eventuali modifiche. Le modifiche a questa Informativa sulla Privacy sono efficaci quando vengono pubblicate su questa pagina."
+    },
+    "contact": {
+      "title": "12. Contattaci",
+      "content": "Se hai domande o commenti su questa Informativa sulla Privacy, o se desideri esercitare i tuoi diritti sulla protezione dei dati, ti preghiamo di contattarci a:",
+      "address": {
+        "company": "Weather Revolution",
+        "location": "Lugano, Svizzera",
+        "email": "info@weatherevolution.ch"
+      }
+    }
+  }
+} 

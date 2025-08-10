@@ -1,0 +1,251 @@
+import { executeQuery, DBWeatherStation, DBStationData } from '../utils/db';
+
+export interface WeatherStation {
+  id: string;
+  name: string;
+  location: string;
+  coordinates: [number, number];
+  status: 'online' | 'offline' | 'maintenance';
+  lastUpdated: string | null; // Timestamp of the last data update
+  currentData: {
+    atmosphericPressure: number;
+    airTemperature: number;
+    altitude: number;
+    ambientTemperature: number;
+    humidity: number;
+    maxWindSpeed: number;
+    avgWindSpeed: number;
+    windDirection: number;
+    rainfall: number;
+    waterTemperature: number;
+    batteryVoltage: number;
+    cameraActive: boolean;
+  };
+}
+
+// Helper function to extract coordinates from POINT format
+function extractCoordinatesFromPoint(pointString: string | null | undefined): [number, number] {
+  // Check if pointString is a valid string
+  if (!pointString || typeof pointString !== 'string') {
+    return [0, 0]; // Default coordinates if no valid string provided
+  }
+
+  // POINT format is typically stored as "POINT(longitude latitude)"
+  const match = pointString.match(/POINT\(([^ ]*) ([^)]*)\)/);
+  if (match && match.length === 3) {
+    return [parseFloat(match[1]), parseFloat(match[2])];
+  }
+  
+  // For other string formats, try to extract numbers
+  const numbers = pointString.match(/-?\d+\.?\d*/g);
+  if (numbers && numbers.length >= 2) {
+    return [parseFloat(numbers[0]), parseFloat(numbers[1])];
+  }
+  
+  return [0, 0]; // Default fallback
+}
+
+// Get all available weather stations
+export async function getAllWeatherStations(): Promise<WeatherStation[]> {
+  try {
+    const stations = await executeQuery<DBWeatherStation[]>('SELECT * FROM weather_stations');
+    
+    // For each station, get the latest data
+    const stationsWithData = await Promise.all(stations.map(async (station) => {
+      const latestData = await executeQuery<DBStationData[]>(
+        `SELECT * FROM station_data 
+        WHERE station_id = ? 
+        ORDER BY timestamp DESC 
+        LIMIT 1`,
+        [station.id]
+      );
+      
+      const currentData = latestData.length > 0 ? latestData[0] : null;
+      const coordinates = extractCoordinatesFromPoint(station.coordinates);
+      
+      return {
+        id: station.id,
+        name: station.name,
+        location: station.location,
+        coordinates: coordinates,
+        status: station.status,
+        lastUpdated: currentData?.timestamp ? currentData.timestamp.toString() : null,
+        currentData: {
+          atmosphericPressure: currentData?.atmospheric_pressure || 0,
+          airTemperature: currentData?.air_temperature || 0,
+          altitude: currentData?.altitude || 0,
+          ambientTemperature: currentData?.ambient_temperature || 0,
+          humidity: currentData?.humidity || 0,
+          maxWindSpeed: currentData?.max_wind_speed || 0,
+          avgWindSpeed: currentData?.avg_wind_speed || 0,
+          windDirection: currentData?.wind_direction || 0,
+          rainfall: currentData?.rainfall || 0,
+          waterTemperature: currentData?.water_temperature || 0,
+          batteryVoltage: currentData?.battery_voltage || 0,
+          cameraActive: currentData?.camera_active || false,
+        }
+      };
+    }));
+    
+    return stationsWithData;
+  } catch (error) {
+    console.error('Error fetching weather stations:', error);
+    return [];
+  }
+}
+
+// Get a specific number of limited stations (for free users)
+export async function getLimitedWeatherStations(limit: number = 1): Promise<WeatherStation[]> {
+  try {
+    const stations = await executeQuery<DBWeatherStation[]>(
+      'SELECT * FROM weather_stations LIMIT ?', 
+      [limit]
+    );
+    
+    // For each station, get the latest data
+    const stationsWithData = await Promise.all(stations.map(async (station) => {
+      const latestData = await executeQuery<DBStationData[]>(
+        `SELECT * FROM station_data 
+        WHERE station_id = ? 
+        ORDER BY timestamp DESC 
+        LIMIT 1`,
+        [station.id]
+      );
+      
+      const currentData = latestData.length > 0 ? latestData[0] : null;
+      const coordinates = extractCoordinatesFromPoint(station.coordinates);
+      
+      return {
+        id: station.id,
+        name: station.name,
+        location: station.location,
+        coordinates: coordinates,
+        status: station.status,
+        lastUpdated: currentData?.timestamp ? currentData.timestamp.toString() : null,
+        currentData: {
+          atmosphericPressure: currentData?.atmospheric_pressure || 0,
+          airTemperature: currentData?.air_temperature || 0,
+          altitude: currentData?.altitude || 0,
+          ambientTemperature: currentData?.ambient_temperature || 0,
+          humidity: currentData?.humidity || 0,
+          maxWindSpeed: currentData?.max_wind_speed || 0,
+          avgWindSpeed: currentData?.avg_wind_speed || 0,
+          windDirection: currentData?.wind_direction || 0,
+          rainfall: currentData?.rainfall || 0,
+          waterTemperature: currentData?.water_temperature || 0,
+          batteryVoltage: currentData?.battery_voltage || 0,
+          cameraActive: currentData?.camera_active || false,
+        }
+      };
+    }));
+    
+    return stationsWithData;
+  } catch (error) {
+    console.error('Error fetching limited weather stations:', error);
+    return [];
+  }
+}
+
+// Get historical data for a specific station
+export async function getHistoricalData(
+  stationId: string, 
+  startDate: string, 
+  endDate: string
+): Promise<DBStationData[]> {
+  try {
+    return await executeQuery<DBStationData[]>(
+      `SELECT * FROM station_data
+      WHERE station_id = ? 
+      AND timestamp BETWEEN ? AND ?
+      ORDER BY timestamp`,
+      [stationId, startDate, endDate]
+    );
+  } catch (error) {
+    console.error('Error fetching historical data:', error);
+    return [];
+  }
+}
+
+// Get data for charts (24h intervals) for a specific station
+export async function getChartData(stationId: string): Promise<{
+  labels: string[];
+  temperatureData: number[];
+  humidityData: number[];
+  waterTemperatureData: number[];
+  ambientTemperatureData: number[];
+  windSpeedData: number[];
+  batteryVoltageData: number[];
+}> {
+  try {
+    // Get data for the last 24 hours (use last 24 datapoints)
+    const result = await executeQuery<DBStationData[]>(
+      `SELECT * FROM station_data
+       WHERE station_id = ? 
+       ORDER BY timestamp DESC
+       LIMIT 24`,
+      [stationId]
+    );
+    
+    // If no data found, return empty arrays
+    if (result.length === 0) {
+      return {
+        labels: [],
+        temperatureData: [],
+        humidityData: [],
+        waterTemperatureData: [],
+        ambientTemperatureData: [],
+        windSpeedData: [],
+        batteryVoltageData: []
+      };
+    }
+    
+    // Sort by timestamp (oldest first)
+    const sortedData = result.sort((a, b) => 
+      new Date(a.timestamp).getTime() - new Date(b.timestamp).getTime()
+    );
+    
+    // Generate labels and data
+    const labels: string[] = [];
+    const temperatureData: number[] = [];
+    const humidityData: number[] = [];
+    const waterTemperatureData: number[] = [];
+    const ambientTemperatureData: number[] = [];
+    const windSpeedData: number[] = [];
+    const batteryVoltageData: number[] = [];
+    
+    for (const entry of sortedData) {
+      // Format timestamp for label (HH:MM)
+      const date = new Date(entry.timestamp);
+      const timeLabel = date.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+      
+      labels.push(timeLabel);
+      temperatureData.push(entry.air_temperature || 0);
+      humidityData.push(entry.humidity || 0);
+      waterTemperatureData.push(entry.water_temperature || 0);
+      ambientTemperatureData.push(entry.ambient_temperature || 0);
+      windSpeedData.push(entry.avg_wind_speed || 0);
+      batteryVoltageData.push(entry.battery_voltage || 0);
+    }
+    
+    return {
+      labels,
+      temperatureData,
+      humidityData,
+      waterTemperatureData,
+      ambientTemperatureData,
+      windSpeedData,
+      batteryVoltageData
+    };
+  } catch (error) {
+    console.error('Error fetching chart data:', error);
+    return {
+      labels: [],
+      temperatureData: [],
+      humidityData: [],
+      waterTemperatureData: [],
+      ambientTemperatureData: [],
+      windSpeedData: [],
+      batteryVoltageData: []
+    };
+  }
+} 

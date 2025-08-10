@@ -1,0 +1,74 @@
+{
+  "hero": {
+    "title": "À Propos de Weather Revolution",
+    "subtitle": "Transformer la façon dont les amateurs de sports de plein air accèdent et utilisent les données météorologiques"
+  },
+  "story": {
+    "title": "Notre Histoire",
+    "paragraph1": "Weather Revolution a commencé en 2023 lorsque nous avons décidé de créer un réseau de stations météorologiques sur les sites de sports. Les prévisions météorologiques génériques ne capturent pas les conditions microclimatiques qui font toute la différence pour les sports nautiques.",
+    "paragraph2": "Nous avons installé la première station Weather Revolution au lac de Lugano et partagé les données avec des amis. La nouvelle s'est rapidement répandue dans la communauté sportive, et la demande a augmenté pour plus de stations à d'autres endroits.",
+    "paragraph3": "Aujourd'hui, nous nous efforçons d'étendre notre réseau à travers la Suisse et les pays voisins, fournissant des données météorologiques hyper-locales en temps réel qui aident les athlètes à prendre de meilleures décisions sur quand et où profiter de leurs sports."
+  },
+  "mission": {
+    "title": "Notre Mission",
+    "paragraph1": "Nous croyons que l'accès à des données météorologiques précises et hyper-locales devrait être disponible pour tous ceux qui en ont besoin - pas seulement pour les grandes organisations avec de gros budgets.",
+    "paragraph2": "Notre mission est de construire le plus grand réseau de stations météorologiques alimentées par la communauté sur les sites sportifs, fournissant des données en temps réel qui améliorent la sécurité, la performance et le plaisir des athlètes partout.",
+    "paragraph3": "Nous nous engageons à créer une technologie à la fois sophistiquée dans ses capacités et simple dans son utilisation, rendant les informations météorologiques de niveau professionnel accessibles à tous."
+  },
+  "team": {
+    "title": "Notre Équipe",
+    "subtitle": "Rencontrez les personnes passionnées derrière Weather Revolution",
+    "members": [
+      {
+        "name": "Matteo Del Grande",
+        "role": "Fondateur et PDG",
+        "bio": "Matteo est le fondateur de Weather Revolution et possède une large expérience dans le domaine de l'automatisation et de l'électronique. Sa passion pour les sports de plein air l'a conduit à créer Weather Revolution."
+      },
+      {
+        "name": "Federico Alejandro Gritti",
+        "role": "Co-fondateur et Ingénieur en Chef",
+        "bio": "Federico est le co-fondateur de Weather Revolution et dirige l'équipe d'ingénierie. Il possède une large expérience dans le domaine de l'électronique et de l'IoT."
+      },
+      {
+        "name": "Miro Rava",
+        "role": "Ingénieur Logiciel et Expert en IA",
+        "bio": "Miro est l'ingénieur logiciel et expert en IA de Weather Revolution. Il a une passion pour la technologie et les sports de plein air."
+      },
+      {
+        "name": "Cristian Brugnara",
+        "role": "Ingénieur en Chef IA",
+        "bio": "Cristian est l'ingénieur en chef IA de Weather Revolution. Il se concentre sur la création de solutions innovantes qui aident les athlètes à prendre de meilleures décisions sur quand et où profiter de leurs sports."
+      }
+    ],
+    "joinUs": {
+      "title": "Rejoignez Notre Équipe",
+      "description": "Nous recherchons toujours des personnes talentueuses passionnées par la météo, la technologie et les sports de plein air.",
+      "button": "Voir les Postes Ouverts"
+    }
+  },
+  "values": {
+    "title": "Nos Valeurs",
+    "items": [
+      {
+        "title": "Innovation",
+        "description": "Nous repoussons continuellement les limites de ce qui est possible avec la technologie de surveillance météorologique."
+      },
+      {
+        "title": "Communauté",
+        "description": "Nous croyons au pouvoir de la communauté pour créer des réseaux précieux qui profitent à tous."
+      },
+      {
+        "title": "Durabilité",
+        "description": "Nos stations sont conçues pour être économes en énergie et respectueuses de l'environnement."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Prêt à Expérimenter Weather Revolution?",
+    "description": "Rejoignez des milliers d'athlètes qui comptent chaque jour sur nos données météorologiques hyper-locales.",
+    "buttons": {
+      "register": "S'inscrire Maintenant",
+      "contact": "Nous Contacter"
+    }
+  }
+} 

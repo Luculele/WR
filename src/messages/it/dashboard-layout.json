@@ -1,0 +1,18 @@
+{
+  "navigation": {
+    "dashboard": "Dashboard",
+    "analytics": "Analisi",
+    "map": "Mappa",
+    "alerts": "Avvisi",
+    "regions": "Regioni",
+    "settings": "Impostazioni",
+    "administration": "Amministrazione"
+  },
+  "logout": "Esci",
+  "subscription": {
+    "pro": "Piano Pro",
+    "business": "Piano Business",
+    "enterprise": "Piano Enterprise",
+    "free": "Piano Gratuito"
+  }
+} 

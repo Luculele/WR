@@ -1,0 +1,31 @@
+{
+  "pageTitle": "Carte des Stations Météo",
+  "pageSubtitle": "Visualisez toutes vos stations météo sur la carte",
+  "premiumFeature": "Fonctionnalité Premium",
+  "loading": "Chargement de la carte...",
+  
+  "stationDetails": {
+    "location": "Emplacement",
+    "status": "Statut",
+    "temperature": "Température",
+    "humidity": "Humidité",
+    "windSpeed": "Vitesse du Vent"
+  },
+  
+  "mapbox": {
+    "loadingError": {
+      "title": "Erreur de Chargement de la Carte",
+      "reloadButton": "Recharger la Page"
+    },
+    "popup": {
+      "temp": "Temp",
+      "humidity": "Humidité",
+      "wind": "Vent"
+    }
+  },
+  
+  "premiumNotice": {
+    "title": "Fonctionnalité Premium",
+    "description": "Abonnez-vous pour accéder à la carte complète avec toutes les stations météo"
+  }
+} 

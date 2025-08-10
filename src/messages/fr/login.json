@@ -1,0 +1,27 @@
+{
+  "title": "Weather Revolution",
+  "email": "Email",
+  "emailPlaceholder": "votre@email.com",
+  "password": "Mot de passe",
+  "passwordPlaceholder": "••••••••",
+  "forgotPassword": "Mot de passe oublié ?",
+  "signIn": "Se connecter",
+  "signingIn": "Connexion en cours...",
+  "forceLogout": "Forcer la déconnexion et se connecter ici",
+  "processing": "Traitement en cours...",
+  "noAccount": "Vous n'avez pas de compte ?",
+  "signUp": "S'inscrire",
+  "loading": "Chargement...",
+  "registrationSuccess": "Inscription réussie ! Vous pouvez maintenant vous connecter.",
+  "deviceError": "Impossible d'identifier l'appareil. Veuillez réessayer.",
+  "loginError": "Une erreur s'est produite lors de la connexion",
+  "forceLogoutError": "Une erreur s'est produite lors de la déconnexion forcée",
+  "alreadyLoggedIn": "Ce compte est déjà connecté sur un autre appareil.",
+  "sessionTerminated": "Session précédente terminée. Connexion en cours...",
+  "errorMessages": {
+    "session_expired": "Votre session a expiré ou vous vous êtes connecté depuis un autre appareil, vous devez vous authentifier à nouveau",
+    "invalid_credentials": "Email ou mot de passe invalide",
+    "account_locked": "Votre compte a été verrouillé en raison de trop nombreuses tentatives de connexion échouées",
+    "maintenance": "Le système est actuellement en maintenance, veuillez réessayer plus tard"
+  }
+} 

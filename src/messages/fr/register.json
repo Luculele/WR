@@ -1,0 +1,21 @@
+{
+  "title": "Créer un Compte",
+  "fullName": "Nom Complet",
+  "fullNamePlaceholder": "Jean Dupont",
+  "email": "Email",
+  "emailPlaceholder": "votre@email.com",
+  "password": "Mot de Passe",
+  "passwordPlaceholder": "••••••••",
+  "confirmPassword": "Confirmer le Mot de Passe",
+  "confirmPasswordPlaceholder": "••••••••",
+  "createAccount": "Créer un Compte",
+  "creatingAccount": "Création du Compte...",
+  "alreadyHaveAccount": "Vous avez déjà un compte?",
+  "signIn": "Se connecter",
+  "errors": {
+    "passwordsDoNotMatch": "Les mots de passe ne correspondent pas",
+    "passwordTooShort": "Le mot de passe doit contenir au moins 8 caractères",
+    "registrationFailed": "L'inscription a échoué",
+    "genericError": "Une erreur s'est produite lors de l'inscription"
+  }
+} 

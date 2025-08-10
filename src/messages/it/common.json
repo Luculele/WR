@@ -1,0 +1,53 @@
+{
+  "header": {
+    "home": "Home",
+    "dashboard": "Dashboard",
+    "contact": "Contatti",
+    "about": "Chi Siamo",
+    "pricing": "Prezzi",
+    "technology": "Tecnologia",
+    "faq": "FAQ",
+    "login": "Accedi",
+    "register": "Registrati",
+    "logout": "Esci",
+    "profile": "Profilo",
+    "language": "Lingua",
+    "english": "Inglese",
+    "italian": "Italiano",
+    "french": "Francese",
+    "german": "Tedesco"
+  },
+  "footer": {
+    "copyright": "© {year} Weather Revolution. Tutti i diritti riservati.",
+    "terms": "Termini di Servizio",
+    "privacy": "Politica sulla Privacy",
+    "contact": "Contattaci",
+    "faq": "FAQ",
+    "about": "Chi Siamo",
+    "pricing": "Piani & Prezzi",
+    "technology": "La Nostra Tecnologia",
+    "register": "Registrati"
+  },
+  "buttons": {
+    "submit": "Invia",
+    "cancel": "Annulla",
+    "save": "Salva",
+    "delete": "Elimina",
+    "edit": "Modifica",
+    "close": "Chiudi",
+    "back": "Indietro",
+    "next": "Avanti"
+  },
+  "errors": {
+    "required": "Questo campo è obbligatorio",
+    "invalidEmail": "Indirizzo email non valido",
+    "passwordMismatch": "Le password non corrispondono",
+    "serverError": "Si è verificato un errore del server. Riprova più tardi."
+  },
+  "notFound": {
+    "title": "404",
+    "subtitle": "Pagina Non Trovata",
+    "description": "La pagina che stai cercando potrebbe essere stata rimossa, ha cambiato nome o è temporaneamente non disponibile.",
+    "returnHome": "Torna alla Home Page"
+  }
+} 

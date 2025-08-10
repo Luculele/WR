@@ -1,0 +1,94 @@
+{
+  "pageTitle": "Paramètres du Compte",
+  "pageSubtitle": "Gérez les paramètres de votre compte et votre abonnement",
+  "loading": "Chargement...",
+  
+  "tabs": {
+    "profile": "Profil",
+    "security": "Sécurité",
+    "subscription": "Abonnement"
+  },
+  
+  "alerts": {
+    "success": {
+      "profileUpdated": "Profil mis à jour avec succès !",
+      "passwordUpdated": "Mot de passe mis à jour avec succès !",
+      "imageUpdated": "Image de profil mise à jour avec succès !",
+      "subscriptionCreated": "Abonnement créé avec succès !",
+      "subscriptionCanceled": "Abonnement annulé avec succès !"
+    },
+    "error": {
+      "generic": "Une erreur s'est produite. Veuillez réessayer.",
+      "deviceAuth": "Impossible d'authentifier votre appareil",
+      "profileUpdate": "Échec de la mise à jour du profil",
+      "passwordUpdate": "Échec de la mise à jour du mot de passe",
+      "passwordsDoNotMatch": "Les nouveaux mots de passe ne correspondent pas !",
+      "imageUpdate": "Échec de la mise à jour de l'image de profil",
+      "imageSizeLimit": "La taille de l'image dépasse la limite de 1Mo",
+      "imageReadError": "Erreur de lecture du fichier",
+      "subscriptionCreate": "Échec de la création de l'abonnement",
+      "subscriptionCancel": "Échec de l'annulation de l'abonnement",
+      "fetchSubscription": "Échec de la récupération des détails de l'abonnement actuel.",
+      "checkoutCreate": "Échec de la création de la session de paiement.",
+      "portalCreate": "Échec de la création de la session du portail de facturation."
+    }
+  },
+  
+  "profile": {
+    "pictureSection": {
+      "userSince": "Utilisateur depuis"
+    },
+    "contactSection": {
+      "title": "Informations de Contact",
+      "fullName": "Nom Complet",
+      "email": "Adresse Email",
+      "emailChangeInfo": "Pour des raisons de sécurité, les modifications d'email nécessitent une vérification. Veuillez contacter le support.",
+      "contactSupport": "Contacter le Support pour Changer d'Email",
+      "phone": "Numéro de Téléphone",
+      "saveChanges": "Enregistrer les Modifications",
+      "saving": "Enregistrement..."
+    }
+  },
+  
+  "security": {
+    "title": "Changer le Mot de Passe",
+    "currentPassword": "Mot de Passe Actuel",
+    "newPassword": "Nouveau Mot de Passe",
+    "confirmPassword": "Confirmer le Nouveau Mot de Passe",
+    "updatePassword": "Mettre à Jour le Mot de Passe",
+    "updating": "Mise à jour..."
+  },
+  
+  "subscription": {
+    "currentSubscription": {
+      "title": "Abonnement Actuel",
+      "planName": "Plan {name}",
+      "activeUntil": "Actif jusqu'au : {date}",
+      "canceledOn": "Annulé, accès prend fin le : {date}",
+      "status": "Statut : {status}",
+      "renewsOn": "Se renouvelle le : {date}",
+      "expiresOn": "Expire le : {date}",
+      "manageButton": "Gérer l'abonnement",
+      "redirecting": "Redirection...",
+      "nextBilling": "Prochaine date de facturation : {date}",
+      "notRenewing": "Ne se renouvelle pas",
+      "cancelButton": "Annuler l'Abonnement",
+      "canceledStatus": "Annulé",
+      "processing": "Traitement en cours..."
+    },
+    "paymentMethod": {
+      "title": "Moyen de Paiement",
+      "cardEnding": "•••• •••• •••• {last4}",
+      "expires": "Expire {month}/{year}"
+    },
+    "plans": {
+      "choosePlan": "Choisir un Plan d'Abonnement",
+      "changePlan": "Changer Votre Plan",
+      "mostPopular": "Le Plus Populaire",
+      "perMonth": "par mois",
+      "currentPlanButton": "Plan Actuel",
+      "changePlanButton": "Changer de Plan",
+      "upgradeButton": "Améliorer le Plan"
+    }
+  }
+} 
